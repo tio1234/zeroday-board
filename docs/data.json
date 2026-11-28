@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T04:19:37Z",
+ "generated_at": "2026-11-28T13:22:21Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
@@ -24,13 +24,13 @@
      "name": "MLQ.ai",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNd09QRDBJcmEyVGg2YWhDY0xfWXVvZFpUb0V6bjRUX3VsblpLQjlnYWRpUTZHNTdhZlFMcUNSSGdPOFUwWkdlUlktMUxyUkltUjQyRmM0WVRVWlRnd1NnVC1RTTY0UEltZVFxMmx1NkRZcktvYmE3T2F6TVc5T3preEdFVFlpUE1acTZIRzZkdS1JcUlJaXZpWQ?oc=5",
      "title": "Unpatched Cacti zero-day gets a public exploit for remote code execution",
-     "date": "2026-11-28T01:00:36Z",
+     "date": "2026-11-28T06:43:04Z",
      "primary": false
     }
    ],
    "kev": null,
    "analysis": "rules",
-   "last_update": "2026-11-28T01:00:36Z"
+   "last_update": "2026-11-28T06:43:04Z"
   },
   {
    "id": "ART-8b62149719",
@@ -438,42 +438,6 @@
    "last_update": "2026-11-26T11:35:25Z"
   },
   {
-   "id": "CVE-2026-133968",
-   "cves": [
-    "CVE-2026-133968"
-   ],
-   "title": "Project MONAI MONAI Label Path Traversal Vulnerability",
-   "vendor": "Project MONAI",
-   "product": "MONAI Label",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-11-22T02:00:00Z",
-   "sources": [
-    {
-     "name": "Rescana",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbzFmck1yVzBiakdHZGtBc3NaMmdqUnA5QUR5U0p6NUcxcElLM2Z2MTBqRXdtU2NUMWpOaS1nTi1OcHV5b19hV2F0UHJZNDNORDZDMnVuZkNwWWxYSkJDTmRUb3p6SkpkNjhaRmFORnBXRDZmY0M5R3oxaUlLcmM1WEx2eVBzRC1PNy14bHZ4SXNHNm9WNDJ0TmJtR1RMRmItQTMyei1TeEoycTJmbTFCWQ?oc=5",
-     "title": "MONAI Label CVE-2026-133968 Path Traversal Exploited in the Wild: No Fixed Release, Mitigate Now",
-     "date": "2026-11-26T05:33:43Z",
-     "primary": false
-    },
-    {
-     "name": "CISA KEV",
-     "date": "2026-11-23T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133968",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-11-23",
-    "due_date": "2026-11-26",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "rules",
-   "description": "Project MONAI MONAI Label contains a path traversal vulnerability that allows an unauthenticated remote attacker to write arbitrary files outside the intended datastore directory, potentially resulting in remote code execution.",
-   "last_update": "2026-11-26T05:33:43Z"
-  },
-  {
    "id": "CVE-2026-103406",
    "cves": [
     "CVE-2026-103406"
@@ -742,6 +706,35 @@
    "analysis": "rules",
    "description": "Idunno AntiCsrf contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via object injection. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users are advised to discontinue use and/or transition to a supported version.",
    "last_update": "2026-11-24T00:00:00Z"
+  },
+  {
+   "id": "CVE-2026-133968",
+   "cves": [
+    "CVE-2026-133968"
+   ],
+   "title": "Project MONAI MONAI Label Path Traversal Vulnerability",
+   "vendor": "Project MONAI",
+   "product": "MONAI Label",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-11-22T02:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-11-23T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133968",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-11-23",
+    "due_date": "2026-11-26",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "rules",
+   "description": "Project MONAI MONAI Label contains a path traversal vulnerability that allows an unauthenticated remote attacker to write arbitrary files outside the intended datastore directory, potentially resulting in remote code execution.",
+   "last_update": "2026-11-23T00:00:00Z"
   },
   {
    "id": "CVE-2026-129448",
@@ -3434,6 +3427,30 @@
    "rv": 4,
    "analyzed_at": "2026-11-28T04:19:37Z",
    "date": "2026-11-27T17:14:12Z"
+  },
+  "https://news.google.com/rss/articles/CBMigAFBVV95cUxPM3pkVXpZbEdSM0FydVRCOUNrY0ZLeUZBeGlVaHA1YTNLOGZNMmRrQjRQU3Rybkw0N0x5UXpoZkM5anBITDFJdThfbmxPWXFiQmQ5aXJScDBER2lZOW9WTk1XQWpvT0F2QndTUHRhSE1WWWw4ZjFacmFkRTFDaEtJVw?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Cairn AI agents found a MONAI Label zero-day, Amazon says",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-11-28T13:22:21Z",
+   "date": "2026-11-28T06:19:16Z"
+  },
+  "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBGVnFLMThtRV9sWmYtbnpLaGJaR1R6c0ptQmw5LVU1Q19venRyZE5qOGJnQ19faWpoN3BN?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Modern Cyber Threats Bypass Legacy Defenses as Attackers Weaponize AI and Zero-Days + Video",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-11-28T13:22:21Z",
+   "date": "2026-11-27T22:55:23Z"
   }
  }
 }
