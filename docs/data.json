@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-11-28T21:13:02Z",
+ "generated_at": "2026-11-29T02:17:55Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 50,
-  "confirmed": 44,
+  "total": 48,
+  "confirmed": 42,
   "likely": 0,
   "watch": 6
  },
@@ -1431,64 +1431,6 @@
    "analysis": "",
    "description": "WordPress WordPress Core contains a time-of-check time-of-use (TOCTOU) race condition vulnerability that could allow unauthenticated attackers to execute code on the server during the upgrade window. This is due to predictable, web-accessible staging paths used during full-package core upgrades.",
    "last_update": "2026-11-03T00:00:00Z"
-  },
-  {
-   "id": "CVE-2026-118527",
-   "cves": [
-    "CVE-2026-118527"
-   ],
-   "title": "Ivanti Connect Secure Generation of Predictable Numbers or Identifiers Vulnerability",
-   "vendor": "Ivanti",
-   "product": "Connect Secure",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-10-30T00:00:00Z",
-   "sources": [
-    {
-     "name": "CISA KEV",
-     "date": "2026-10-30T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118527",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-10-30",
-    "due_date": "2026-11-13",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "",
-   "description": "Ivanti Connect Secure contains a generation of predictable numbers or identifiers vulnerability that allows a remote authenticated attacker to upload files with attacker-controlled content to a known location on disk. This vulnerability can be chained with CVE-2026-104935 and CVE-2026-111357.",
-   "last_update": "2026-10-30T00:00:00Z"
-  },
-  {
-   "id": "CVE-2026-111357",
-   "cves": [
-    "CVE-2026-111357"
-   ],
-   "title": "Ivanti Connect Secure Missing Authentication for Critical Function Vulnerability",
-   "vendor": "Ivanti",
-   "product": "Connect Secure",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-10-30T00:00:00Z",
-   "sources": [
-    {
-     "name": "CISA KEV",
-     "date": "2026-10-30T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111357",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-10-30",
-    "due_date": "2026-11-02",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "",
-   "description": "Ivanti Connect Secure contains a missing authentication for critical function vulnerability that could allow a local authenticated attacker to escalate their privileges. This vulnerability can be chained with CVE-2026-104935 and CVE-2026-118527.",
-   "last_update": "2026-10-30T00:00:00Z"
   }
  ],
  "analysis_cache": {
@@ -3451,6 +3393,18 @@
    "rv": 4,
    "analyzed_at": "2026-11-28T13:22:21Z",
    "date": "2026-11-27T22:55:23Z"
+  },
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLW8wcFNRR0VKclFsNlEweVRZM3pJaFRRb29NY1Jzc0diamhnb3M2bjN5V0RFR3NsVkJiYUlLd1NBczFxNHNZYmotbEExYnAtSWdfOEIyVGwzTGg0RUF3WVcwVldiYVFINTJGZ05TX2s3Sm5xUnNfTEozclhBRkhST2F1UFNKbFE?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Autonomous AI Agents Exploit Zero-Day Flaw",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-11-29T02:17:55Z",
+   "date": "2026-11-28T22:43:09Z"
   }
  }
 }
