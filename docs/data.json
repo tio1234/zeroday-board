@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-11-29T10:41:39Z",
+ "generated_at": "2026-11-29T18:54:44Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 47,
+  "total": 46,
   "confirmed": 42,
   "likely": 0,
-  "watch": 5
+  "watch": 4
  },
  "items": [
   {
@@ -53,71 +53,6 @@
    "kev": null,
    "analysis": "rules",
    "last_update": "2026-11-27T17:06:13Z"
-  },
-  {
-   "id": "ART-4388b19337",
-   "cves": [],
-   "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-11-27T16:35:09Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQWtHUjlpZWZwUmRUUkpmTksxbV93bUFhRTdEeHlMSHBMSFBBWDNfVnRRTE5iX1hUam9IbVdqMWhPWXlvMXp6bkpkVDFWbDlCMkhEdTFMY09JRTBWWTJTd0YxaDg1YU5GNVh4a1djWGxvdUV2aERjN1dicU1ZUVpKVnRJTlZWbkJHelZqUWdaSE1hM0ZWQjI2aEJ4R0JvV2pyLTRiRzlNQkxVal9Rb1ZVbDJzYzNLWDg?oc=5",
-     "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-     "date": "2026-11-27T16:35:09Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-11-27T16:35:09Z"
-  },
-  {
-   "id": "CVE-2026-132165",
-   "cves": [
-    "CVE-2026-132165"
-   ],
-   "title": "Drupal Core Remote Code Execution Vulnerability",
-   "vendor": "Drupal",
-   "product": "Core",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-11-24T00:00:00Z",
-   "sources": [
-    {
-     "name": "SOC Prime",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR0diMEp5cVl4Q0hXUWx5ZW1sYmNTekVaZHdYa21kaW1oT3pFSWlVTkpNS1EzcTlRazF2cVYzZnRhX2NfMjNsQU9NMFB0ZVEwaHJySF9XTng0X2lsb2R5VEM1QjlFWWlLenplOUxDYlFSLTVONlFQSjFZekZyTWNaeHZVQUpvZXowVFdRZ3hZWTI4QQ?oc=5",
-     "title": "CVE-2026-132165: Drupal Fail2Install RCE Exploited in the Wild",
-     "date": "2026-11-27T13:52:19Z",
-     "primary": false
-    },
-    {
-     "name": "The Hacker News",
-     "url": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
-     "title": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
-     "date": "2026-11-26T07:02:34Z",
-     "primary": false
-    },
-    {
-     "name": "CISA KEV",
-     "date": "2026-11-24T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-11-24",
-    "due_date": "2026-11-27",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "rules",
-   "description": "Drupal Core contains a not failing securely vulnerability that could allow an unauthenticated attacker to take over an existing site or execute arbitrary code via the Drupal installer. Under specific conditions, the attacker can use install.php to attempt to reinstall Drupal on the site.",
-   "last_update": "2026-11-27T13:52:19Z"
   },
   {
    "id": "ART-706168821f",
@@ -414,6 +349,42 @@
    "analysis": "rules",
    "description": "Mitel MiCollab contains an improper neutralization of special elements used in an OS command (OS command injection) vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary system commands.",
    "last_update": "2026-11-26T11:35:25Z"
+  },
+  {
+   "id": "CVE-2026-132165",
+   "cves": [
+    "CVE-2026-132165"
+   ],
+   "title": "Drupal Core Remote Code Execution Vulnerability",
+   "vendor": "Drupal",
+   "product": "Core",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-11-24T00:00:00Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
+     "title": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
+     "date": "2026-11-26T07:02:34Z",
+     "primary": false
+    },
+    {
+     "name": "CISA KEV",
+     "date": "2026-11-24T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-11-24",
+    "due_date": "2026-11-27",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "rules",
+   "description": "Drupal Core contains a not failing securely vulnerability that could allow an unauthenticated attacker to take over an existing site or execute arbitrary code via the Drupal installer. Under specific conditions, the attacker can use install.php to attempt to reinstall Drupal on the site.",
+   "last_update": "2026-11-26T07:02:34Z"
   },
   {
    "id": "CVE-2026-103406",
@@ -3407,6 +3378,42 @@
    "rv": 4,
    "analyzed_at": "2026-11-29T10:41:39Z",
    "date": "2026-11-29T05:26:14Z"
+  },
+  "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX3JCMnpVSklfdHhqNzlHZzAwTi0zUDA4ZFFEXy01UzREVnJZQ2NrRUl1cnNGMW9INm9aaGlLZ0lfRmZ3VXpENGViUGxIRXVwRV9PTENCRlIxNDNVVWlncDlnLXBQUWZOdVE3M1I2TkYyRXFhNEVPc1V6R0hYZ2RWbEVjak9VWU1rMjRrSkgwLXdrbnpVdkNWbHg2X3g4OUU?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Braves capture another RedHawk Duals crown with 5-0 Day Two",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-11-29T18:54:44Z",
+   "date": "2026-11-29T12:15:32Z"
+  },
+  "https://news.google.com/rss/articles/CBMiekFVX3lxTFByQTV1YlZpTEtwYTN4eXBYc05vLWJzN0xFMUdwWkxKcHZvbE0xZ2Z3QXdQc3Z2bGJ3S1RDTTRJeWF4Q0JRQ0ZVVnpVUHpmVUpwS0JfcG1EVUxBdkVSbzk5M0NrcWNtbkdPZmtwWjFLX19yaFRFVGUzTFln?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Cacti zero-day lets hackers in with 4 requests",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-11-29T18:54:44Z",
+   "date": "2026-11-29T17:43:36Z"
+  },
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxORkgwcmlrRkJRQ3VNOGIzOW45ODJkaGxGN0tpY0llcVBhLTJhSFdUX3ZzZG5qVEg2REtIVFZPUVMtWVl0SXBWOGRDaW5vQmdQWWhVbUVFaDlRR0RWNmdKQjR4QV91dF9mZHlYQXhUQ2tPbE4wRVNHTjcwNVk4Y21iQ1ljM2lFMm11ZG1EZ18tVWQzQXY2WHZiYWxpNTdTSVNSa2xKZWtIYw?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Braves capture another RedHawk Duals crown with 5-0 Day Two",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-11-29T18:54:44Z",
+   "date": "2026-11-29T12:09:07Z"
   }
  }
 }
