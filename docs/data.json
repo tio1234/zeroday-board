@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-11-29T02:17:55Z",
+ "generated_at": "2026-11-29T10:41:39Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 48,
+  "total": 47,
   "confirmed": 42,
   "likely": 0,
-  "watch": 6
+  "watch": 5
  },
  "items": [
   {
@@ -140,28 +140,6 @@
    "kev": null,
    "analysis": "rules",
    "last_update": "2026-11-27T05:48:20Z"
-  },
-  {
-   "id": "ART-771121faf2",
-   "cves": [],
-   "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-11-27T05:48:00Z",
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOS1VUmpJcEM5SHNNX09PYlZaQWstSGNyQnpEbWt5TXlVcVdkakhyS0p1NjQ5em5PRGpTLUVYVzhsZE5xSWRhMHpYUDZ6UDctcUhtaUl4VENGc01jN09sX29Ta05Cdkw3LXJfVlk4MzVkb3RlUTBuNnJBX0tUMHVOMVpxdV8?oc=5",
-     "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-     "date": "2026-11-27T05:48:00Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-11-27T05:48:00Z"
   },
   {
    "id": "CVE-2026-120705",
@@ -3405,6 +3383,30 @@
    "rv": 4,
    "analyzed_at": "2026-11-29T02:17:55Z",
    "date": "2026-11-28T22:43:09Z"
+  },
+  "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1OMzBqajRLVy1jazFNUm93VGMtcERGRGJmWktlbmptU25oNEs2MTVicnB5TFJSU3BWYWVZ?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Autonomous Agentic AI Exploits MONAI Label Zero-Day and Cloud Supply Chains in Late November 2026 + Video",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-11-29T10:41:39Z",
+   "date": "2026-11-29T07:32:36Z"
+  },
+  "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOc280ZW9rVG4wcnBKT3hRMGRkaW1SUzdzVU0zeHhyNFhEaVU4NHJQOHAyQWlxSVliNjd2OXdFY29kVVlUNGVkNkxocHFJVTRmb211bjM2ZFZKSGlPMjdDbEttTHVvNk8yam8wbUFudUk2OUk4U2hvNlhXNnBCWWl3eUdlYnFuWmRtTWl0N0dUV19USjVFZWxqMVlWWWpsczRLVnJxd2QzWXIxaHdOMGduU3lObHB6Y2RyZTFXRUhnVGJWQVc3RWVZMXZoY3ZZSllfRVHSAdcBQVVfeXFMT2x0NzB2SmJ5SG9lb1hBXzA5SHpPMjZkS2lNOVI5Qjk0dVc5YkhrNXQ5RmxPcVY4TzRVOHpnVkI0a09RYUJmeldZQklsYlRPNGxfck84OFJkRFRPUU9meWtPSUNnMUQyd2pnejNHcXB0R09kbVRvSG9teXk4MlROeUNwSktlT0dMWWpQb2E3VU5aM3JTZ2VEY1V0WXY1cHhfUVN5czFHX3lYa2Y1YS14ZjNidkRnUm5LbG5QeGxPLXVMNFpEZk9ld3EzWkpXOTNWWjhKUjJ1RzA?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "IIT Jodhpur Researcher Introduces Physics-Based Zero-Day Attack Monitor for Quantum Key Distribution",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-11-29T10:41:39Z",
+   "date": "2026-11-29T05:26:14Z"
   }
  }
 }
