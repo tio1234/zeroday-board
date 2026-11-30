@@ -1,37 +1,15 @@
 {
- "generated_at": "2026-11-30T01:11:16Z",
+ "generated_at": "2026-11-30T09:58:15Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 46,
+  "total": 45,
   "confirmed": 42,
   "likely": 0,
-  "watch": 4
+  "watch": 3
  },
  "items": [
-  {
-   "id": "ART-49729b81a4",
-   "cves": [],
-   "title": "Unpatched Cacti zero-day gets a public exploit for remote code execution",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-11-28T01:00:36Z",
-   "sources": [
-    {
-     "name": "MLQ.ai",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNd09QRDBJcmEyVGg2YWhDY0xfWXVvZFpUb0V6bjRUX3VsblpLQjlnYWRpUTZHNTdhZlFMcUNSSGdPOFUwWkdlUlktMUxyUkltUjQyRmM0WVRVWlRnd1NnVC1RTTY0UEltZVFxMmx1NkRZcktvYmE3T2F6TVc5T3preEdFVFlpUE1acTZIRzZkdS1JcUlJaXZpWQ?oc=5",
-     "title": "Unpatched Cacti zero-day gets a public exploit for remote code execution",
-     "date": "2026-11-28T06:43:04Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-11-28T06:43:04Z"
-  },
   {
    "id": "ART-8b62149719",
    "cves": [],
@@ -3414,6 +3392,18 @@
    "rv": 4,
    "analyzed_at": "2026-11-29T18:54:44Z",
    "date": "2026-11-29T12:09:07Z"
+  },
+  "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPd0VfNUdLSlo5MjhPdlJtUGw4dGl5TUZPODREMVBsaXAxUlZxNE84TlVYQVhBUGU4eXR0Z2swcFNvUG93eHRqN01hWEtKc05xY3pCWjFGTXJsaFN0OXc4NWNLOXZEMDBQWUc5Mks2NWp1TjYza0JOQ2pqeFZrNXNGZHZ5eDM3ZWFYYXBmdTAydk12T1k3N0hiTlNqMS1UWnZkQ044NVdDVXJyaHF0eGo0RlVIOTk1RlNTa2d2YVZkakRtOERkTUd4SE85RTl0dFV6X2Fr?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Chinese hackers leverage Cairn AI to exploit zero-day flaw against Asian universities",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-11-30T09:58:15Z",
+   "date": "2026-11-30T05:20:02Z"
   }
  }
 }
