@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T23:17:38Z",
+ "generated_at": "2026-12-01T11:57:01Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
@@ -535,42 +535,6 @@
    "last_update": "2026-11-24T13:28:26Z"
   },
   {
-   "id": "CVE-2026-134624",
-   "cves": [
-    "CVE-2026-134624"
-   ],
-   "title": "N-able MailAssure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability",
-   "vendor": "N-able",
-   "product": "MailAssure",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-11-23T00:00:00Z",
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "url": "https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html",
-     "title": "Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day",
-     "date": "2026-11-24T06:02:45Z",
-     "primary": false
-    },
-    {
-     "name": "CISA KEV",
-     "date": "2026-11-23T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134624",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-11-23",
-    "due_date": "2026-11-26",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "rules",
-   "description": "N-able MailAssure (SpamExperts) contains a server-side request forgery vulnerability in the LDAP synchronization connection check that allows an authenticated API user to connect to arbitrary internal hosts and ports, determine which are reachable, and send crafted data to internal services.",
-   "last_update": "2026-11-24T06:02:45Z"
-  },
-  {
    "id": "CVE-2026-132224",
    "cves": [
     "CVE-2026-132224"
@@ -616,13 +580,6 @@
      "date": "2026-11-24T00:00:00Z",
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131914",
      "title": "CISA KEV + detail NVD"
-    },
-    {
-     "name": "The Hacker News",
-     "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html",
-     "title": "Hackers Exploit Critical ASP.NET Anti-CSRF Library Flaw Allowing Unauthenticated RCE",
-     "date": "2026-11-23T09:11:56Z",
-     "primary": false
     }
    ],
    "kev": {
@@ -662,6 +619,35 @@
    },
    "analysis": "rules",
    "description": "Project MONAI MONAI Label contains a path traversal vulnerability that allows an unauthenticated remote attacker to write arbitrary files outside the intended datastore directory, potentially resulting in remote code execution.",
+   "last_update": "2026-11-23T00:00:00Z"
+  },
+  {
+   "id": "CVE-2026-134624",
+   "cves": [
+    "CVE-2026-134624"
+   ],
+   "title": "N-able MailAssure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability",
+   "vendor": "N-able",
+   "product": "MailAssure",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-11-23T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-11-23T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134624",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-11-23",
+    "due_date": "2026-11-26",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "rules",
+   "description": "N-able MailAssure (SpamExperts) contains a server-side request forgery vulnerability in the LDAP synchronization connection check that allows an authenticated API user to connect to arbitrary internal hosts and ports, determine which are reachable, and send crafted data to internal services.",
    "last_update": "2026-11-23T00:00:00Z"
   },
   {
@@ -3453,6 +3439,18 @@
    "rv": 4,
    "analyzed_at": "2026-11-30T23:17:38Z",
    "date": "2026-11-30T12:58:41Z"
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iQkJfTjk3Ym1yU0p4VjhSaFFRSEhLWF9FRURfUkJDaE93NWZuOG1YaXdxWnRqTzZzclE4Q21TRGJjOHkyTl9ZbEhYelMwamw1cTFyekQ4RG94T2NGZjB0elNXVEZtcGNsTkpsaWRCRm1SenNNcEE?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Physics Model Helps Monitor For Zero-day Quantum Key Attacks",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-01T11:57:01Z",
+   "date": "2026-12-01T00:49:08Z"
   }
  }
 }
