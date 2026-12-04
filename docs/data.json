@@ -1,15 +1,87 @@
 {
- "generated_at": "2026-12-04T08:16:16Z",
+ "generated_at": "2026-12-04T17:09:30Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 44,
-  "confirmed": 44,
+  "total": 48,
+  "confirmed": 45,
   "likely": 0,
-  "watch": 0
+  "watch": 3
  },
  "items": [
+  {
+   "id": "CVE-2024-40711",
+   "cves": [
+    "CVE-2024-40711"
+   ],
+   "title": "Veeam Backup and Replication Deserialization Vulnerability",
+   "vendor": "Veeam",
+   "product": "Backup & Replication",
+   "verdict": "confirmed",
+   "reason": "Dilaporkan sebagai zero-day dan tercatat di CISA KEV.",
+   "first_seen": "2026-12-04T10:50:25Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+     "title": "Hackers now exploiting critical Veeam flaws patched in August",
+     "date": "2026-12-04T10:50:25Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-04T10:50:25Z"
+  },
+  {
+   "id": "CVE-2026-58072",
+   "cves": [
+    "CVE-2026-58072"
+   ],
+   "title": "Hackers now exploiting critical Veeam flaws patched in August",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: baru satu sumber. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-04T10:50:25Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+     "title": "Hackers now exploiting critical Veeam flaws patched in August",
+     "date": "2026-12-04T10:50:25Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-04T10:50:25Z"
+  },
+  {
+   "id": "CVE-2026-58073",
+   "cves": [
+    "CVE-2026-58073"
+   ],
+   "title": "Hackers now exploiting critical Veeam flaws patched in August",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: baru satu sumber. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-04T10:50:25Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+     "title": "Hackers now exploiting critical Veeam flaws patched in August",
+     "date": "2026-12-04T10:50:25Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-04T10:50:25Z"
+  },
   {
    "id": "CVE-2026-87887",
    "cves": [
@@ -77,6 +149,28 @@
      "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
      "date": "2026-12-04T07:37:14Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-04T08:02:45Z"
+  },
+  {
+   "id": "ART-d967578f5b",
+   "cves": [],
+   "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-04T08:02:45Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb0lXank0QjFxSGNJWGxvX3Rzc1A3TldJdG4wRS1venRpX3JPRU5BNnktdkJpejRlbzd5Wm5fSDEwcERrbld4RW80WnJnVl9qV1pQWFVZLVJhNWJramJ1MldUVnRjOFZ6ZUk1MVJkUmpvTm0zMFRZYzVUSEh2NXRQTXFzbFNFY2MyN0xaRDAzX3BVV2s?oc=5",
+     "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
+     "date": "2026-12-04T08:02:45Z",
      "primary": false
     }
    ],
@@ -3523,6 +3617,46 @@
    "rv": 4,
    "analyzed_at": "2026-12-04T08:16:16Z",
    "date": "2026-12-04T06:52:00Z"
+  },
+  "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/": {
+   "verdict": "likely",
+   "cves": [
+    "CVE-2024-40711",
+    "CVE-2026-58072",
+    "CVE-2026-58073"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "Hackers now exploiting critical Veeam flaws patched in August",
+   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-04T17:09:30Z",
+   "date": "2026-12-04T10:50:25Z"
+  },
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb0lXank0QjFxSGNJWGxvX3Rzc1A3TldJdG4wRS1venRpX3JPRU5BNnktdkJpejRlbzd5Wm5fSDEwcERrbld4RW80WnJnVl9qV1pQWFVZLVJhNWJramJ1MldUVnRjOFZ6ZUk1MVJkUmpvTm0zMFRZYzVUSEh2NXRQTXFzbFNFY2MyN0xaRDAzX3BVV2s?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-04T17:09:30Z",
+   "date": "2026-12-04T08:02:45Z"
+  },
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ0FhWk4zZDRGSmZGT29YUUs4NmNwSFZKQThsWXJaa2VEeU9kQW5pOFlRZm9LZlpFNzRURjBqbWtPQ3RRNHRFSk5GQlljdEt6UEZGRHFaMkgzY05hMmVFSHFkT19ORFN0NEstYWExcGlIQ2cxNzBuWUFFZjE4S2JrNmFucV9tOEFRMm1VUGxXLTE0eVAxajVCcjAxMEFkLWk3bVJvbW5LTDRIQ3M4WnJQcw?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Dual-Graph Adversarial Training Improves Zero-Day Malware Detection in Benchmark Tests",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-04T17:09:30Z",
+   "date": "2026-12-04T09:54:01Z"
   }
  }
 }
