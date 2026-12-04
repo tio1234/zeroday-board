@@ -1,38 +1,88 @@
 {
- "generated_at": "2026-12-03T12:57:17Z",
+ "generated_at": "2026-12-04T08:16:16Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 45,
-  "confirmed": 43,
+  "total": 44,
+  "confirmed": 44,
   "likely": 0,
-  "watch": 2
+  "watch": 0
  },
  "items": [
   {
-   "id": "CVE-2026-125615",
+   "id": "CVE-2026-87887",
    "cves": [
-    "CVE-2026-125615"
+    "CVE-2026-87887"
    ],
-   "title": "CVE-2026-125615: Critical Movable Type RCE Vulnerability Exploited in the Wild",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: baru satu sumber. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-01T13:05:36Z",
+   "title": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+   "vendor": "Acronis",
+   "product": "Acronis Backup",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-03T00:00:00Z",
    "sources": [
     {
-     "name": "SOC Prime",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU0pLbGxpdzFycjZJbm9vZXpHcXNZeXEtdlpEbzZvdy1ldF9xOGZEWnNGLUpseFdCMFIwakhWSFFadVBxcFBxY2JrSkY2MmRCSE9uOVpvWjlfVFFzN3huMy1qdW5JWnUtNHZNajJyeXo3OGRxZmprX190VXZmTGszdGFRbHB3Yi1IbmFJWW5RZ0Vya2NseW9jYkt6MVhWSWxVbTg5ckFzZw?oc=5",
-     "title": "CVE-2026-125615: Critical Movable Type RCE Vulnerability Exploited in the Wild",
-     "date": "2026-12-01T13:05:36Z",
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
+     "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
+     "date": "2026-12-04T08:02:45Z",
+     "primary": false
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+     "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+     "date": "2026-12-04T07:37:14Z",
+     "primary": false
+    },
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-03T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-03",
+    "due_date": "2026-12-17",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "rules",
+   "description": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
+   "last_update": "2026-12-04T08:02:45Z"
+  },
+  {
+   "id": "CVE-2026-87886",
+   "cves": [
+    "CVE-2026-87886"
+   ],
+   "title": "Acronis Backup Incorrect Default Permissions Vulnerability",
+   "vendor": "Acronis",
+   "product": "Backup",
+   "verdict": "confirmed",
+   "reason": "Dilaporkan sebagai zero-day dan tercatat di CISA KEV.",
+   "first_seen": "2026-12-04T07:37:14Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
+     "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
+     "date": "2026-12-04T08:02:45Z",
+     "primary": false
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+     "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+     "date": "2026-12-04T07:37:14Z",
      "primary": false
     }
    ],
    "kev": null,
    "analysis": "rules",
-   "last_update": "2026-12-01T13:05:36Z"
+   "last_update": "2026-12-04T08:02:45Z"
   },
   {
    "id": "CVE-2026-125160",
@@ -91,28 +141,6 @@
    "analysis": "",
    "description": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.",
    "last_update": "2026-11-30T00:00:00Z"
-  },
-  {
-   "id": "ART-706168821f",
-   "cves": [],
-   "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-11-27T05:48:20Z",
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
-     "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-     "date": "2026-11-27T05:48:20Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-11-27T05:48:20Z"
   },
   {
    "id": "CVE-2026-120705",
@@ -189,13 +217,6 @@
      "date": "2026-11-27T00:00:00Z",
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716",
      "title": "CISA KEV + detail NVD"
-    },
-    {
-     "name": "The Hacker News",
-     "url": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
-     "title": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
-     "date": "2026-11-26T07:02:34Z",
-     "primary": false
     }
    ],
    "kev": {
@@ -207,42 +228,6 @@
    "analysis": "rules",
    "description": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states.",
    "last_update": "2026-11-27T00:00:00Z"
-  },
-  {
-   "id": "CVE-2026-132165",
-   "cves": [
-    "CVE-2026-132165"
-   ],
-   "title": "Drupal Core Remote Code Execution Vulnerability",
-   "vendor": "Drupal",
-   "product": "Core",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-11-24T00:00:00Z",
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "url": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
-     "title": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
-     "date": "2026-11-26T07:02:34Z",
-     "primary": false
-    },
-    {
-     "name": "CISA KEV",
-     "date": "2026-11-24T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-11-24",
-    "due_date": "2026-11-27",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "rules",
-   "description": "Drupal Core contains a not failing securely vulnerability that could allow an unauthenticated attacker to take over an existing site or execute arbitrary code via the Drupal installer. Under specific conditions, the attacker can use install.php to attempt to reinstall Drupal on the site.",
-   "last_update": "2026-11-26T07:02:34Z"
   },
   {
    "id": "CVE-2026-103406",
@@ -590,6 +575,35 @@
    },
    "analysis": "rules",
    "description": "Idunno AntiCsrf contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via object injection. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users are advised to discontinue use and/or transition to a supported version.",
+   "last_update": "2026-11-24T00:00:00Z"
+  },
+  {
+   "id": "CVE-2026-132165",
+   "cves": [
+    "CVE-2026-132165"
+   ],
+   "title": "Drupal Core Remote Code Execution Vulnerability",
+   "vendor": "Drupal",
+   "product": "Core",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-11-24T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-11-24T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-11-24",
+    "due_date": "2026-11-27",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "rules",
+   "description": "Drupal Core contains a not failing securely vulnerability that could allow an unauthenticated attacker to take over an existing site or execute arbitrary code via the Drupal installer. Under specific conditions, the attacker can use install.php to attempt to reinstall Drupal on the site.",
    "last_update": "2026-11-24T00:00:00Z"
   },
   {
@@ -1287,35 +1301,6 @@
    "analysis": "",
    "description": "SonicWall SonicOS SSLVPN contains a use of single-factor authentication vulnerability that may allow a user with valid credentials for an alternate authentication method to bypass SAML authentication controls. Successful exploitation may also bypass SAML-enforced multi-factor authentication (MFA).",
    "last_update": "2026-11-06T00:00:00Z"
-  },
-  {
-   "id": "CVE-2024-27834",
-   "cves": [
-    "CVE-2024-27834"
-   ],
-   "title": "Apple Multiple Products Improper Authentication Vulnerability",
-   "vendor": "Apple",
-   "product": "Multiple Products",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-11-04T00:00:00Z",
-   "sources": [
-    {
-     "name": "CISA KEV",
-     "date": "2026-11-04T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-27834",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-11-04",
-    "due_date": "2026-11-18",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "",
-   "description": "Apple iOS, iPadOS, macOS, Safari, tvOS and watchOS 10.5 contain an improper authentication vulnerability which could allow an attacker with arbitrary read and write capability to bypass pointer authentication.",
-   "last_update": "2026-11-04T00:00:00Z"
   }
  ],
  "analysis_cache": {
@@ -3484,6 +3469,60 @@
    "rv": 4,
    "analyzed_at": "2026-12-03T12:57:17Z",
    "date": "2026-12-01T17:41:51Z"
+  },
+  "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/": {
+   "verdict": "likely",
+   "cves": [
+    "CVE-2026-87886",
+    "CVE-2026-87887"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-04T08:16:16Z",
+   "date": "2026-12-04T07:37:14Z"
+  },
+  "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/": {
+   "verdict": "likely",
+   "cves": [
+    "CVE-2026-87886",
+    "CVE-2026-87887"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
+   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-04T08:16:16Z",
+   "date": "2026-12-04T08:02:45Z"
+  },
+  "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTThFTkxLem1iSGl6UER6aDB6cEpjZFVvbUV0RjZKSVkxQXY2NlpZT0tHVnNNN0JCa2RLT3JOMGt3OE5XME5fVFJwNktyYmhkQ1pBT0E5bkkxYmdNaHBtQjB5bWp1NXJlNzBHWkNiY2lURVZ4OGh5ejhRZDdpNXhGbjFOMk1iaHBfN1lWaDFyUVFfbHFlcDBHOWNwX1FJeE5WUFU0bl9ZcmVXV2xOWmYyRy10MUF3a2hCNkdJck5BWk5FcnhneUg5UkQ5RWM1Zw?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Hackers Sell Suspected WordPress Plugin Zero-Day Exploits",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-04T08:16:16Z",
+   "date": "2026-12-03T13:00:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxOalhxSHJwVkZfUHR5UXRVTjhjMGczd1VTZkg3NjJXWVMwX3hQZUZSNlk3ejllTjhZMWVzNDBGaTF5WllrLWhGT29BaFlzbDR4QnBoQmZzUUtWNmN1dE1weW5LVFB4WFRlV0o4aXRuU0c1dEFtQnM3d084Mjl4WHRVOU52SFA3N2lzbHE5SzJkcm5xeEowSlBNcVhnaDRMUVRPYTk1TjFyZzhPM1BkTE1aYzEydGdNUdIBuwFBVV95cUxOUmZhdmozQ081YnZ0ZUlWMjQ2VnRNMC1wcWVKUjFKUmtON1ppZk9qTi15ZmF4OVdjTlVCV1BxNjBicWRmYTAtbXRXZzdvT1VYSmFyUE9ZZzZvTDlHSHNINTNiVExEb0hKUlVuVHIxUGpVSTA0QmtIZjBKRGRNbEVoU1RNT0JITlRlYWVDOUdSaG9fRGZYT2pyRkRKcTVHM1l0cmFzeVRlZndSQ3lWcS0wWnhkTjZ3cGFPNFZN?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Apa Itu Zero-Day dan Kenapa Google Harus Cepat Menambalnya?",
+   "reason": "Judul menandakan iklan/panduan, bukan temuan baru.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-04T08:16:16Z",
+   "date": "2026-12-04T06:52:00Z"
   }
  }
 }
