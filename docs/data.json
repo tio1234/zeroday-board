@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T23:55:48Z",
+ "generated_at": "2026-12-05T07:01:44Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
@@ -10,6 +10,42 @@
   "watch": 4
  },
  "items": [
+  {
+   "id": "CVE-2026-80325",
+   "cves": [
+    "CVE-2026-80325"
+   ],
+   "title": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+   "vendor": "Ping Identity",
+   "product": "PingIDM",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-04T00:00:00Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+     "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+     "date": "2026-12-05T05:51:09Z",
+     "primary": false
+    },
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-04T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-04",
+    "due_date": "2026-12-07",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "rules",
+   "description": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.",
+   "last_update": "2026-12-05T05:51:09Z"
+  },
   {
    "id": "ART-28e678d572",
    "cves": [],
@@ -117,6 +153,13 @@
    "first_seen": "2026-12-03T00:00:00Z",
    "sources": [
     {
+     "name": "Meteora Web",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUVZvck9weUl1THhMdjJOdkdweXJCUWNyN3hKQXRHczFHWk5CRU5CVDg0XzIzbDRlT1lrY2NaaE5FZ2JiVjdvVHVVa2p2MHhEYnF2b2RweVdGN3M3ejVnTTZCekpSTVc5aHluTmt0ekFTb0loN3J4c0RaUEt5TldvbXJtNXppSDZUWEdET2QtUXhwR0lYZ1FiSnhTeHJxVTl2Q1Q2bEhuejRJYUQzSXVvcWlB?oc=5",
+     "title": "Acronis Backup for cPanel, WHM and Plesk, CVE-2026-87887 flaw exploited in the wild",
+     "date": "2026-12-04T08:56:03Z",
+     "primary": false
+    },
+    {
      "name": "SecurityWeek",
      "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
      "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
@@ -145,7 +188,7 @@
    },
    "analysis": "rules",
    "description": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
-   "last_update": "2026-12-04T08:02:45Z"
+   "last_update": "2026-12-04T08:56:03Z"
   },
   {
    "id": "CVE-2026-87886",
@@ -227,35 +270,6 @@
    },
    "analysis": "",
    "description": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
-   "last_update": "2026-12-04T00:00:00Z"
-  },
-  {
-   "id": "CVE-2026-80325",
-   "cves": [
-    "CVE-2026-80325"
-   ],
-   "title": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
-   "vendor": "Ping Identity",
-   "product": "PingIDM",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-12-04T00:00:00Z",
-   "sources": [
-    {
-     "name": "CISA KEV",
-     "date": "2026-12-04T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-12-04",
-    "due_date": "2026-12-07",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "",
-   "description": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.",
    "last_update": "2026-12-04T00:00:00Z"
   },
   {
@@ -3814,6 +3828,58 @@
    "rv": 4,
    "analyzed_at": "2026-12-04T23:55:48Z",
    "date": "2026-12-04T19:12:00Z"
+  },
+  "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html": {
+   "verdict": "likely",
+   "cves": [
+    "CVE-2026-80325"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-05T07:01:44Z",
+   "date": "2026-12-05T05:51:09Z"
+  },
+  "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Wak00TXM2M1N6NWhwVDNkYnVseEdZczZOZFcxRnJtVGtnX0hZN0pjWk8ySU9IeDFmMW5ZN21pQnlQTXRXZ0dWTWtSRlJfQ1I1UU9yTzl1Z21zSjRiQy1BN3lBeUNDYlFCVDZsdHJ5dGQ5V2NYTUVhMUZxSzU?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "A 7th Zero Day on the AZT Due to Rain & Flash Flooding",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-05T07:01:44Z",
+   "date": "2026-12-04T19:51:38Z"
+  },
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUVZvck9weUl1THhMdjJOdkdweXJCUWNyN3hKQXRHczFHWk5CRU5CVDg0XzIzbDRlT1lrY2NaaE5FZ2JiVjdvVHVVa2p2MHhEYnF2b2RweVdGN3M3ejVnTTZCekpSTVc5aHluTmt0ekFTb0loN3J4c0RaUEt5TldvbXJtNXppSDZUWEdET2QtUXhwR0lYZ1FiSnhTeHJxVTl2Q1Q2bEhuejRJYUQzSXVvcWlB?oc=5": {
+   "verdict": "likely",
+   "cves": [
+    "CVE-2026-87887"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "Acronis Backup for cPanel, WHM and Plesk, CVE-2026-87887 flaw exploited in the wild",
+   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-05T07:01:44Z",
+   "date": "2026-12-04T08:56:03Z"
+  },
+  "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUVdON1VmVlVldVY5RDREQXNrUkJrOVd1bGZVcVZ4bUdsNWVOYk5YZHN4T3o5cXZKNnFCdE5QY2JIMk1yVy1Qc2hrVGtKSnpaQWg5T2NuR00xWi11RDlCNlY4Ni1VNi1YYktIaExEZ3I5eUExdWFldXE0SVNXZ3lDRGdBRlNleVVRS0E?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Drupal Patches Two Critical Actively Exploited Flaws",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-05T07:01:44Z",
+   "date": "2026-12-05T02:06:00Z"
   }
  }
 }
