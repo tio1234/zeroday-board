@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-06T03:33:54Z",
+ "generated_at": "2026-12-06T12:36:31Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 51,
+  "total": 50,
   "confirmed": 47,
   "likely": 1,
-  "watch": 3
+  "watch": 2
  },
  "items": [
   {
@@ -214,28 +214,6 @@
      "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
      "date": "2026-12-04T07:37:14Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-04T08:02:45Z"
-  },
-  {
-   "id": "ART-0fb25c3e47",
-   "cves": [],
-   "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-04T08:02:45Z",
-   "sources": [
-    {
-     "name": "SecurityWeek",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb0lXank0QjFxSGNJWGxvX3Rzc1A3TldJdG4wRS1venRpX3JPRU5BNnktdkJpejRlbzd5Wm5fSDEwcERrbld4RW80WnJnVl9qV1pQWFVZLVJhNWJramJ1MldUVnRjOFZ6ZUk1MVJkUmpvTm0zMFRZYzVUSEh2NXRQTXFzbFNFY2MyN0xaRDAzX3BVV2vSAZgBQVVfeXFMT3BWRmNpa3l3RTRDcnpCZFZiMXZVdnFtOEVtdHpNMGlKVmdrMkk2VHBEaWFfbkdCZDA4azZUSXo0eUJEUG9Pb2U0ZDdPUWZXTHl0d3FIbEpmN1M5ZVNYUFhGSG5sMjJ2a3JzT01ta09TanV1OHRJdUlnbl8tNHVkSG0xeE9ITTdaQW5tQVRCbnFMMWV0ZWJISWM?oc=5",
-     "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
-     "date": "2026-12-04T08:02:45Z",
      "primary": false
     }
    ],
@@ -3865,6 +3843,18 @@
    "rv": 4,
    "analyzed_at": "2026-12-05T16:19:08Z",
    "date": "2026-12-05T11:04:59Z"
+  },
+  "https://news.google.com/rss/articles/CBMigAFBVV95cUxNckV1aXE5VmlDSnRpczBqOWFXOW9tVTc0blFKQmRHajNFREZmTXMyRzhPbWhXVkpCdWhBQUNKdU5DTWoxZG5NMjM4ZjlXdkRvcndqcDhRZGxGb0xSY0lsQ3VhemU3ZHlJVXRFdXN6SDNPWDBwenpoalU2aEUtRHpZOA?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Researcher Discloses SignDrop Windows Zero-Day",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-06T12:36:31Z",
+   "date": "2026-12-06T11:33:00Z"
   }
  }
 }
