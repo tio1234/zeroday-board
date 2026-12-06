@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-05T22:44:13Z",
+ "generated_at": "2026-12-06T03:33:54Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 52,
-  "confirmed": 48,
+  "total": 51,
+  "confirmed": 47,
   "likely": 1,
   "watch": 3
  },
@@ -160,13 +160,6 @@
    "first_seen": "2026-12-03T00:00:00Z",
    "sources": [
     {
-     "name": "Meteora Web",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUVZvck9weUl1THhMdjJOdkdweXJCUWNyN3hKQXRHczFHWk5CRU5CVDg0XzIzbDRlT1lrY2NaaE5FZ2JiVjdvVHVVa2p2MHhEYnF2b2RweVdGN3M3ejVnTTZCekpSTVc5aHluTmt0ekFTb0loN3J4c0RaUEt5TldvbXJtNXppSDZUWEdET2QtUXhwR0lYZ1FiSnhTeHJxVTl2Q1Q2bEhuejRJYUQzSXVvcWlB?oc=5",
-     "title": "Acronis Backup for cPanel, WHM and Plesk, CVE-2026-87887 flaw exploited in the wild",
-     "date": "2026-12-04T08:56:03Z",
-     "primary": false
-    },
-    {
      "name": "SecurityWeek",
      "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
      "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
@@ -195,7 +188,7 @@
    },
    "analysis": "rules",
    "description": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
-   "last_update": "2026-12-04T08:56:03Z"
+   "last_update": "2026-12-04T08:02:45Z"
   },
   {
    "id": "CVE-2026-87886",
@@ -1496,35 +1489,6 @@
    "analysis": "",
    "description": "IBM Aspera Faspex contains an incorrect authorization vulnerability that could allow an authenticated user to craft a specific message to bypass authorization, causing privilege escalations.",
    "last_update": "2026-11-09T00:00:00Z"
-  },
-  {
-   "id": "CVE-2026-19868",
-   "cves": [
-    "CVE-2026-19868"
-   ],
-   "title": "SonicWall SonicOS SSLVPN Use of Single-factor Authentication Vulnerability",
-   "vendor": "SonicWall",
-   "product": "SonicOS SSLVPN",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-11-06T00:00:00Z",
-   "sources": [
-    {
-     "name": "CISA KEV",
-     "date": "2026-11-06T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19868",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-11-06",
-    "due_date": "2026-11-20",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "",
-   "description": "SonicWall SonicOS SSLVPN contains a use of single-factor authentication vulnerability that may allow a user with valid credentials for an alternate authentication method to bypass SAML authentication controls. Successful exploitation may also bypass SAML-enforced multi-factor authentication (MFA).",
-   "last_update": "2026-11-06T00:00:00Z"
   }
  ],
  "analysis_cache": {
