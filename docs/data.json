@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-06T12:36:31Z",
+ "generated_at": "2026-12-06T20:55:49Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 50,
+  "total": 49,
   "confirmed": 47,
   "likely": 1,
-  "watch": 2
+  "watch": 1
  },
  "items": [
   {
@@ -78,28 +78,6 @@
    "last_update": "2026-12-05T05:51:09Z"
   },
   {
-   "id": "ART-28e678d572",
-   "cves": [],
-   "title": "OpenMage Magento Zero-Day Vulnerability Actively Exploited to Deploy Web Shells on Online Stores",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-04T13:04:57Z",
-   "sources": [
-    {
-     "name": "GBHackers News",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9odHdZMVR6UDhVWFIyY3A0RE5VRFRxUndOSG9KeDNfWTNyRlJ3aTUwY2RPdWg5TjdYekM0SEp3OUFKaVhTSVlZSUNNMVJkSnI1UEd2NWlndUg4T240SE1LX1FhR2lrLUY0Rm5PczZlY9IBdEFVX3lxTE4tWUNBWjlkZUg3c2V4cXVPQndxMkV2ckJDR1lMUjZNMTJFbHpiaXpLbkN0dmRvbzBubGRqNkdpb2JuOU8yZEk0NmhrcmctbU1rQk1VZHJ1eWtaWGtMVWJEejJsWjlZWkQ1S0d2LVVBaUhQQzd2?oc=5",
-     "title": "OpenMage Magento Zero-Day Vulnerability Actively Exploited to Deploy Web Shells on Online Stores",
-     "date": "2026-12-04T13:04:57Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-04T13:04:57Z"
-  },
-  {
    "id": "CVE-2024-40711",
    "cves": [
     "CVE-2024-40711"
@@ -167,13 +145,6 @@
      "primary": false
     },
     {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
-     "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-     "date": "2026-12-04T07:37:14Z",
-     "primary": false
-    },
-    {
      "name": "CISA KEV",
      "date": "2026-12-03T00:00:00Z",
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887",
@@ -207,13 +178,6 @@
      "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
      "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
      "date": "2026-12-04T08:02:45Z",
-     "primary": false
-    },
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
-     "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-     "date": "2026-12-04T07:37:14Z",
      "primary": false
     }
    ],
@@ -3855,6 +3819,18 @@
    "rv": 4,
    "analyzed_at": "2026-12-06T12:36:31Z",
    "date": "2026-12-06T11:33:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWTQtc003a0pDblhrV0tJbTFNNmNFTW40RHMxUEgxUkJ1YWZlYjU0QzBiZ2J5ZlVMMWE5N2wxQ0tPRjFKRU1mLU1lc3FTV2ZzaElfWjIwam0yc0R2MDBwdGFtR3FRcFhLem9MN0pKMFpwaXVqOWpJZTB5NnpudE1tYlVLWQ?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Veeam vulnerabilities under active exploitation",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-06T20:55:49Z",
+   "date": "2026-12-06T19:37:50Z"
   }
  }
 }
