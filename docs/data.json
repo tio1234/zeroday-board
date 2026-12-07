@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-06T20:55:49Z",
+ "generated_at": "2026-12-07T02:23:00Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 49,
-  "confirmed": 47,
-  "likely": 1,
+  "total": 47,
+  "confirmed": 46,
+  "likely": 0,
   "watch": 1
  },
  "items": [
@@ -18,8 +18,8 @@
    "title": "Hackers now exploiting critical Veeam flaws patched in August",
    "vendor": "",
    "product": "",
-   "verdict": "likely",
-   "reason": "CVE dilaporkan oleh 2 sumber berbeda.",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: baru satu sumber. Cek manual sebelum dipercaya.",
    "first_seen": "2026-12-04T10:50:25Z",
    "sources": [
     {
@@ -27,13 +27,6 @@
      "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
      "date": "2026-12-05T11:04:59Z",
-     "primary": false
-    },
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-     "title": "Hackers now exploiting critical Veeam flaws patched in August",
-     "date": "2026-12-04T10:50:25Z",
      "primary": false
     }
    ],
@@ -76,54 +69,6 @@
    "analysis": "rules",
    "description": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.",
    "last_update": "2026-12-05T05:51:09Z"
-  },
-  {
-   "id": "CVE-2024-40711",
-   "cves": [
-    "CVE-2024-40711"
-   ],
-   "title": "Veeam Backup and Replication Deserialization Vulnerability",
-   "vendor": "Veeam",
-   "product": "Backup & Replication",
-   "verdict": "confirmed",
-   "reason": "Dilaporkan sebagai zero-day dan tercatat di CISA KEV.",
-   "first_seen": "2026-12-04T10:50:25Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-     "title": "Hackers now exploiting critical Veeam flaws patched in August",
-     "date": "2026-12-04T10:50:25Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-04T10:50:25Z"
-  },
-  {
-   "id": "CVE-2026-58073",
-   "cves": [
-    "CVE-2026-58073"
-   ],
-   "title": "Hackers now exploiting critical Veeam flaws patched in August",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: baru satu sumber. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-04T10:50:25Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-     "title": "Hackers now exploiting critical Veeam flaws patched in August",
-     "date": "2026-12-04T10:50:25Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-04T10:50:25Z"
   },
   {
    "id": "CVE-2026-87887",
@@ -3831,6 +3776,18 @@
    "rv": 4,
    "analyzed_at": "2026-12-06T20:55:49Z",
    "date": "2026-12-06T19:37:50Z"
+  },
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00LUpZWVpvRGZsN1BWUWtKYWI4ZXIwX0pfRlVsM3FkNkpHaHM2MHp5d05BSmcyakR3QmlsQ1FDVWpQbEJsTE1wb2FwdUtBdkQwOWFaMUoxVEw4ekU?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "CMU's Niloofar Mireshghallah: No Personal AI Agent Offers Zero-Day Retention, and That's the Real Privacy Crisis",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-07T02:23:00Z",
+   "date": "2026-12-06T18:08:00Z"
   }
  }
 }
