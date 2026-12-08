@@ -1,15 +1,37 @@
 {
- "generated_at": "2026-12-08T12:26:02Z",
+ "generated_at": "2026-12-08T23:44:11Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 79,
+  "total": 86,
   "confirmed": 47,
-  "likely": 0,
-  "watch": 32
+  "likely": 2,
+  "watch": 37
  },
  "items": [
+  {
+   "id": "ART-0614af7017",
+   "cves": [],
+   "title": "Microsoft’s December Patches Fix 1,329 Vulnerabilities; Exchange Zero-Day Remains Unpatched",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-08T21:54:25Z",
+   "sources": [
+    {
+     "name": "Howl.Link",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5uU0xzV1pFUW1XQjRJUTljV1R3bWpzZHlRX2ZydXVWRjBERHVhTFpiOUhpOWlHWW5xUjQ4?oc=5",
+     "title": "Microsoft’s December Patches Fix 1,329 Vulnerabilities; Exchange Zero-Day Remains Unpatched",
+     "date": "2026-12-08T21:54:25Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-08T21:54:25Z"
+  },
   {
    "id": "CVE-2026-145693",
    "cves": [
@@ -22,6 +44,27 @@
    "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
    "first_seen": "2026-12-07T00:00:00Z",
    "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+     "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+     "date": "2026-12-08T19:03:53Z",
+     "primary": false
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
+     "title": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
+     "date": "2026-12-08T18:58:50Z",
+     "primary": false
+    },
+    {
+     "name": "Howl.Link",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE03VFM2OVl2RHk3TkRxZG5RaGkzd3RCd19qQ3ZneTRGdlJybXd3bERZTllhMU9GS19MZ2pZ?oc=5",
+     "title": "Zero-Day XSS Vulnerability CVE-2026-145693 Actively Exploited in Microsoft Exchange Server OWA + Video",
+     "date": "2026-12-08T11:51:57Z",
+     "primary": false
+    },
     {
      "name": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
@@ -86,13 +129,6 @@
      "primary": false
     },
     {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
-     "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-     "date": "2026-12-07T08:30:41Z",
-     "primary": false
-    },
-    {
      "name": "Techgenyz",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9idEE2ajdKbUxyOUJwYmVoOXVsOVRCYVRrNmZsOTRIME5ybEduT1BfTGt0ejFCMGFEekpBV1BUcE9rdkFxc2F1bHBaRGdqTFFqdUFzMmV0TmxJblBvUkVmbFVGM0dZOE9IbkhnLW1jc2laYU9HeUE?oc=5",
      "title": "Microsoft Exchange Zero-Day CVE-2026-145693 Exploited: Emergency Mitigation Released for Exchange Server",
@@ -142,7 +178,224 @@
    },
    "analysis": "rules",
    "description": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user.",
-   "last_update": "2026-12-08T11:35:20Z"
+   "last_update": "2026-12-08T19:03:53Z"
+  },
+  {
+   "id": "CVE-2026-139934",
+   "cves": [
+    "CVE-2026-139934"
+   ],
+   "title": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+   "vendor": "Microsoft",
+   "product": "Azure API Management (APIM)",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-04T00:00:00Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+     "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+     "date": "2026-12-08T19:03:53Z",
+     "primary": false
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
+     "title": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
+     "date": "2026-12-08T18:58:50Z",
+     "primary": false
+    },
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-04T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-04",
+    "due_date": "2026-12-07",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "rules",
+   "description": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
+   "last_update": "2026-12-08T19:03:53Z"
+  },
+  {
+   "id": "CVE-2026-135312",
+   "cves": [
+    "CVE-2026-135312"
+   ],
+   "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+   "vendor": "",
+   "product": "",
+   "verdict": "likely",
+   "reason": "CVE dilaporkan oleh 2 sumber berbeda.",
+   "first_seen": "2026-12-08T18:58:50Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+     "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+     "date": "2026-12-08T19:03:53Z",
+     "primary": false
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
+     "title": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
+     "date": "2026-12-08T18:58:50Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-08T19:03:53Z"
+  },
+  {
+   "id": "CVE-2026-142748",
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: baru satu sumber. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-08T19:03:53Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+     "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+     "date": "2026-12-08T19:03:53Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-08T19:03:53Z"
+  },
+  {
+   "id": "CVE-2026-20961",
+   "cves": [
+    "CVE-2026-20961"
+   ],
+   "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+   "vendor": "",
+   "product": "",
+   "verdict": "likely",
+   "reason": "CVE dilaporkan oleh 2 sumber berbeda.",
+   "first_seen": "2026-12-08T18:58:50Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+     "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+     "date": "2026-12-08T19:03:53Z",
+     "primary": false
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
+     "title": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
+     "date": "2026-12-08T18:58:50Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-08T19:03:53Z"
+  },
+  {
+   "id": "ART-826d232ab0",
+   "cves": [],
+   "title": "Microsoft Issues Mitigation For Exploited Exchange Server Zero-day",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-08T15:24:40Z",
+   "sources": [
+    {
+     "name": "Dataconomy",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOFh0ZTlTazZxX1lxU3ZuaTZGWW9Db0s2V2s4dDVEb19UMW81V1pacGhiVlpibVZPOXV3TWdZU1F2ZktRbWEwUVYtcHc2ZW9MNFpmWW5kR3ljbWpXaEVnWXFWVUFCVGtRYWJQVWlVNjE0ajVjTFlSSDlBX2taWEFqY2tiSWJVNzMyRE1KWDBfRmxqS2Fxd1hv?oc=5",
+     "title": "Microsoft Issues Mitigation For Exploited Exchange Server Zero-day",
+     "date": "2026-12-08T15:24:40Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-08T15:24:40Z"
+  },
+  {
+   "id": "ART-02d9e4e032",
+   "cves": [],
+   "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-08T15:01:11Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+     "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+     "date": "2026-12-08T15:01:11Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-08T15:01:11Z"
+  },
+  {
+   "id": "ART-743b3bf135",
+   "cves": [],
+   "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-08T15:01:00Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM0pfcFgtMUF4TW95RjlnWUFIMFNDWmtTckZWVEFLQkxPdllsMjhUMnJ6WGJmcUJ4V0dhM1FWMmFZLUZ2bGZZcWtMSEN4OUJXREJGNGIzRUEycm16T0NCblEyV2dfWVhhdEt4Wmw0SXFTTWVVdmtwTFYxclNuN1k0QTY5cVlud2tDUm5oWHZvXzh1bFdseDhvbWVBUFcwdm1CV0NFcVpyWlRCWlRKYUhfWlp1Z1o1bXpicGszSA?oc=5",
+     "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+     "date": "2026-12-08T15:01:00Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-08T15:01:00Z"
+  },
+  {
+   "id": "ART-fc1b5e6e83",
+   "cves": [],
+   "title": "Microsoft Exchange Zero-Day Lets Hackers Hijack Email And There's No Patch",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-08T14:26:00Z",
+   "sources": [
+    {
+     "name": "HotHardware",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeVBZalRHV0ZlSmE3am5XUkdwUVlBaUNPeThrdG9rWEpFbWVMMG9nelRUeGE4QjVJMEc2NVdxUmR0R3dwMENESEJmLU1Id1Z3THA1S0lEeVB4T2NDTmRHelVWQ2tLbDZjblZCSjR3X2pqN1Q2ZEdXMi1sSGU1enB2SFZfaTNlSWJtSnEtZ3VsQlZrTXRxWm45THpXLWZTTWdrSmcyVw?oc=5",
+     "title": "Microsoft Exchange Zero-Day Lets Hackers Hijack Email And There's No Patch",
+     "date": "2026-12-08T14:26:00Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-08T14:26:00Z"
   },
   {
    "id": "CVE-2026-42897",
@@ -161,13 +414,6 @@
      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
      "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
      "date": "2026-12-08T11:35:20Z",
-     "primary": false
-    },
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
-     "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-     "date": "2026-12-07T08:30:41Z",
      "primary": false
     }
    ],
@@ -660,28 +906,6 @@
    "last_update": "2026-12-07T11:38:54Z"
   },
   {
-   "id": "ART-911dc2b3d8",
-   "cves": [],
-   "title": "Microsoft Exchange Zero-day Under Active Attack With No Patch Yet",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-07T11:05:17Z",
-   "sources": [
-    {
-     "name": "PenangToday",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSUh2OUZyVEtCYXdoT3R6cEdfXzlsWnJaYnVCZW43WFdvR195ZkNqRlJzVXp1emR1VmJXTENNb0hSeG5xaGU4clpQMm1lUjMwS0ctWmdPOHozMzcxR1hzR1E4ODZLMW54QlVNMU5wczVHUFgyMUJHT2tEWnNsUVl0blpSRGJnZWlySmsyUFRDeXlzX1VKdnNuU3hqNy1xeU1sLWc?oc=5",
-     "title": "Microsoft Exchange Zero-day Under Active Attack With No Patch Yet",
-     "date": "2026-12-07T11:05:17Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-07T11:05:17Z"
-  },
-  {
    "id": "ART-f032ee6976",
    "cves": [],
    "title": "Microsoft warns of exploited Exchange Server SE zero-day in OWA",
@@ -916,35 +1140,6 @@
    "analysis": "rules",
    "description": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.",
    "last_update": "2026-12-05T05:51:09Z"
-  },
-  {
-   "id": "CVE-2026-139934",
-   "cves": [
-    "CVE-2026-139934"
-   ],
-   "title": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
-   "vendor": "Microsoft",
-   "product": "Azure API Management (APIM)",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-12-04T00:00:00Z",
-   "sources": [
-    {
-     "name": "CISA KEV",
-     "date": "2026-12-04T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-12-04",
-    "due_date": "2026-12-07",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "rules",
-   "description": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
-   "last_update": "2026-12-04T00:00:00Z"
   },
   {
    "id": "CVE-2026-80326",
@@ -5671,6 +5866,213 @@
    "rv": 4,
    "analyzed_at": "2026-12-08T12:26:02Z",
    "date": "2026-12-07T21:19:13Z"
+  },
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/": {
+   "verdict": "likely",
+   "cves": [
+    "CVE-2026-135312",
+    "CVE-2026-139934",
+    "CVE-2026-142748",
+    "CVE-2026-145693",
+    "CVE-2026-20961"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-08T23:44:11Z",
+   "date": "2026-12-08T19:03:53Z"
+  },
+  "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-08T23:44:11Z",
+   "date": "2026-12-08T15:01:11Z"
+  },
+  "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-08T23:44:11Z",
+   "date": "2026-12-08T11:39:46Z"
+  },
+  "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/": {
+   "verdict": "likely",
+   "cves": [
+    "CVE-2026-135312",
+    "CVE-2026-139934",
+    "CVE-2026-145693",
+    "CVE-2026-20961"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
+   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-08T23:44:11Z",
+   "date": "2026-12-08T18:58:50Z"
+  },
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcndNTDVJSFpqYVkwN25iU0NDQmtsVTJVYkFiUno2Y3lBalA3X0RkTFYyS2N3ZnBkOXlySUFpNXVLakNSV0JJVkZUVzY2cFhyN2Y3bjd2N3hTODBBaERvcGVYYWNrX3VrWndyb0dOQ3lOcmxYVXNMV0dwQkk4SS1RVzhFZXdjc2hlaGpweW5LbWJULWVLRDdMcmc0NEs3ZUZSdWwtdWE5VUM?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Hacker exploits zero-day in Apereo single sign-on service in AI-assisted blitz",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-08T23:44:11Z",
+   "date": "2026-12-08T17:29:33Z"
+  },
+  "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM0pfcFgtMUF4TW95RjlnWUFIMFNDWmtTckZWVEFLQkxPdllsMjhUMnJ6WGJmcUJ4V0dhM1FWMmFZLUZ2bGZZcWtMSEN4OUJXREJGNGIzRUEycm16T0NCblEyV2dfWVhhdEt4Wmw0SXFTTWVVdmtwTFYxclNuN1k0QTY5cVlud2tDUm5oWHZvXzh1bFdseDhvbWVBUFcwdm1CV0NFcVpyWlRCWlRKYUhfWlp1Z1o1bXpicGszSA?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-08T23:44:11Z",
+   "date": "2026-12-08T15:01:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVGs4OTUtZEJnN0JTM1p6QXNiS2tMWFkxR21vNUc1QjJEZ0RVVzlMMFFlRThRM1NsRmVBTnhWZGhHTzFnQUR1bTlSZ2YyT3pQb0dKWmMxcmRFek94cHRiUF9BaUptcmJSR3NIbWlGMzhXMVhVeTBNQkppc05OMW9BRm1OamE5TnhJenc1SlVYLWt4am5JcllCemdyWE5KLXBPSjd5RNIBqgFBVV95cUxQUmhHQks0LTN0YWhsX3ZsVDhBdnVkY2lYNU1TYnFKelQtOGtxTnhJUjItRTdpWXRjeW1HT09HZVBQbFlzcGp4UjAwejgxYmN5UXl5T1FpZDFzbTFZZzdIcnJqX0l5RzVxWXBmczJNdzlzNVVKNXdUMDFtMUZFcVFtdkJHZWxhODV0cjlFcFp1N0h3MmYtOXRvUGxmcEFqRVZYZVVmNWo4Yi1NUQ?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-08T23:44:11Z",
+   "date": "2026-12-08T18:58:50Z"
+  },
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeVBZalRHV0ZlSmE3am5XUkdwUVlBaUNPeThrdG9rWEpFbWVMMG9nelRUeGE4QjVJMEc2NVdxUmR0R3dwMENESEJmLU1Id1Z3THA1S0lEeVB4T2NDTmRHelVWQ2tLbDZjblZCSjR3X2pqN1Q2ZEdXMi1sSGU1enB2SFZfaTNlSWJtSnEtZ3VsQlZrTXRxWm45THpXLWZTTWdrSmcyVw?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Microsoft Exchange Zero-Day Lets Hackers Hijack Email And There's No Patch",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-08T23:44:11Z",
+   "date": "2026-12-08T14:26:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdy03Ui1ZTHBTenA5TWpJcTFiWVNvSkZycVNhVmxxTGV4WHBxbmpucDRtejc4Y1RvbWViTERrbG1DX0RKRTltYXRTUUhEVGZoekpVR3pLX3ZlNFU5MlVyZ3hXMkpKUFFKcjkyS3YwSnI1ZUtEQWs2eTZLbF9HcWxtakVJZ0VPQ2F2dWFJTzJXdkVXMktCdUE?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Microsoft Exchange Zero-Day Hits Webmail as 212,000 OWA Services Remain Exposed",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-08T23:44:11Z",
+   "date": "2026-12-08T20:31:05Z"
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0Yjh2LThmRkg0M3U0cW1ZYmwxUnVJWWxuQjd5M1pwOTVfMGhFUkN1bjZVWnc3bm0xVUhFSklwX2lGaG1qalVQRGl1WFlrZ1JQQ19xbFh2ekZwdmozdFMydHVDMVZnUU1DWGtLd1VWRkx1S1I4alE?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Zoom Zero-Day Flaw in Video Codec",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-08T23:44:11Z",
+   "date": "2026-12-08T23:04:37Z"
+  },
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOFh0ZTlTazZxX1lxU3ZuaTZGWW9Db0s2V2s4dDVEb19UMW81V1pacGhiVlpibVZPOXV3TWdZU1F2ZktRbWEwUVYtcHc2ZW9MNFpmWW5kR3ljbWpXaEVnWXFWVUFCVGtRYWJQVWlVNjE0ajVjTFlSSDlBX2taWEFqY2tiSWJVNzMyRE1KWDBfRmxqS2Fxd1hv?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Microsoft Issues Mitigation For Exploited Exchange Server Zero-day",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-08T23:44:11Z",
+   "date": "2026-12-08T15:24:40Z"
+  },
+  "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5uU0xzV1pFUW1XQjRJUTljV1R3bWpzZHlRX2ZydXVWRjBERHVhTFpiOUhpOWlHWW5xUjQ4?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Microsoft’s December Patches Fix 1,329 Vulnerabilities; Exchange Zero-Day Remains Unpatched",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-08T23:44:11Z",
+   "date": "2026-12-08T21:54:25Z"
+  },
+  "https://news.google.com/rss/articles/CBMiO0FVX3lxTE03VFM2OVl2RHk3TkRxZG5RaGkzd3RCd19qQ3ZneTRGdlJybXd3bERZTllhMU9GS19MZ2pZ?oc=5": {
+   "verdict": "likely",
+   "cves": [
+    "CVE-2026-145693"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "Zero-Day XSS Vulnerability CVE-2026-145693 Actively Exploited in Microsoft Exchange Server OWA + Video",
+   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-08T23:44:11Z",
+   "date": "2026-12-08T11:51:57Z"
+  },
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaW9qdHVjY2R5M3hUVkh0clpwV0dKaTNmN19CaURlQ09IMDVSTUt1T1o1Z3BLalk5VHN2VnF0SVNETnZyQ3JKVUhBcUV5Qy0wWTNpdlg0dFBkSGxIY1JlY1l6SnNjSTNYQ2l4WlROTWVPRkhrVWtNV2tkMWN3Z0lyMkNuLUVLbWhnNFNjWDJWMA?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Microsoft Aralık 2026 Patch Tuesday: 1541 Zafiyet, 4 Zero Day",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-08T23:44:11Z",
+   "date": "2026-12-08T19:58:10Z"
+  },
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQng0WXd5RVB1emliYWZzTk5lNVhrSDNwZ0JYQTZsVXhNd1FQNFFPV2tOeVRIeFVhbExka1J2dEpZSVA3am9xQ3N2N1lMYkFaRVd0T3BXaXpaNjlaZmt4ZFVIWXF2R2tZN2RxdkpNZ1NvYXAtd2QtQlQ3OEpSbFV6MlE0T1lZMHg0YW5XWDJ2MnN5UlVyM3dUblAtOXd3N3hQS2tNSE9MeWZVVlN1YS1obENmQQ?oc=5": {
+   "verdict": "rejected",
+   "cves": [
+    "CVE-2026-145693"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "Exchange Server zero-day CVE-2026-145693: what Microsoft's Dec. 7 mitigation update covers",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-08T23:44:11Z",
+   "date": "2026-12-08T01:43:32Z"
+  },
+  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNGtDRXdFNkdWRU5uWTh4dExJTWtTV2NoWmJnczE0VFJneG1oaXpEYUFMeU4xTnFQdER1RzRPcHQ3SHV0bjhEdlk1WDg5SHZOSTh1SnFiWXBtQUpzLWxVVGwxQVgyNG8yeU5UMjJtTmRLY3lvLURQdW9vdWdNTW5POXFLM3JOYnhYczdoV1hFRndkV1R2Z3pSTjRzLWpCWDNIclJiN1MxNWx5ekNoTmx6Y2wwSXVCSFo0bDAtYWlWREc?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Microsoft December 2026 Patch Tuesday: 1,329 or 1,541 CVEs? Exchange Zero-Day and Azure APIM Flaw",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-08T23:44:11Z",
+   "date": "2026-12-08T00:00:00Z"
   }
  }
 }
