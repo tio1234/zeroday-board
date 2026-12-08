@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-08T01:47:30Z",
+ "generated_at": "2026-12-08T12:26:02Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 78,
+  "total": 79,
   "confirmed": 47,
   "likely": 0,
-  "watch": 31
+  "watch": 32
  },
  "items": [
   {
@@ -23,10 +23,24 @@
    "first_seen": "2026-12-07T00:00:00Z",
    "sources": [
     {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+     "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+     "date": "2026-12-08T11:35:20Z",
+     "primary": false
+    },
+    {
+     "name": "Howl.Link",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFAtemRUZkVnTXdEN1JXMnNZZldENlZQOUQyTUQ3Y09PMFRLbXpjZ1AwcHByaVRRVGpmZGY0?oc=5",
+     "title": "Critical Zero-Day Alert: Active Exploitation of Microsoft Exchange Server SE XSS Flaw (CVE-2026-145693) Exposes Enterprise Email Sessions + Video",
+     "date": "2026-12-08T11:03:59Z",
+     "primary": false
+    },
+    {
      "name": "PaidFreeDroid",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVE9ZaGdUSEVOd1YyTXlIWWIxcnd6NTI3S1V1QndiZXFfWnhnbUNMc0NyYUpoeExfZG9zM3I0QWV5ZldvSkM2clRiQnRFS3A5STc3dmdrcVplR0tHZWNIMFBzSXhPY19qNGxsYkhjQU1HVHdteEMtM0thXzJFWTlrb3JQRWZNeXRBT3RTS2F2WGE5eFVHUy1GR3YwYVpKQQ?oc=5",
      "title": "Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack: No Patch Yet, Check OWA Mitigation Now",
-     "date": "2026-12-07T23:13:46Z",
+     "date": "2026-12-08T05:13:48Z",
      "primary": false
     },
     {
@@ -45,13 +59,6 @@
     },
     {
      "name": "Help Net Security",
-     "url": "https://www.helpnetsecurity.com/2026/12/07/exchange-server-zero-day-cve-2026-145693-exploited/",
-     "title": "Exchange Server OWA zero-day exploited via crafted emails, no patch yet (CVE-2026-145693)",
-     "date": "2026-12-07T14:40:49Z",
-     "primary": false
-    },
-    {
-     "name": "Help Net Security",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSGdhLTdZTWdiUnFkV2k1UGtTLUVWd0lfVTBVUWg0U1VIOVdnZjJaRTZDeFFIbDA0cG5hUmdGbC1DSWFnbEVtRGdRZy1KdHFlT1QzLVpHTkNqUzN4aHQzTDFzMS1WTDR5Ym10dVpYN3poZnJRd3N5Q1dmZHJFa01aRjBnMHRoU3M1V1lINWU2eWZfNTlBMUVlVjdR?oc=5",
      "title": "Exchange Server OWA zero-day exploited via crafted emails, no patch yet (CVE-2026-145693)",
      "date": "2026-12-07T14:40:49Z",
@@ -62,6 +69,13 @@
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR004VlhLSUk0LS03dmt6ZUsxM2lic3NmeWVpUFR1dmFaZklWLV9kby14Z3cwZDdYTlZoZURBVDZubS1yMUNlWF9kbWRZWjU2cm9jbEJ0aEhDYVNZSjhNYmh1NjdCVFNKdTdSdy0zeHVTS25CeFc3TUJRekZ0VW1yLXdnUlZmVkhxRXhnbEVieGVTRDRiWGp6V2o5NGRkRUU?oc=5",
      "title": "CVE-2026-145693: Microsoft Exchange Zero-Day Exploited in Active Attacks",
      "date": "2026-12-07T13:46:58Z",
+     "primary": false
+    },
+    {
+     "name": "SecNews.gr",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVUFyd3NMdTNfTGtmeThKQTloX1llSUFsWlVGTllOcWN5dUg3ZmNxbjZHUmlySS13MWU1Q0JsUUx3VWN6ZEd5REp2elFLcGo0ck5kS0RVX2ZiMGIyQks5M0hHbWlCdUM4cERrUlVZNFFMaDNOVUpuUnRCRF9QSlRFY25hQQ?oc=5",
+     "title": "CVE-2026-145693: Zero-Day in Microsoft Exchange actively exploited",
+     "date": "2026-12-07T09:06:00Z",
      "primary": false
     },
     {
@@ -86,10 +100,10 @@
      "primary": false
     },
     {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
-     "title": "Microsoft Warns of Exploited Exchange Zero-Day",
-     "date": "2026-12-07T07:48:45Z",
+     "name": "NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeWllTjJHb1psejFOZ2tDY3lCZmxNeWZnS3lnam9leG95VHFabnBfWjNISUVxcGVTbmt4cTM1WkZHTDFhSTdqNkNSNFlOZ3JTdmduSlBaTDVDSWtOZ2NLMGFFYUttRHdIdm9mMnEtY2NFWVpFUVlabm0ySTBWd0VBNnAxNDlWb3VLdXp2ZVVDcHZGTGd3TlQ5Q0Robk9YRzNLdjJjYnc5VlYyYVhYUmNHU1p0Z0xDdVpYY0VyZm90RGZjU2dLYWc0c1M0bWhuRzVscFE?oc=5",
+     "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+     "date": "2026-12-07T06:25:36Z",
      "primary": false
     },
     {
@@ -128,7 +142,82 @@
    },
    "analysis": "rules",
    "description": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user.",
-   "last_update": "2026-12-07T23:13:46Z"
+   "last_update": "2026-12-08T11:35:20Z"
+  },
+  {
+   "id": "CVE-2026-42897",
+   "cves": [
+    "CVE-2026-42897"
+   ],
+   "title": "Microsoft Exchange Server Cross-Site Scripting Vulnerability",
+   "vendor": "Microsoft",
+   "product": "Microsoft",
+   "verdict": "confirmed",
+   "reason": "Dilaporkan sebagai zero-day dan tercatat di CISA KEV.",
+   "first_seen": "2026-12-07T07:48:45Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+     "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+     "date": "2026-12-08T11:35:20Z",
+     "primary": false
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+     "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+     "date": "2026-12-07T08:30:41Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-08T11:35:20Z"
+  },
+  {
+   "id": "ART-b183b50b75",
+   "cves": [],
+   "title": "Exchange Zero-Day: CVSS 9.3, KEV Listed, No Patch Yet",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-08T06:29:49Z",
+   "sources": [
+    {
+     "name": "shattered.io",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZzdJQTNaVnBrWDl0YTFCUkcxZ29aU2lpemc0Z3NSYzBESWRkQTJNcDZzY3hjNHFiaWxrY3JORmdiLUxhRWNEYkJVbkJvX3B6V25kazNFdm5uYndheVZleGFpMk8zLTc5OXJLbFpzanNleVhYT3prWVlWdVJqWXdpSDhvbWxCVFZrWVN2VUNUNFl1dndr?oc=5",
+     "title": "Exchange Zero-Day: CVSS 9.3, KEV Listed, No Patch Yet",
+     "date": "2026-12-08T06:29:49Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-08T06:29:49Z"
+  },
+  {
+   "id": "ART-62e1c2da4e",
+   "cves": [],
+   "title": "Researcher discloses unpatched zero-day RCE bug in Zoom's custom video codec",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-08T06:17:07Z",
+   "sources": [
+    {
+     "name": "MLQ.ai",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOemx0MVBzVTJxVV92WF95MDE4VzFKb2w3UlMwSllOZ2h2QXlMeW16WGJiZkdRQldVYldmTVpnWWxjUTVWQnpmeXNaSENuUzI1TW04TFBRSWRZTE9iWTF2N3gzdmIwWkFvQ0hTcEVJM2EyY3lUcWZmUzJmaTNKd1VheExrN2hteGkwYTdTTnZPUlFrYklwWC1JeHRGWmI?oc=5",
+     "title": "Researcher discloses unpatched zero-day RCE bug in Zoom's custom video codec",
+     "date": "2026-12-08T06:17:07Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-08T06:17:07Z"
   },
   {
    "id": "ART-b8206e33ac",
@@ -151,6 +240,28 @@
    "kev": null,
    "analysis": "rules",
    "last_update": "2026-12-07T21:34:00Z"
+  },
+  {
+   "id": "ART-bbb7fbf659",
+   "cves": [],
+   "title": "Microsoft Warns of Exploited Exchange Server Spoofing Zero-Day",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-07T21:19:13Z",
+   "sources": [
+    {
+     "name": "SSBCrack",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRXplNEpWOXdVb1ZjRGl5Z0hrcV9sYksteUtkQVc2UjRyUE1JYldOVjZySVJHZWZKTTNqM2VMX0ZIcHhpX0E2bGh5cHNVQmF1dDJCZEdNWnZqN2JPSlFaakZHY1BVaEdNYkt2VVp6SUg3TEdfZmVDTGpWRGR0azItRjgwQVJFeWw5UVZjZ3N0SVhQTkU?oc=5",
+     "title": "Microsoft Warns of Exploited Exchange Server Spoofing Zero-Day",
+     "date": "2026-12-07T21:19:13Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-07T21:19:13Z"
   },
   {
    "id": "ART-0f05256c13",
@@ -307,42 +418,6 @@
    "last_update": "2026-12-07T16:00:30Z"
   },
   {
-   "id": "CVE-2026-129448",
-   "cves": [
-    "CVE-2026-129448"
-   ],
-   "title": "Apache Roller Deserialization of Untrusted Data Vulnerability",
-   "vendor": "Apache",
-   "product": "Roller",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-11-18T17:10:45Z",
-   "sources": [
-    {
-     "name": "Howl.Link",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9nV0J5U1JNTFU3QWhFMW9acGpldTBuOC1LTkMweVBlTHZKWWJzaUZHYmY4MXZ3U3ZsSG9J?oc=5",
-     "title": "CVE-2026-129448: Apache Roller RCE Exploited in the Wild",
-     "date": "2026-12-07T15:54:22Z",
-     "primary": false
-    },
-    {
-     "name": "CISA KEV",
-     "date": "2026-11-20T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129448",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-11-20",
-    "due_date": "2026-11-23",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "rules",
-   "description": "Apache Roller contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via the XML-RPC endpoint, which accepts and deserializes vendor extension types before authentication. This CVE covers the same underlying vulnerability as CVE-2026-82384 but applies to a broader range of affected versions.",
-   "last_update": "2026-12-07T15:54:22Z"
-  },
-  {
    "id": "ART-adde1b565d",
    "cves": [],
    "title": "Exchange Server OWA zero-day exploited, no patch yet, only a mitigation",
@@ -387,28 +462,6 @@
    "last_update": "2026-12-07T14:57:17Z"
   },
   {
-   "id": "ART-9e1e2a6d94",
-   "cves": [],
-   "title": "Unpatched Exchange OWA Zero-Day Exploited as CISA KEV Deadlines Hit Azure APIM, PingIDM, and Veeam + Video",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-07T14:52:38Z",
-   "sources": [
-    {
-     "name": "Howl.Link",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBQaTA3Ylc0SnY3Y2I0bzh6aU5LckI4X0s5QUhjNWpaYTd5ZXc3d0ZORUN5WHNQZEhmaE4w?oc=5",
-     "title": "Unpatched Exchange OWA Zero-Day Exploited as CISA KEV Deadlines Hit Azure APIM, PingIDM, and Veeam + Video",
-     "date": "2026-12-07T14:52:38Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-07T14:52:38Z"
-  },
-  {
    "id": "ART-a0b824062d",
    "cves": [],
    "title": "Microsoft Exchange webmail zero-day is exploited, no patch",
@@ -429,28 +482,6 @@
    "kev": null,
    "analysis": "rules",
    "last_update": "2026-12-07T14:25:49Z"
-  },
-  {
-   "id": "ART-932d191eeb",
-   "cves": [],
-   "title": "Zero-Day Exchange OWA Attacks, 21-Year Linux Netfilter Bypass, and WP Rocket RCE Under Active Exploitation + Video",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-07T14:21:25Z",
-   "sources": [
-    {
-     "name": "Howl.Link",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE81SVp0SEtTVEJNbDhZb3pQOU11OHY2Q1FZUmNMZk93QUtaQ2JLMW44dmRQdUtsVVppT0VF?oc=5",
-     "title": "Zero-Day Exchange OWA Attacks, 21-Year Linux Netfilter Bypass, and WP Rocket RCE Under Active Exploitation + Video",
-     "date": "2026-12-07T14:21:25Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-07T14:21:25Z"
   },
   {
    "id": "ART-4c232ff6af",
@@ -759,37 +790,6 @@
    "kev": null,
    "analysis": "rules",
    "last_update": "2026-12-07T08:39:48Z"
-  },
-  {
-   "id": "CVE-2026-42897",
-   "cves": [
-    "CVE-2026-42897"
-   ],
-   "title": "Microsoft Exchange Server Cross-Site Scripting Vulnerability",
-   "vendor": "Microsoft",
-   "product": "Microsoft",
-   "verdict": "confirmed",
-   "reason": "Dilaporkan sebagai zero-day dan tercatat di CISA KEV.",
-   "first_seen": "2026-12-07T07:48:45Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
-     "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-     "date": "2026-12-07T08:30:41Z",
-     "primary": false
-    },
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
-     "title": "Microsoft Warns of Exploited Exchange Zero-Day",
-     "date": "2026-12-07T07:48:45Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-07T08:30:41Z"
   },
   {
    "id": "ART-0f5c68dbe2",
@@ -1583,6 +1583,35 @@
    "analysis": "rules",
    "description": "N-able MailAssure (SpamExperts) contains a server-side request forgery vulnerability in the LDAP synchronization connection check that allows an authenticated API user to connect to arbitrary internal hosts and ports, determine which are reachable, and send crafted data to internal services.",
    "last_update": "2026-11-23T00:00:00Z"
+  },
+  {
+   "id": "CVE-2026-129448",
+   "cves": [
+    "CVE-2026-129448"
+   ],
+   "title": "Apache Roller Deserialization of Untrusted Data Vulnerability",
+   "vendor": "Apache",
+   "product": "Roller",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-11-18T17:10:45Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-11-20T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129448",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-11-20",
+    "due_date": "2026-11-23",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "rules",
+   "description": "Apache Roller contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via the XML-RPC endpoint, which accepts and deserializes vendor extension types before authentication. This CVE covers the same underlying vulnerability as CVE-2026-82384 but applies to a broader range of affected versions.",
+   "last_update": "2026-11-20T00:00:00Z"
   },
   {
    "id": "CVE-2026-123890",
@@ -5453,6 +5482,195 @@
    "rv": 4,
    "analyzed_at": "2026-12-08T01:47:30Z",
    "date": "2026-12-07T16:00:31Z"
+  },
+  "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/": {
+   "verdict": "likely",
+   "cves": [
+    "CVE-2026-145693",
+    "CVE-2026-42897"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-08T12:26:02Z",
+   "date": "2026-12-08T11:35:20Z"
+  },
+  "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZzdJQTNaVnBrWDl0YTFCUkcxZ29aU2lpemc0Z3NSYzBESWRkQTJNcDZzY3hjNHFiaWxrY3JORmdiLUxhRWNEYkJVbkJvX3B6V25kazNFdm5uYndheVZleGFpMk8zLTc5OXJLbFpzanNleVhYT3prWVlWdVJqWXdpSDhvbWxCVFZrWVN2VUNUNFl1dndr?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Exchange Zero-Day: CVSS 9.3, KEV Listed, No Patch Yet",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-08T12:26:02Z",
+   "date": "2026-12-08T06:29:49Z"
+  },
+  "https://news.google.com/rss/articles/CBMimAFBVV95cUxNT3piQUp2eTg4TkRfWlAtRW9SLW9TYThwTUwxd2o3Y0RhSmw5dF9rRHJjN2RvdWJsN0oxamZYM3VqMFNVM3RzeERGUjF2MXFWc1UtZHVNN2J4ZHdSZFI3Z0V0U1N0T1BUejhzSDk1Q0xjVlMtNzNoanhIZDdzY0xzaHBMOS1QSnFqaDFqckM1cVJzNzJYWmpMdg?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Cybersecurity: When a zero-day hits public bodies",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-08T12:26:02Z",
+   "date": "2026-12-08T09:36:10Z"
+  },
+  "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeGxHb0ktbS1vZ2xBRXdGR3kyazRHbjEtdEFFZHEyQlZCYVJwTFBoMUdhUnVyRndScWRPNmRVR3gxeFNxX0tqTEV4eGZhbWdNeXVhZ29QOXhFa0wxRWt1aWtZOERqa2FMdGFQRkxTSkludzJlYnRWZHpVbXNnNGFjS2J0S3k3dUVDNjU3SEVUM2M5QmhROTJiRHBWcEl2eE9BalIyTDkxUmNIVFdYaG5GSGJGaFI4b21lMU8xbk9KMUlsLW55dlk4ZFV1RFpWV09NNmRlNEptSHdzQVFIRjhlOA?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Microsoft Exchange Server zero-day",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-08T12:26:02Z",
+   "date": "2026-12-08T02:31:50Z"
+  },
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWmYzV0psMUIxRkIteG03SFV3d1BPVm9Tb3M4dXBuc2MydWpuaEp6SW5RRXJERkRDVkh1TElXbWFqOC1Bd3dZSXdKREMwR1VqTlVwQldvd0tpbXVjS2VYaHpLSXNhNzE2MFlEOTM1ejBiaHdOMVg1Y0I3NlE0SkZFM28wOXV5c09sSERBVzVvM2M2a19zZWo5Nm5pOFQxc2JOcFlkVGh2dEEwQ0RsZmc?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Microsoft revives Exchange zero-day mitigation it told admins to remove",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-08T12:26:02Z",
+   "date": "2026-12-08T00:04:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSUswX2hIRmdZa3Vfandhem9KQ3BBMlFZWjJ1RTdpb3UyR1ppWlJ4Y18tbmZhZ3VYU285U09CN0NuYnhFS1ZmeGJWOVljbVR2YnBsYjlJRmRyd21FZjlIU21vNkx5a2Y0OE5WSXFSUUg1LThFaXllTjFRQkRFUXdTUjMtTXFnOWpkcFlOYWtzTEswVnNIZkVqMGZ5WF8wdGhxZjhoYllVcmpZZlI4bzQ2WXdtdDRqd2hvb2c?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Microsoft warns of actively exploited Exchange Server OWA vulnerability",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-08T12:26:02Z",
+   "date": "2026-12-07T22:02:43Z"
+  },
+  "https://news.google.com/rss/articles/CBMiO0FVX3lxTFAtemRUZkVnTXdEN1JXMnNZZldENlZQOUQyTUQ3Y09PMFRLbXpjZ1AwcHByaVRRVGpmZGY0?oc=5": {
+   "verdict": "likely",
+   "cves": [
+    "CVE-2026-145693"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "Critical Zero-Day Alert: Active Exploitation of Microsoft Exchange Server SE XSS Flaw (CVE-2026-145693) Exposes Enterpri",
+   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-08T12:26:02Z",
+   "date": "2026-12-08T11:03:59Z"
+  },
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxOemx0MVBzVTJxVV92WF95MDE4VzFKb2w3UlMwSllOZ2h2QXlMeW16WGJiZkdRQldVYldmTVpnWWxjUTVWQnpmeXNaSENuUzI1TW04TFBRSWRZTE9iWTF2N3gzdmIwWkFvQ0hTcEVJM2EyY3lUcWZmUzJmaTNKd1VheExrN2hteGkwYTdTTnZPUlFrYklwWC1JeHRGWmI?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Researcher discloses unpatched zero-day RCE bug in Zoom's custom video codec",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-08T12:26:02Z",
+   "date": "2026-12-08T06:17:07Z"
+  },
+  "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmNEdaTnI4cHc4RENyVzd5RmNjM0lKQ0RkdUFhaERyUTBHY0ZTZVkySElVTW42d0xWLVUtX0ZySUQ0Sjc1U2RfZ0Nta2FIRmNwa0xxbmM0U05ib0ZFdnRTRXdPY1RKSTlma1liOXlSNnFQWGhKN05fZDVzbUJKMHc?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Why The New Exchange Server Zero Day Is A Reality Check For It Admins",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-08T12:26:02Z",
+   "date": "2026-12-08T05:47:37Z"
+  },
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbDNNUG5lRUZsT1FCaFAzWlE1VHJJeC02Y093OGE1YmRZWlBRUFRNS1ZjQUtUT29PN1VQT3pqbkNldlFiNi1KQ0IxRnlJV0VmNWNUTjh5UHdCMGluSzBONFBhVGx6UzUyOXlWQzZfMHZ1a3laWjQ5NDdPbUZ0dk9MbmVidVRjZlkwelp1WncxNkt0cmp4a0p4X3pCZW9Kak1GVmYzM245OA?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Microsoft Exchange: Act now as attackers exploit zero-day flaw",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-08T12:26:02Z",
+   "date": "2026-12-07T12:05:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMid0FVX3lxTE4wMk1ZRjJKZkNBSGQyVW1HbkxOTGRCTnVnT19DWndJcDBSM3dvWjdNVXdPWmE1UkFjbG9YU2tCVGR5MzFQVFZxb2dMUEJjVDBkdVhfN1JmRkVPRUhYdjhKNm5OcHVJYndjMUxaWVJsWkQtdXdKbTFr0gF8QVVfeXFMUHgxdUZRWE1wbTZ2VExFdm9zRVZiQWd6aHR3cmZuUFdCMkhPTXNVdlJTY091cS1uQlg3dzdwZUUyVlRQc0Zad1p3dUhJX2FyMlk3T3llQ2NhUFBIVllDMm54NmItanJmWXNHdUFzTkZuMHVNaE1jZHExSFJCaw?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "212,000 Microsoft Exchange Webmail Sites Found Online Amid Active Zero-Day Attacks",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-08T12:26:02Z",
+   "date": "2026-12-08T05:12:07Z"
+  },
+  "https://news.google.com/rss/articles/CBMid0FVX3lxTE5uTmNzd1JaSE5sYUp1SVFuN3NWc0w3TU1LTkdDblladmxUWUliM0phRVU3akZWSC1QWjVFWXM4dmRrV2lrUlduWlNkcGVpQnd6SzZqTVdscE1WRWtKLWQtblpkUUNaVVZxRS15aVE5SmRSdkhISnd30gF3QVVfeXFMTm5OY3N3UlpITmxhSnVJUW43c1ZzTDdNTUtOR0NuWVp2bFRZSWIzSmFFVTdqRlZILVBaNUVZczh2ZGtXaWtSV25aU2RwZWlCd3pLNmpNV2xwTVZFa0otZC1uWmRRQ1pVVnFFLXlpUTlKZFJ2SEhKd3c?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Hackers Exploit Critical Microsoft Exchange Zero-Day to Read and Send Emails Without Login",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-08T12:26:02Z",
+   "date": "2026-12-07T07:47:29Z"
+  },
+  "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVUFyd3NMdTNfTGtmeThKQTloX1llSUFsWlVGTllOcWN5dUg3ZmNxbjZHUmlySS13MWU1Q0JsUUx3VWN6ZEd5REp2elFLcGo0ck5kS0RVX2ZiMGIyQks5M0hHbWlCdUM4cERrUlVZNFFMaDNOVUpuUnRCRF9QSlRFY25hQQ?oc=5": {
+   "verdict": "likely",
+   "cves": [
+    "CVE-2026-145693"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "CVE-2026-145693: Zero-Day in Microsoft Exchange actively exploited",
+   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-08T12:26:02Z",
+   "date": "2026-12-07T09:06:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeWllTjJHb1psejFOZ2tDY3lCZmxNeWZnS3lnam9leG95VHFabnBfWjNISUVxcGVTbmt4cTM1WkZHTDFhSTdqNkNSNFlOZ3JTdmduSlBaTDVDSWtOZ2NLMGFFYUttRHdIdm9mMnEtY2NFWVpFUVlabm0ySTBWd0VBNnAxNDlWb3VLdXp2ZVVDcHZGTGd3TlQ5Q0Robk9YRzNLdjJjYnc5VlYyYVhYUmNHU1p0Z0xDdVpYY0VyZm90RGZjU2dLYWc0c1M0bWhuRzVscFE?oc=5": {
+   "verdict": "likely",
+   "cves": [
+    "CVE-2026-145693"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-08T12:26:02Z",
+   "date": "2026-12-07T06:25:36Z"
+  },
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRXplNEpWOXdVb1ZjRGl5Z0hrcV9sYksteUtkQVc2UjRyUE1JYldOVjZySVJHZWZKTTNqM2VMX0ZIcHhpX0E2bGh5cHNVQmF1dDJCZEdNWnZqN2JPSlFaakZHY1BVaEdNYkt2VVp6SUg3TEdfZmVDTGpWRGR0azItRjgwQVJFeWw5UVZjZ3N0SVhQTkU?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Microsoft Warns of Exploited Exchange Server Spoofing Zero-Day",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-08T12:26:02Z",
+   "date": "2026-12-07T21:19:13Z"
   }
  }
 }
