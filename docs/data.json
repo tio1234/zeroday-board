@@ -1,15 +1,254 @@
 {
- "generated_at": "2026-12-09T23:24:53Z",
+ "generated_at": "2026-12-10T11:28:51Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 63,
-  "confirmed": 48,
+  "total": 60,
+  "confirmed": 45,
   "likely": 0,
   "watch": 15
  },
  "items": [
+  {
+   "id": "ART-101dd64ab8",
+   "cves": [],
+   "title": "Cisco Secure Email Gateway Zero-Day Exploited for Root Access",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-10T11:20:47Z",
+   "sources": [
+    {
+     "name": "SQ Magazine",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1pcVBodGs4dEZydmwtZGNoTmhMUmJKNUN4c1V2cXlmc2V4YnVIeGdhaS12UW5GRDA3aW11U1ctQWFQWmJGREdoRzlrUmxGa05HbGF1ajBoeFJTRE5naHVVTWhKU3F2U2l0MVVBOWJfUDVDeV81WlJDSnBncw?oc=5",
+     "title": "Cisco Secure Email Gateway Zero-Day Exploited for Root Access",
+     "date": "2026-12-10T11:20:47Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-10T11:20:47Z"
+  },
+  {
+   "id": "CVE-2026-131530",
+   "cves": [
+    "CVE-2026-131530"
+   ],
+   "title": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+   "vendor": "Cisco",
+   "product": "Secure Email Gateway",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-09T00:00:00Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+     "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+     "date": "2026-12-10T09:44:22Z",
+     "primary": false
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+     "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+     "date": "2026-12-10T06:20:08Z",
+     "primary": false
+    },
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-09T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-09",
+    "due_date": "2026-12-12",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "rules",
+   "description": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain SMTP headers, which may result in root-level command execution on the underlying operating system.",
+   "last_update": "2026-12-10T09:44:22Z"
+  },
+  {
+   "id": "CVE-2025-20393",
+   "cves": [
+    "CVE-2025-20393"
+   ],
+   "title": "Cisco Multiple Products Improper Input Validation Vulnerability",
+   "vendor": "Cisco",
+   "product": "Multiple Products",
+   "verdict": "confirmed",
+   "reason": "Dilaporkan sebagai zero-day dan tercatat di CISA KEV.",
+   "first_seen": "2026-12-10T09:44:22Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+     "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+     "date": "2026-12-10T09:44:22Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-10T09:44:22Z"
+  },
+  {
+   "id": "CVE-2026-76461",
+   "cves": [
+    "CVE-2026-76461"
+   ],
+   "title": "Cisco Secure Email Gateway SQL Injection Vulnerability",
+   "vendor": "Cisco",
+   "product": "Secure Email Gateway",
+   "verdict": "confirmed",
+   "reason": "Dilaporkan sebagai zero-day dan tercatat di CISA KEV.",
+   "first_seen": "2026-12-10T09:44:22Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+     "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+     "date": "2026-12-10T09:44:22Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-10T09:44:22Z"
+  },
+  {
+   "id": "CVE-2026-76519",
+   "cves": [
+    "CVE-2026-76519"
+   ],
+   "title": "Cisco Secure Email Gateway Relative Path Traversal Vulnerability",
+   "vendor": "Cisco",
+   "product": "Secure Email Gateway",
+   "verdict": "confirmed",
+   "reason": "Dilaporkan sebagai zero-day dan tercatat di CISA KEV.",
+   "first_seen": "2026-12-10T09:44:22Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+     "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+     "date": "2026-12-10T09:44:22Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-10T09:44:22Z"
+  },
+  {
+   "id": "ART-ba958675a7",
+   "cves": [],
+   "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-10T09:44:22Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdDFvZmZSajBkUnBCYUJ3MGU5QkJHN19zamR5TVc4OXQ4MjFnQ3FCaVFPRnBtazE4U01pNnhINXhRaHVYWVhPbURoQlY4VkVqTE5VX0EwenFYWTRkQVBqQkM2bGpmdWNoYlhxc2hTanMwVV9PdjF2WG4yeHQyaDYwbmI0bW9vWFNvZFRBZENmcGVMUjFybmNkbnJQNHRqY1ZvZ043a2NBY0toY2szR0lfX19lVVhuY2dJ0gG-AUFVX3lxTFBKdno0Q2ZkanhfNEhuMXNXRGlqRFB5SWRwS1kyamtYc1QtNFBZRTl5SXJLY25ic1h5VV96NFJWSEdZZ0NuMHNaLVhLVUJaV3F0RGp5enNKNlFXM1NuQVVEUEtxNTA5OWRhblRZMGhWd00zaDR4Q0U4UFg1UGhKR3l6WWhENTJtYVpISmk0cXNCenhvS1dRcnM3Sm9ZRTVRb1UxNmI0ZmV1Z1ctdFIxalRqN0NoeWRhVVVORmZ1aWc?oc=5",
+     "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+     "date": "2026-12-10T09:44:22Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-10T09:44:22Z"
+  },
+  {
+   "id": "CVE-2026-144435",
+   "cves": [
+    "CVE-2026-144435"
+   ],
+   "title": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+   "vendor": "F5",
+   "product": "AI Guardrails and Red Team",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-09T00:00:00Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+     "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+     "date": "2026-12-10T06:25:53Z",
+     "primary": false
+    },
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-09T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-09",
+    "due_date": "2026-12-23",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "rules",
+   "description": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network.",
+   "last_update": "2026-12-10T06:25:53Z"
+  },
+  {
+   "id": "ART-2fe90ef791",
+   "cves": [],
+   "title": "Microsoft Confirms Two Actively Exploited Zero-Days, 1,541 Flaws",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-10T05:13:23Z",
+   "sources": [
+    {
+     "name": "TechJuice",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE94Z2pPengybDNCaUVnSm9rRzZTckx1WlRkZVc2dTUwc1B5dU16VllXSGNyUUtjWnBvQWV1bjNZRENfckVxYTN1MkYzaXhqMk5jMENVY2RrTk1RbHRxWmZqX0Y1dXlZX1p5QnFDV05PWTVvbDY4WHE5S0Ixa3lzQQ?oc=5",
+     "title": "Microsoft Confirms Two Actively Exploited Zero-Days, 1,541 Flaws",
+     "date": "2026-12-10T05:13:23Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-10T05:13:23Z"
+  },
+  {
+   "id": "ART-b97a98f09f",
+   "cves": [],
+   "title": "Microsoft Exchange Zero-Day Remains Unpatched - THE ELEC, Korea Electronics Industry Media",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-09T23:24:23Z",
+   "sources": [
+    {
+     "name": "Google News (EN)",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XZzBTNUVxUWxpQmRSNmhMQXhiMUNMSmdEZzF3QlJfbUdBMXllaWZhWU41d0taOWhXSUw3N0lfVnVyRjdNdnRxYktjOWpHZXloaDFlUEU0cHQyeTBXbkRKV1Baa29PaW8?oc=5",
+     "title": "Microsoft Exchange Zero-Day Remains Unpatched - THE ELEC, Korea Electronics Industry Media",
+     "date": "2026-12-09T23:24:23Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-09T23:24:23Z"
+  },
   {
    "id": "CVE-2026-23871",
    "cves": [
@@ -92,20 +331,6 @@
      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9pOC1OcXJxbkdnN3BjZXVJY2pkTXZuSWFYMEE0RlVROGNVVWQ0THFNRk9fZFV3ckNBZ0FJ?oc=5",
      "title": "Exchange Server OWA Zero-Day (CVE-2026-145693) Actively Exploited: Why Out-of-Support Means Active Exploitation + Video",
      "date": "2026-12-09T10:50:07Z",
-     "primary": false
-    },
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
-     "title": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
-     "date": "2026-12-08T18:58:50Z",
-     "primary": false
-    },
-    {
-     "name": "PaidFreeDroid",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVE9ZaGdUSEVOd1YyTXlIWWIxcnd6NTI3S1V1QndiZXFfWnhnbUNMc0NyYUpoeExfZG9zM3I0QWV5ZldvSkM2clRiQnRFS3A5STc3dmdrcVplR0tHZWNIMFBzSXhPY19qNGxsYkhjQU1HVHdteEMtM0thXzJFWTlrb3JQRWZNeXRBT3RTS2F2WGE5eFVHUy1GR3YwYVpKQQ?oc=5",
-     "title": "Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack: No Patch Yet, Check OWA Mitigation Now",
-     "date": "2026-12-08T05:13:48Z",
      "primary": false
     },
     {
@@ -308,64 +533,6 @@
    "last_update": "2026-12-09T00:00:00Z"
   },
   {
-   "id": "CVE-2026-144435",
-   "cves": [
-    "CVE-2026-144435"
-   ],
-   "title": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
-   "vendor": "F5",
-   "product": "AI Guardrails and Red Team",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-12-09T00:00:00Z",
-   "sources": [
-    {
-     "name": "CISA KEV",
-     "date": "2026-12-09T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-12-09",
-    "due_date": "2026-12-23",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "",
-   "description": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network.",
-   "last_update": "2026-12-09T00:00:00Z"
-  },
-  {
-   "id": "CVE-2026-131530",
-   "cves": [
-    "CVE-2026-131530"
-   ],
-   "title": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
-   "vendor": "Cisco",
-   "product": "Secure Email Gateway",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-12-09T00:00:00Z",
-   "sources": [
-    {
-     "name": "CISA KEV",
-     "date": "2026-12-09T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-12-09",
-    "due_date": "2026-12-12",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "",
-   "description": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain SMTP headers, which may result in root-level command execution on the underlying operating system.",
-   "last_update": "2026-12-09T00:00:00Z"
-  },
-  {
    "id": "ART-0614af7017",
    "cves": [],
    "title": "Microsoft’s December Patches Fix 1,329 Vulnerabilities; Exchange Zero-Day Remains Unpatched",
@@ -386,90 +553,6 @@
    "kev": null,
    "analysis": "rules",
    "last_update": "2026-12-08T21:54:25Z"
-  },
-  {
-   "id": "CVE-2026-139934",
-   "cves": [
-    "CVE-2026-139934"
-   ],
-   "title": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
-   "vendor": "Microsoft",
-   "product": "Azure API Management (APIM)",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-12-04T00:00:00Z",
-   "sources": [
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
-     "title": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
-     "date": "2026-12-08T18:58:50Z",
-     "primary": false
-    },
-    {
-     "name": "CISA KEV",
-     "date": "2026-12-04T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-12-04",
-    "due_date": "2026-12-07",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "rules",
-   "description": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
-   "last_update": "2026-12-08T18:58:50Z"
-  },
-  {
-   "id": "CVE-2026-135312",
-   "cves": [
-    "CVE-2026-135312"
-   ],
-   "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: baru satu sumber. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-08T18:58:50Z",
-   "sources": [
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
-     "title": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
-     "date": "2026-12-08T18:58:50Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-08T18:58:50Z"
-  },
-  {
-   "id": "CVE-2026-20961",
-   "cves": [
-    "CVE-2026-20961"
-   ],
-   "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: baru satu sumber. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-08T18:58:50Z",
-   "sources": [
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
-     "title": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
-     "date": "2026-12-08T18:58:50Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-08T18:58:50Z"
   },
   {
    "id": "ART-826d232ab0",
@@ -560,50 +643,6 @@
    "last_update": "2026-12-08T11:35:20Z"
   },
   {
-   "id": "ART-b183b50b75",
-   "cves": [],
-   "title": "Exchange Zero-Day: CVSS 9.3, KEV Listed, No Patch Yet",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-08T06:29:49Z",
-   "sources": [
-    {
-     "name": "shattered.io",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZzdJQTNaVnBrWDl0YTFCUkcxZ29aU2lpemc0Z3NSYzBESWRkQTJNcDZzY3hjNHFiaWxrY3JORmdiLUxhRWNEYkJVbkJvX3B6V25kazNFdm5uYndheVZleGFpMk8zLTc5OXJLbFpzanNleVhYT3prWVlWdVJqWXdpSDhvbWxCVFZrWVN2VUNUNFl1dndr?oc=5",
-     "title": "Exchange Zero-Day: CVSS 9.3, KEV Listed, No Patch Yet",
-     "date": "2026-12-08T06:29:49Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-08T06:29:49Z"
-  },
-  {
-   "id": "ART-62e1c2da4e",
-   "cves": [],
-   "title": "Researcher discloses unpatched zero-day RCE bug in Zoom's custom video codec",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-08T06:17:07Z",
-   "sources": [
-    {
-     "name": "MLQ.ai",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOemx0MVBzVTJxVV92WF95MDE4VzFKb2w3UlMwSllOZ2h2QXlMeW16WGJiZkdRQldVYldmTVpnWWxjUTVWQnpmeXNaSENuUzI1TW04TFBRSWRZTE9iWTF2N3gzdmIwWkFvQ0hTcEVJM2EyY3lUcWZmUzJmaTNKd1VheExrN2hteGkwYTdTTnZPUlFrYklwWC1JeHRGWmI?oc=5",
-     "title": "Researcher discloses unpatched zero-day RCE bug in Zoom's custom video codec",
-     "date": "2026-12-08T06:17:07Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-08T06:17:07Z"
-  },
-  {
    "id": "CVE-2026-58072",
    "cves": [
     "CVE-2026-58072"
@@ -662,6 +701,35 @@
    "analysis": "rules",
    "description": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.",
    "last_update": "2026-12-05T05:51:09Z"
+  },
+  {
+   "id": "CVE-2026-139934",
+   "cves": [
+    "CVE-2026-139934"
+   ],
+   "title": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+   "vendor": "Microsoft",
+   "product": "Azure API Management (APIM)",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-04T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-04T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-04",
+    "due_date": "2026-12-07",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "rules",
+   "description": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
+   "last_update": "2026-12-04T00:00:00Z"
   },
   {
    "id": "CVE-2026-80326",
@@ -1619,180 +1687,6 @@
    "analysis": "",
    "description": "Check Point Firewall, Multi-Domain Security Management Server, Scalable Platforms, Security Gateway, and Security Management Server contain an incorrect permissions assignment for critical resources vulnerability when the Gaia OS DynamicCLI daemon runs as root and listens on a world-writable local socket without authenticating connecting processes. An authenticated local user can send a command to the socket and have it executed as root.",
    "last_update": "2026-11-13T00:00:00Z"
-  },
-  {
-   "id": "CVE-2026-124194",
-   "cves": [
-    "CVE-2026-124194"
-   ],
-   "title": "Microsoft Office Outlook Missing User Interaction for Potentially Unsafe Action Vulnerability",
-   "vendor": "Microsoft",
-   "product": "Office",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-11-10T00:00:00Z",
-   "sources": [
-    {
-     "name": "CISA KEV",
-     "date": "2026-11-10T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124194",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-11-10",
-    "due_date": "2026-11-24",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "",
-   "description": "Microsoft Office Outlook contains a missing user interaction for potentially unsafe action vulnerability that allows an unauthorized attacker to perform spoofing over a network.",
-   "last_update": "2026-11-10T00:00:00Z"
-  },
-  {
-   "id": "CVE-2026-111793",
-   "cves": [
-    "CVE-2026-111793"
-   ],
-   "title": "Openwave Messaging Limited Webtop Media Transcoder Incorrect Resource Transfer Between Spheres Vulnerability",
-   "vendor": "Openwave Messaging Limited",
-   "product": "Webtop Media Transcoder",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-11-10T00:00:00Z",
-   "sources": [
-    {
-     "name": "CISA KEV",
-     "date": "2026-11-10T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111793",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-11-10",
-    "due_date": "2026-11-24",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "",
-   "description": "Openwave Messaging Limited Webtop Media Transcoder contains an incorrect resource transfer between spheres vulnerability that may allow an authenticated user to process and convert unintended document types if bypassing the Webmail experience.",
-   "last_update": "2026-11-10T00:00:00Z"
-  },
-  {
-   "id": "CVE-2026-20320",
-   "cves": [
-    "CVE-2026-20320"
-   ],
-   "title": "Cisco BroadWorks Improper Restriction of XML External Entity Reference Vulnerability",
-   "vendor": "Cisco",
-   "product": "BroadWorks",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-11-10T00:00:00Z",
-   "sources": [
-    {
-     "name": "CISA KEV",
-     "date": "2026-11-10T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-20320",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-11-10",
-    "due_date": "2026-11-24",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "rules",
-   "description": "Cisco BroadWorks contains an improper restriction of XML external entity reference vulnerability that could allow an unauthenticated, remote attacker to read sensitive configuration information on an affected system.",
-   "last_update": "2026-11-10T00:00:00Z"
-  },
-  {
-   "id": "CVE-2026-111560",
-   "cves": [
-    "CVE-2026-111560"
-   ],
-   "title": "Barracuda Networks Multiple Products OS Command Injection Vulnerability",
-   "vendor": "Barracuda Networks",
-   "product": "Multiple Products",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-11-10T00:00:00Z",
-   "sources": [
-    {
-     "name": "CISA KEV",
-     "date": "2026-11-10T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111560",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-11-10",
-    "due_date": "2026-11-13",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "",
-   "description": "Barracuda Networks Email Security Gateway (ESG), Load Balancer, Application Delivery Controller (ADC), Message Archiver (BMA), WAF Control Center (WCC), Web Application Firewall (WAF), and Web Security Gateway (WSG) contain an OS command injection vulnerability. This vulnerability could allow an authenticated administrator to inject OS commands that execute with root privileges when the crafted timezone value is subsequently processed. This vulnerability can be chained with CVE-2026-116606",
-   "last_update": "2026-11-10T00:00:00Z"
-  },
-  {
-   "id": "CVE-2026-116606",
-   "cves": [
-    "CVE-2026-116606"
-   ],
-   "title": "Barracuda Networks Email Security Gateway (ESG) Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-   "vendor": "Barracuda Networks",
-   "product": "Barracuda Email Security Gateway (ESG)",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-11-10T00:00:00Z",
-   "sources": [
-    {
-     "name": "CISA KEV",
-     "date": "2026-11-10T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116606",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-11-10",
-    "due_date": "2026-11-13",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "",
-   "description": "Barracuda Networks Email Security Gateway (ESG) contains an authentication bypass using an alternate path or channel that could allow an unauthenticated remote attacker to invoke a configuration-import function and restore a crafted, compatible backup archive, resulting in unauthorized modification of the appliance’s global configuration. This vulnerability can be chained with CVE-2026-111560.",
-   "last_update": "2026-11-10T00:00:00Z"
-  },
-  {
-   "id": "CVE-2026-125350",
-   "cves": [
-    "CVE-2026-125350"
-   ],
-   "title": "Google Chromium Use-After-Free Vulnerability",
-   "vendor": "Google",
-   "product": "Chromium",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-11-10T00:00:00Z",
-   "sources": [
-    {
-     "name": "CISA KEV",
-     "date": "2026-11-10T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125350",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-11-10",
-    "due_date": "2026-11-24",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "",
-   "description": "Google Chromium contains a use-after-free vulnerability in the XML component that could allow a remote attacker to execute arbitrary code inside the sandbox via a specially crafted webpage. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.",
-   "last_update": "2026-11-10T00:00:00Z"
   }
  ],
  "analysis_cache": {
@@ -5787,6 +5681,159 @@
    "rv": 4,
    "analyzed_at": "2026-12-09T23:24:53Z",
    "date": "2026-12-09T08:54:06Z"
+  },
+  "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/": {
+   "verdict": "likely",
+   "cves": [
+    "CVE-2025-20393",
+    "CVE-2026-131530",
+    "CVE-2026-76461",
+    "CVE-2026-76519"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-10T11:28:51Z",
+   "date": "2026-12-10T09:44:22Z"
+  },
+  "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html": {
+   "verdict": "likely",
+   "cves": [
+    "CVE-2026-144435"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-10T11:28:51Z",
+   "date": "2026-12-10T06:25:53Z"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html": {
+   "verdict": "likely",
+   "cves": [
+    "CVE-2026-131530"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-10T11:28:51Z",
+   "date": "2026-12-10T06:20:08Z"
+  },
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdDFvZmZSajBkUnBCYUJ3MGU5QkJHN19zamR5TVc4OXQ4MjFnQ3FCaVFPRnBtazE4U01pNnhINXhRaHVYWVhPbURoQlY4VkVqTE5VX0EwenFYWTRkQVBqQkM2bGpmdWNoYlhxc2hTanMwVV9PdjF2WG4yeHQyaDYwbmI0bW9vWFNvZFRBZENmcGVMUjFybmNkbnJQNHRqY1ZvZ043a2NBY0toY2szR0lfX19lVVhuY2dJ0gG-AUFVX3lxTFBKdno0Q2ZkanhfNEhuMXNXRGlqRFB5SWRwS1kyamtYc1QtNFBZRTl5SXJLY25ic1h5VV96NFJWSEdZZ0NuMHNaLVhLVUJaV3F0RGp5enNKNlFXM1NuQVVEUEtxNTA5OWRhblRZMGhWd00zaDR4Q0U4UFg1UGhKR3l6WWhENTJtYVpISmk0cXNCenhvS1dRcnM3Sm9ZRTVRb1UxNmI0ZmV1Z1ctdFIxalRqN0NoeWRhVVVORmZ1aWc?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-10T11:28:51Z",
+   "date": "2026-12-10T09:44:22Z"
+  },
+  "https://news.google.com/rss/articles/CBMie0FVX3lxTE1pcVBodGs4dEZydmwtZGNoTmhMUmJKNUN4c1V2cXlmc2V4YnVIeGdhaS12UW5GRDA3aW11U1ctQWFQWmJGREdoRzlrUmxGa05HbGF1ajBoeFJTRE5naHVVTWhKU3F2U2l0MVVBOWJfUDVDeV81WlJDSnBncw?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Cisco Secure Email Gateway Zero-Day Exploited for Root Access",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-10T11:28:51Z",
+   "date": "2026-12-10T11:20:47Z"
+  },
+  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XZzBTNUVxUWxpQmRSNmhMQXhiMUNMSmdEZzF3QlJfbUdBMXllaWZhWU41d0taOWhXSUw3N0lfVnVyRjdNdnRxYktjOWpHZXloaDFlUEU0cHQyeTBXbkRKV1Baa29PaW8?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Microsoft Exchange Zero-Day Remains Unpatched - THE ELEC, Korea Electronics Industry Media",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-10T11:28:51Z",
+   "date": "2026-12-09T23:24:23Z"
+  },
+  "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdjU3NmZTb0lGYTlxMlFUcXBMXzEtcGtKLUc2aEIzZFpMdmItcVY2cDdUYWZfMVVRdmJyUDhib19ZNmc1Rl9aOXBtR1NNRHhDMHlYdENURkRBTk1kck9JcUlTRkh4ZDJ4ZGEwMWZkVjdFeHVGN3RXVlFTQjVTSlRWekRlQ1F5LVdyYzktNFNBa0c1NnQ0THBzdS1qZTZTWDVySTZSSzZxSG9XM2p0LThIWENYMnJBd1ZIeFVZLUtHODJVSnU0OEpqM1g3YnVfdU9wWF9UUjh0RzA1ZFlNazBRN01aMEZqdw?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Hawk's two wins highlight 2-0 day for short-handed Eagles",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-10T11:28:51Z",
+   "date": "2026-12-10T01:56:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMid0FVX3lxTFBpUHVlQVdSOVowTzRRc2dPblRGamNZR0JQa00yd3hhb1BkZ3R1dTRzRDNkVW9MRDlWbTNQYVV3NzMxSlZvNG1mcS1FRlIwWlJUVGxBUVl0MUdtU3dUTEhnQTExb05CQkw3U2xXY1V3ZEtMbVYySlN30gF8QVVfeXFMTXZfbnB0YkRLNmw1b3o3T0plZ0Y3VVU3b0x6OGRhOGVZMmphTV94aGppa3lnUGhZb0pMWmx3MlZOUVJIcW0tQy1lRTYzMFA5SW1pZmdhaWZhRnN5Y291aGhGc0tyQ2xJODFBanJIQURwY1YxZ3hRcUhfRTF2Uw?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Critical Microsoft IIS NemesIIS Vulnerability Actively Exploited in the Wild",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-10T11:28:51Z",
+   "date": "2026-12-09T12:55:36Z"
+  },
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbjVEOUstdGt6cmV3aVVabjRMTHVST01GYWFtZ1g1U0tvUmIxQUo5dnQ3enZDTGg5aU1uNy15QmxUckVfcU1Fd3k1aFhncERJLWRZckRrcTBWU2dLdkhkbHhLOEg2MlhKQklfY2tuc1daUjdPSzJ4c0FVN0l3aW5xSm9xYV94cHFpSFQ4aEJORmNxRzVUNkY0?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Hacker exploits zero-day in Apereo single sign-on service in AI-assisted blitz",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-10T11:28:51Z",
+   "date": "2026-12-08T16:10:12Z"
+  },
+  "https://news.google.com/rss/articles/CBMiggFBVV95cUxQX29VeTRlRFUyejJYQjd1eFBGZ0NSWUxDQnloeVo1ZTBVSmNfaDZKbTFRdm9nZ21EbHVFTTI4RzRteXlmUFl6ZGlKUl9hb2x1ME10UllhUm0yNXV4VklQRE5SOUxweUJnSUZzMlpJMTlTbmNDOUcxRUF1cDExWk5fcXZB0gGHAUFVX3lxTE5HREhKTFZRS1N5SU5YRVZhTXpZeUp4b1ZoUmYxd2dYbmdTb3VyYnNpWWh5d0UwTkJDdnZxcHp4elNzOUJycDNScGV3MXMwQzNOX0ZybXNSWHoxWVQ0aTRvVHc2LVdMemJqbzBIMVhqdUNZcXMzQ1I3WDBVcTFDRkloRExOdzhwcw?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "35,000 Microsoft Exchange Email Servers Still Open to Zero-Day Attacks",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-10T11:28:51Z",
+   "date": "2026-12-10T09:12:25Z"
+  },
+  "https://news.google.com/rss/articles/CBMifkFVX3lxTE94Z2pPengybDNCaUVnSm9rRzZTckx1WlRkZVc2dTUwc1B5dU16VllXSGNyUUtjWnBvQWV1bjNZRENfckVxYTN1MkYzaXhqMk5jMENVY2RrTk1RbHRxWmZqX0Y1dXlZX1p5QnFDV05PWTVvbDY4WHE5S0Ixa3lzQQ?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Microsoft Confirms Two Actively Exploited Zero-Days, 1,541 Flaws",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-10T11:28:51Z",
+   "date": "2026-12-10T05:13:23Z"
+  },
+  "https://news.google.com/rss/articles/CBMifEFVX3lxTFA5NjB6SzVpWmU2U3dWNXFYVjN1ZjJxbFZjOE5nNGhTRDRjUXZFQVNSWDVTWUJ0cDRoV3gxWVc5d2ZvS05qeXVfTFFpYTVfVWs4d29QRVB5T2xycERyMzRFaWNjZHV3M0VNeG1aUHJrNU05djB6ZEJ2c1BMRnLSAXxBVV95cUxQOTYweks1aVplNlN3VjVxWFYzdWYycWxWYzhOZzRoU0Q0Y1F2RUFTUlg1U1lCdHA0aFd4MVlXOXdmb0tOanl1X0xRaWE1X1VrOHdvUEVQeU9scnBEcjM0RWljY2R1dzNFTXhtWlByazVNOXYwemRCdnNQTEZy?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Microsoft December 2026 Patch Tuesday Fixes a Massive 1,326 Vulnerabilities, Including 2 Zero-Days",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-10T11:28:51Z",
+   "date": "2026-12-08T18:34:15Z"
   }
  }
 }
