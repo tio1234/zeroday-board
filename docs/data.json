@@ -1,15 +1,320 @@
 {
- "generated_at": "2026-12-10T11:28:51Z",
+ "generated_at": "2026-12-11T04:41:20Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 60,
-  "confirmed": 45,
+  "total": 66,
+  "confirmed": 49,
   "likely": 0,
-  "watch": 15
+  "watch": 17
  },
  "items": [
+  {
+   "id": "ART-0260935598",
+   "cves": [],
+   "title": "Cisco warns of actively exploited zero-day flaw in secure email gateways",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-10T22:35:50Z",
+   "sources": [
+    {
+     "name": "SC Media",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX2lyNWZBa3hMVGpsNTlrRXhYWG9aZkJHd1FXREJCNUxpSVBKdlc5cU5STnBfVV9WSG5GeWZieHZPelctNmJBdUJjakZVbzhyZ0h6VXlBTDRZUEE5TE9XeE9aWWh1THBJbEpXc2l2UWkwUmdDUUlNLWl1QTFFUEhFMFJCbDEwWG5EWk42WDhYR3ZBWkMtRlBSRGVMd1ZMS0pLTXp5eg?oc=5",
+     "title": "Cisco warns of actively exploited zero-day flaw in secure email gateways",
+     "date": "2026-12-10T22:35:50Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-10T22:35:50Z"
+  },
+  {
+   "id": "CVE-2026-105519",
+   "cves": [
+    "CVE-2026-105519"
+   ],
+   "title": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+   "vendor": "Microsoft",
+   "product": "Windows",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-10T00:00:00Z",
+   "sources": [
+    {
+     "name": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVnhMS3FzbW4xR1FLbmlHVnpTR2E4b3VXbWFWZ2pOMXVwRTk3UndUTnRhN25pUXFLdXVOcVBub3NVcGdxZ1U3ak9DcF9JcFlXczhPbEhrbEo3dmJ1eURuam5RUkdOb0pIU2dHby05TkdNYjRad0l0QnlMQXB5VTM4aXQtSEs3R05vaWt2aWIzLU4?oc=5",
+     "title": "Microsoft Says Windows Flaw CVE-2026-105519 Is Exploited in the Wild",
+     "date": "2026-12-10T21:02:00Z",
+     "primary": false
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+     "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+     "date": "2026-12-10T20:18:19Z",
+     "primary": false
+    },
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-10T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-10",
+    "due_date": "2026-12-13",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "rules",
+   "description": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.",
+   "last_update": "2026-12-10T21:02:00Z"
+  },
+  {
+   "id": "ART-007084d073",
+   "cves": [],
+   "title": "Microsoft Patches Exploited IIS Zero Day Vulnerability",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-10T20:55:00Z",
+   "sources": [
+    {
+     "name": "SuaraGarut.ID",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEWnBTZ3BTNXJaSFZya1k0UHQxSFV0T2x5ZU9JY29lTnpreHQtUVhRalNqd2pxRTRjSkRxOVRqOEMtZ1d6dUtXTXR4Vms5dmp2dW1MeV9LV0R2OXA1a2lTZ2ljdTFLdw?oc=5",
+     "title": "Microsoft Patches Exploited IIS Zero Day Vulnerability",
+     "date": "2026-12-10T20:55:00Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-10T20:55:00Z"
+  },
+  {
+   "id": "ART-4a7eab2502",
+   "cves": [],
+   "title": "Microsoft Patches Exploited IIS Zero Day Vulnerability",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-10T20:54:00Z",
+   "sources": [
+    {
+     "name": "cwibc.co.id",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JakthTWhpcjNzRzMtZWttZFNXcGNXSjR2YVdyeGVmclRzMTVEZ2MxUEhSYmVrVTE4NlIya3Ywb1hCUVJKNDVhTE5yWXB3UzNyVGZwaVZndVB6Z1lGb1BlTA?oc=5",
+     "title": "Microsoft Patches Exploited IIS Zero Day Vulnerability",
+     "date": "2026-12-10T20:54:00Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-10T20:54:00Z"
+  },
+  {
+   "id": "ART-e2aa73bd16",
+   "cves": [],
+   "title": "Microsoft Patches Exploited IIS Zero-Day Vulnerability",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-10T20:53:00Z",
+   "sources": [
+    {
+     "name": "Demokratis.co.id",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11N3lnZnkzWHFsOUFhVTVDSnoteWxqZFVvV040cFJHWVdVZ1p4OFdQUFpRaEhkbE5vd1UwZ2Rib1l0Rnp2dWJ6TmlXYnQyakMwcmY1OWFhUmVXVkZ2TDAtbFBEemMzRUFyalE?oc=5",
+     "title": "Microsoft Patches Exploited IIS Zero-Day Vulnerability",
+     "date": "2026-12-10T20:53:00Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-10T20:53:00Z"
+  },
+  {
+   "id": "CVE-2026-142748",
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "title": "Microsoft .NET Framework Code Injection Vulnerability",
+   "vendor": "Microsoft",
+   "product": ".NET Framework",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-08T19:03:53Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+     "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+     "date": "2026-12-10T20:18:19Z",
+     "primary": false
+    },
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-09T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-09",
+    "due_date": "2026-12-12",
+    "ransomware": "Known",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "rules",
+   "description": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
+   "last_update": "2026-12-10T20:18:19Z"
+  },
+  {
+   "id": "ART-edb2cd133a",
+   "cves": [],
+   "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-10T20:18:19Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSUt5QXdSbmN3ektJTGhqeUdsWUdyRGNmNVFXQi1GX2t2R3pHOU9hOGplNG1WZzJHWDVkNGJHaDhJT1puY1F5VVdJNVpMLTYwcGY3c0YyMGctVnowejJzMkg3cHpYaWdCX3lxQWJIYWlVRlBCY2c1WkZCcTNBcVNIS2lIdkljMEpHemtFSE9wZGxvR19VLURzaTNhWE85Xy1TZ3dSNGJqZkVWaEJ5Vm9lSjVLTzMtVDN4T1V2U2h6TmZGZw?oc=5",
+     "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+     "date": "2026-12-10T20:18:19Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-10T20:18:19Z"
+  },
+  {
+   "id": "CVE-2026-147577",
+   "cves": [
+    "CVE-2026-147577"
+   ],
+   "title": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+   "vendor": "Fortinet",
+   "product": "FortiAnalyzer and FortiManager",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-10T00:00:00Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+     "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+     "date": "2026-12-10T18:44:25Z",
+     "primary": false
+    },
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-10T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-10",
+    "due_date": "2026-12-13",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "rules",
+   "description": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
+   "last_update": "2026-12-10T18:44:25Z"
+  },
+  {
+   "id": "CVE-2026-0342",
+   "cves": [
+    "CVE-2026-0342"
+   ],
+   "title": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+   "vendor": "Palo Alto Networks",
+   "product": "PAN-OS",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-10T00:00:00Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+     "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+     "date": "2026-12-10T18:18:28Z",
+     "primary": false
+    },
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-10T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-10",
+    "due_date": "2026-12-24",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "rules",
+   "description": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
+   "last_update": "2026-12-10T18:18:28Z"
+  },
+  {
+   "id": "ART-ffa40d6019",
+   "cves": [],
+   "title": "Cisco Warns of Exploited Secure Email Gateway Zero-Day",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-10T14:40:02Z",
+   "sources": [
+    {
+     "name": "UrduPoint",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQ1JkeUdfbTl6aUhfQWdTaWNwT1dyUU85WnpLRkU5M2xsWDB0S24xUmlDMGFudUNvVXBjLXZWWlZ6THBjdFg2amJSVEJzOTE2b3V2WXpPbjQtMm1XYUFVcGlYOEdJRE54MzU5N2k1NmwxUjM4SHlFN2ZtWTc1dzBNbEpjUHFkVnJuSEw4MngzQUxiMEh3SEdpWU9EWkt6czlLZ3Z5X1RkMXlWLWRJRGlKejc1ZE9iUVJjZ01obGtKb0lJYzQ?oc=5",
+     "title": "Cisco Warns of Exploited Secure Email Gateway Zero-Day",
+     "date": "2026-12-10T14:40:02Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-10T14:40:02Z"
+  },
+  {
+   "id": "ART-4dde3f4a2f",
+   "cves": [],
+   "title": "Microsoft Exchange Server December Security Updates Leave Critical Zero-Day Unpatched",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-09T08:33:38Z",
+   "sources": [
+    {
+     "name": "GBHackers News",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5YU92dkNTaWRrVkhqSDNwNmoxa0xDZWJwSjc3WHBidnV6SjZ0eXBLbElJSHZvYm01RTB6RU01Z29rLU82Z0tCYnRMZEpIQVIydGp5TFBIOEJCRERWTHZqUy12NVl3ZC1PTjRQR3UxNmlkRkFtVzBJaG1VdVV1cGvSAYQBQVVfeXFMTllHRlMzVTcwbHBhaS1yMFZuck54dlBJaVZrSW9iTGFRb2g3TnRVY3pOQTVFT0RMY2tUZmVaVzRwam1HVEY5MWpzc1NKWklYc3FwWEJlZmpYY1FqcXVhUlluaTF2YTh1RjZMd096YmY3bjF4bW9BNktuMnU5QjNqbmwxY0lE?oc=5",
+     "title": "Microsoft Exchange Server December Security Updates Leave Critical Zero-Day Unpatched",
+     "date": "2026-12-10T13:48:30Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-10T13:48:30Z"
+  },
   {
    "id": "ART-101dd64ab8",
    "cves": [],
@@ -170,6 +475,28 @@
    "last_update": "2026-12-10T09:44:22Z"
   },
   {
+   "id": "ART-a5a93fd232",
+   "cves": [],
+   "title": "Zscaler Warns Cairn AI Hackers Exploited Zero-Day in Campaign Targeting Over 50 Organizations",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-10T09:28:24Z",
+   "sources": [
+    {
+     "name": "Cyber Press",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10T2NYc25wWGZxMG5IS0lzSUM3eGlEZFRnTndCU3pzMUdBNmlMOTVGc3NtSDFIR2EybFF6aXZ0QUlWSTlQci1KZi1BWFFPVmpfTGdkZjhsVElVYjllU0tERmFvVEhxeHBW0gFoQVVfeXFMTXRPY1hzbnBYZnEwbkhLSXNJQzd4aURkVGdOd0JTenMxR0E2aUw5NUZzc21IMUhHYTJsUXppdnRBSVZJOVByLUpmLUFYUU9Wal9MZ2RmOGxUSVViOWVTS0RGYW9USHF4cFY?oc=5",
+     "title": "Zscaler Warns Cairn AI Hackers Exploited Zero-Day in Campaign Targeting Over 50 Organizations",
+     "date": "2026-12-10T09:28:24Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-10T09:28:24Z"
+  },
+  {
    "id": "CVE-2026-144435",
    "cves": [
     "CVE-2026-144435"
@@ -219,13 +546,42 @@
      "name": "TechJuice",
      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE94Z2pPengybDNCaUVnSm9rRzZTckx1WlRkZVc2dTUwc1B5dU16VllXSGNyUUtjWnBvQWV1bjNZRENfckVxYTN1MkYzaXhqMk5jMENVY2RrTk1RbHRxWmZqX0Y1dXlZX1p5QnFDV05PWTVvbDY4WHE5S0Ixa3lzQQ?oc=5",
      "title": "Microsoft Confirms Two Actively Exploited Zero-Days, 1,541 Flaws",
-     "date": "2026-12-10T05:13:23Z",
+     "date": "2026-12-10T05:13:24Z",
      "primary": false
     }
    ],
    "kev": null,
    "analysis": "rules",
-   "last_update": "2026-12-10T05:13:23Z"
+   "last_update": "2026-12-10T05:13:24Z"
+  },
+  {
+   "id": "CVE-2026-136858",
+   "cves": [
+    "CVE-2026-136858"
+   ],
+   "title": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+   "vendor": "JetBrains",
+   "product": "TeamCity",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-10T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-10T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-10",
+    "due_date": "2026-12-13",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "",
+   "description": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts.",
+   "last_update": "2026-12-10T00:00:00Z"
   },
   {
    "id": "ART-b97a98f09f",
@@ -321,13 +677,6 @@
    "sources": [
     {
      "name": "Howl.Link",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4yXzNVbGttZkNJMTFFeVU1aTJPdVJIYXVlcnEwNG1uOTV1bmdyUlJOaHRvMGx4OEotS3pJ?oc=5",
-     "title": "Active Exploitation of Exchange OWA Zero-Day CVE-2026-145693 Leaves Over 211,000 Webmail Endpoints Exposed + Video",
-     "date": "2026-12-09T14:16:48Z",
-     "primary": false
-    },
-    {
-     "name": "Howl.Link",
      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9pOC1OcXJxbkdnN3BjZXVJY2pkTXZuSWFYMEE0RlVROGNVVWQ0THFNRk9fZFV3ckNBZ0FJ?oc=5",
      "title": "Exchange Server OWA Zero-Day (CVE-2026-145693) Actively Exploited: Why Out-of-Support Means Active Exploitation + Video",
      "date": "2026-12-09T10:50:07Z",
@@ -355,7 +704,7 @@
    },
    "analysis": "rules",
    "description": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user.",
-   "last_update": "2026-12-09T14:16:48Z"
+   "last_update": "2026-12-09T10:50:07Z"
   },
   {
    "id": "ART-e6af06ee15",
@@ -400,28 +749,6 @@
    "kev": null,
    "analysis": "rules",
    "last_update": "2026-12-09T08:54:06Z"
-  },
-  {
-   "id": "ART-4dde3f4a2f",
-   "cves": [],
-   "title": "Microsoft Exchange Server December Security Updates Leave Critical Zero-Day Unpatched",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-09T08:33:38Z",
-   "sources": [
-    {
-     "name": "GBHackers News",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5YU92dkNTaWRrVkhqSDNwNmoxa0xDZWJwSjc3WHBidnV6SjZ0eXBLbElJSHZvYm01RTB6RU01Z29rLU82Z0tCYnRMZEpIQVIydGp5TFBIOEJCRERWTHZqUy12NVl3ZC1PTjRQR3UxNmlkRkFtVzBJaG1VdVV1cGvSAYQBQVVfeXFMTllHRlMzVTcwbHBhaS1yMFZuck54dlBJaVZrSW9iTGFRb2g3TnRVY3pOQTVFT0RMY2tUZmVaVzRwam1HVEY5MWpzc1NKWklYc3FwWEJlZmpYY1FqcXVhUlluaTF2YTh1RjZMd096YmY3bjF4bW9BNktuMnU5QjNqbmwxY0lE?oc=5",
-     "title": "Microsoft Exchange Server December Security Updates Leave Critical Zero-Day Unpatched",
-     "date": "2026-12-09T08:33:38Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-09T08:33:38Z"
   },
   {
    "id": "ART-25857bafde",
@@ -475,35 +802,6 @@
    "last_update": "2026-12-09T00:00:00Z"
   },
   {
-   "id": "CVE-2026-142748",
-   "cves": [
-    "CVE-2026-142748"
-   ],
-   "title": "Microsoft .NET Framework Code Injection Vulnerability",
-   "vendor": "Microsoft",
-   "product": ".NET Framework",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-12-08T19:03:53Z",
-   "sources": [
-    {
-     "name": "CISA KEV",
-     "date": "2026-12-09T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-12-09",
-    "due_date": "2026-12-12",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "rules",
-   "description": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
-   "last_update": "2026-12-09T00:00:00Z"
-  },
-  {
    "id": "CVE-2026-145717",
    "cves": [
     "CVE-2026-145717"
@@ -531,116 +829,6 @@
    "analysis": "",
    "description": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.",
    "last_update": "2026-12-09T00:00:00Z"
-  },
-  {
-   "id": "ART-0614af7017",
-   "cves": [],
-   "title": "Microsoft’s December Patches Fix 1,329 Vulnerabilities; Exchange Zero-Day Remains Unpatched",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-08T21:54:25Z",
-   "sources": [
-    {
-     "name": "Howl.Link",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5uU0xzV1pFUW1XQjRJUTljV1R3bWpzZHlRX2ZydXVWRjBERHVhTFpiOUhpOWlHWW5xUjQ4?oc=5",
-     "title": "Microsoft’s December Patches Fix 1,329 Vulnerabilities; Exchange Zero-Day Remains Unpatched",
-     "date": "2026-12-08T21:54:25Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-08T21:54:25Z"
-  },
-  {
-   "id": "ART-826d232ab0",
-   "cves": [],
-   "title": "Microsoft Issues Mitigation For Exploited Exchange Server Zero-day",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-08T15:24:40Z",
-   "sources": [
-    {
-     "name": "Dataconomy",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOFh0ZTlTazZxX1lxU3ZuaTZGWW9Db0s2V2s4dDVEb19UMW81V1pacGhiVlpibVZPOXV3TWdZU1F2ZktRbWEwUVYtcHc2ZW9MNFpmWW5kR3ljbWpXaEVnWXFWVUFCVGtRYWJQVWlVNjE0ajVjTFlSSDlBX2taWEFqY2tiSWJVNzMyRE1KWDBfRmxqS2Fxd1hv?oc=5",
-     "title": "Microsoft Issues Mitigation For Exploited Exchange Server Zero-day",
-     "date": "2026-12-08T15:24:40Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-08T15:24:40Z"
-  },
-  {
-   "id": "ART-743b3bf135",
-   "cves": [],
-   "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-08T15:01:00Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM0pfcFgtMUF4TW95RjlnWUFIMFNDWmtTckZWVEFLQkxPdllsMjhUMnJ6WGJmcUJ4V0dhM1FWMmFZLUZ2bGZZcWtMSEN4OUJXREJGNGIzRUEycm16T0NCblEyV2dfWVhhdEt4Wmw0SXFTTWVVdmtwTFYxclNuN1k0QTY5cVlud2tDUm5oWHZvXzh1bFdseDhvbWVBUFcwdm1CV0NFcVpyWlRCWlRKYUhfWlp1Z1o1bXpicGszSA?oc=5",
-     "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
-     "date": "2026-12-08T15:01:00Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-08T15:01:00Z"
-  },
-  {
-   "id": "ART-fc1b5e6e83",
-   "cves": [],
-   "title": "Microsoft Exchange Zero-Day Lets Hackers Hijack Email And There's No Patch",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-08T14:26:00Z",
-   "sources": [
-    {
-     "name": "HotHardware",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeVBZalRHV0ZlSmE3am5XUkdwUVlBaUNPeThrdG9rWEpFbWVMMG9nelRUeGE4QjVJMEc2NVdxUmR0R3dwMENESEJmLU1Id1Z3THA1S0lEeVB4T2NDTmRHelVWQ2tLbDZjblZCSjR3X2pqN1Q2ZEdXMi1sSGU1enB2SFZfaTNlSWJtSnEtZ3VsQlZrTXRxWm45THpXLWZTTWdrSmcyVw?oc=5",
-     "title": "Microsoft Exchange Zero-Day Lets Hackers Hijack Email And There's No Patch",
-     "date": "2026-12-08T14:26:00Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-08T14:26:00Z"
-  },
-  {
-   "id": "ART-9434573c34",
-   "cves": [],
-   "title": "CISA orders feds to mitigate exploited Exchange zero-day by Thursday",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-08T11:35:20Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUkNKY2hDWGJkd0VzeUNrellSdnkwcUNzRXhsZTdQX3hfNkgwSlA0WHZOSFpOM3Rjc3hEeGQ4eV9RdmlZRFZ6NU5mLTNMbndzNzkteEMyT2czdXJZUmRxcmR3a3hFZXZ3WW9nUUFSWk44d19YT3ZMYlZreWppNnRVMjEwWmJpVjdaamVkUmRlMXk0MmlZNk5HanRndm9zM1VDWmpRZjFQelF2a2pOd0RXQWFB0gG3AUFVX3lxTE12OHhlZzFobHNBTWpjOXNVSTVmTXFEOUd5cWxPOHRxOWNTWnZEYjdzNExkUmY2QnpQMVh0RmtJU0YzZ3U2TG9sRmlyajJSeXNRMHNlQWU0VDJKaEd2R1kxbU5UX05LX2tqQTk0VDh2MlRrdlRDWXR5MnFOT1pFdTNLR2t1emRKYWRuUXpkbXRyQWZCYklsMkRkUFcteURqVHJkZ1NBbm5Hb1F4SXlhbVJiWU9XMnBKUQ?oc=5",
-     "title": "CISA orders feds to mitigate exploited Exchange zero-day by Thursday",
-     "date": "2026-12-08T11:35:20Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-08T11:35:20Z"
   },
   {
    "id": "CVE-2026-58072",
@@ -5834,6 +6022,309 @@
    "rv": 4,
    "analyzed_at": "2026-12-10T11:28:51Z",
    "date": "2026-12-08T18:34:15Z"
+  },
+  "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/": {
+   "verdict": "likely",
+   "cves": [
+    "CVE-2026-105519",
+    "CVE-2026-142748"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-11T04:41:20Z",
+   "date": "2026-12-10T20:18:19Z"
+  },
+  "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html": {
+   "verdict": "likely",
+   "cves": [
+    "CVE-2026-147577"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-11T04:41:20Z",
+   "date": "2026-12-10T18:44:25Z"
+  },
+  "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html": {
+   "verdict": "likely",
+   "cves": [
+    "CVE-2026-0342"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-11T04:41:20Z",
+   "date": "2026-12-10T18:18:28Z"
+  },
+  "https://www.helpnetsecurity.com/2026/12/10/fortinet-f5-palo-alto-attacks-confirmed/": {
+   "verdict": "rejected",
+   "cves": [
+    "CVE-2026-147577"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "Fortinet, F5 and Palo Alto Networks confirm attacks on their products",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-11T04:41:20Z",
+   "date": "2026-12-10T14:50:46Z"
+  },
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX2lyNWZBa3hMVGpsNTlrRXhYWG9aZkJHd1FXREJCNUxpSVBKdlc5cU5STnBfVV9WSG5GeWZieHZPelctNmJBdUJjakZVbzhyZ0h6VXlBTDRZUEE5TE9XeE9aWWh1THBJbEpXc2l2UWkwUmdDUUlNLWl1QTFFUEhFMFJCbDEwWG5EWk42WDhYR3ZBWkMtRlBSRGVMd1ZMS0pLTXp5eg?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Cisco warns of actively exploited zero-day flaw in secure email gateways",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-11T04:41:20Z",
+   "date": "2026-12-10T22:35:50Z"
+  },
+  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSUt5QXdSbmN3ektJTGhqeUdsWUdyRGNmNVFXQi1GX2t2R3pHOU9hOGplNG1WZzJHWDVkNGJHaDhJT1puY1F5VVdJNVpMLTYwcGY3c0YyMGctVnowejJzMkg3cHpYaWdCX3lxQWJIYWlVRlBCY2c1WkZCcTNBcVNIS2lIdkljMEpHemtFSE9wZGxvR19VLURzaTNhWE85Xy1TZ3dSNGJqZkVWaEJ5Vm9lSjVLTzMtVDN4T1V2U2h6TmZGZw?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-11T04:41:20Z",
+   "date": "2026-12-10T20:18:19Z"
+  },
+  "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNazBHY0lwQy1YaVk2ZmxreGo2RTNSS1JvdU9jQldkdEV3VFdtSTMtNU9NZDBRcXotQXIzbVc2cUJCS2U2eVhsd0lEdHdZZTZ1bDIxN2NVdlhDaDNjamxaWWlJMUF3ZnBhM3pHMWM5VDJqS2RsbzFRQnZYZmxPTVpYRGJha255UVl0M3RuUTBmSWNOOFlHb0hzM0o0b1N6ektiek9xV19Vdm9rdWJ0Z3ZsREtyRmtMVHNmOHNPalRETzBwUlloR2tXSXJoMUNuS0x3eXJsY2xla21OUFlv?oc=5": {
+   "verdict": "rejected",
+   "cves": [
+    "CVE-2026-105519"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "CVE-2026-105519: Frequently asked questions about Microsoft IIS zero-day vulnerability patched out of band",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-11T04:41:20Z",
+   "date": "2026-12-11T00:56:09Z"
+  },
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdkFxTEp1M05SVUxyaUdIQ294Ti01WHB4TUlFd1IzdjJ5UGVzU00zX0tqbFBVbVplNzVDaXZ3Q1dWQml1S2R2NVBkOEZkaUVYQ0VaeS1OOVN0LVJTa09OUk9TeFpXSmZSczQwOHNJSDlGRWVXSEFlUmp5YWI4MzdZcm0xRTNCamd0UTNremhyczg1NlBpVHlZWktEMVNBVnlVbmpiWk9yZ29mZVByOFRVctIBtgFBVV95cUxNckVMWm1TeEt1aXIzaU9ud0kzOFhZY3lTVFdNeUYtelJOSVVUNWp3X21pTTdoeWlFclFsUm5lVkUtMmVKX2hsWlZjUTc3Z21BZy1IZDdLSzM2MUdzSHotMWRLYTg5bXF4YnRvbEMzdGJTanBIM0U1QUpvM0YzcVdoYVozY1dUNFB3WVMwN3gzbTdOY0R2RVFwbG5NSzFTbXFHYWszSnItLUV2WDN1d0pjclhYRWNQdw?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Fortinet Fixes Critical FortiManager Flaw Exploited in the Wild",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-11T04:41:20Z",
+   "date": "2026-12-10T20:09:11Z"
+  },
+  "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVjBWMF9QM2FhRTdnemZGU0ZfcHEtNTV5TkFMR014ZWtISENHQVpVbHhHbzRGV2dFTlFEdjgxc2dIV1Q2bkxBakU5UlNBTUpqUHN4YWxRVG5xcnJhZlNMeGJaOGZHSHM4by1FOUZSVW5oY3BXVXFYamM1Q2ZsUjNtbnlTbEQ2TU9TcTVMRUZtckZ2MWV2dmZVRWZuNDlWbjZ0bUxxWHdfVFp2M3ZmSGdWWkgwTWxMNGRLM0E?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Cisco patches new zero-day in Secure Email Gateway, urges users to apply the fix",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-11T04:41:20Z",
+   "date": "2026-12-10T16:25:38Z"
+  },
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaGQxaWpiMWFiYlBlTlBPRXp0YzFJeEtoTllva094cE5xcGR1QkYtWDNZcU5CbW80aUNsZl9NVm5QRjg1MTlXQXJCYU5NREgtTTcyc2RjZWJTald2Vlo5OHpnMy1ReVA2X01RRVVsTFEwSkdnOUhoMFdGcGJEcHgxREZaYzM4Z0NqZ0pOTE1KX3NpazhGakJCbXhmcGZpV3hLSW9ucm90VWo?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Microsoft rushes out an emergency IIS patch for a zero-day under active attack",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-11T04:41:20Z",
+   "date": "2026-12-10T22:09:15Z"
+  },
+  "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRmFQVWRYMnJOelVOeWxoak5oVjBJM0ZxcXZrODROLUMwcE5weE1Pb21mV0lDVllhTHlTY1d0YUNtMnBibW9xLUpTZWhZbE0xVWt4cXljYTFac1o4Mng5VnFtNGNZQU5UemxjS0VISDFodXprR0ZzejVXNlZsR2k3Tkk3d0cxc2JBeVlMNEdjaEN0NjJqTVZyMkNUaFM5VExOcXRQNkFWUk1sWFdzWV9Qd2ZKQXNZbTNVUDYzcg?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Cisco warns of zero-day attacks on AsyncOS email systems",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-11T04:41:20Z",
+   "date": "2026-12-10T16:22:05Z"
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10T2NYc25wWGZxMG5IS0lzSUM3eGlEZFRnTndCU3pzMUdBNmlMOTVGc3NtSDFIR2EybFF6aXZ0QUlWSTlQci1KZi1BWFFPVmpfTGdkZjhsVElVYjllU0tERmFvVEhxeHBW0gFoQVVfeXFMTXRPY1hzbnBYZnEwbkhLSXNJQzd4aURkVGdOd0JTenMxR0E2aUw5NUZzc21IMUhHYTJsUXppdnRBSVZJOVByLUpmLUFYUU9Wal9MZ2RmOGxUSVViOWVTS0RGYW9USHF4cFY?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Zscaler Warns Cairn AI Hackers Exploited Zero-Day in Campaign Targeting Over 50 Organizations",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-11T04:41:20Z",
+   "date": "2026-12-10T09:28:24Z"
+  },
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeUw3REVpZURwZzY5NUdjZ2Z6R1F5b3BDZm5icU5PVi1xTzM0cDZ2TjhRQzR2NWVtTjJRV09oVVVFTzA0R1ptX0pLTWJLX0YwTW9RTnNVM1BWajFDWG45NTlEUjAtakVHTWxoWlpnZkpCTVA4dHZnWnQtTWdjVWYxSnljSjdvOVZyR1JCQXNuTGNua01rSC1QZDJDMA?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Cisco Patches Email Gateway Zero-Day: Root Via 1 Email",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-11T04:41:20Z",
+   "date": "2026-12-09T08:00:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUmJsbU1PUmdCMi1US1RVaEpiay1GYXRhMXd2YkJENVQzUy05OVgtNzRqNVJKaDZtVmJTZUp0Qy1fX1F4SzBHQ0d2MTdpYjRzNGdhT2ZXNnZDc0VBXzBzNUhyd3lxZENqVldsNEo2bkhlRGQwcl9DblJrT0VFSDExMTE0OWNpWkEwZzlmQk5mZkdjaHB5Z2hNY1h1RVl6dTRkYWZjM0MzYWVhT19WWS02OWdNX3MyZ0YtUFlxbmtR?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Cisco Secure Email Gateway Zero-Day Vulnerability",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-11T04:41:20Z",
+   "date": "2026-12-10T16:47:02Z"
+  },
+  "https://news.google.com/rss/articles/CBMifEFVX3lxTFBDYzMwWk9Ob2k3VE5wS1ZhUW5LVEdWWnppU0hoVk9PNWFWUmdMWUg2T09scTFaYTc2M2tFREpHNk5tYWtIZWg1UnFVV3B4U3ZrRzVEUDJXZkthTndRdVlyWFV3TmNqbnZPLUVxN1pUZXFwZnBVVk5qeWM5N1bSAYIBQVVfeXFMT3M4Zms0bmNPVjN3dXpNaGdPNXBSV3o5NEpDRnFtdFdraEQwYkoteVlfalo1UkFBLUE5RTVteFRVOTh6Q1N5b3ltVWp5dThrVFMzTjlKb3U1S0QyY2lIbWNFTE9aTGJhMWlJNTZWUFkwNHRfaGRUR21TLURfZE12RWNtdw?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Critical Cisco Secure Email Gateway Vulnerability Actively Exploited in the Wild",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-11T04:41:20Z",
+   "date": "2026-12-10T13:18:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3VUVHOHhJM2l3R0hDWV9LQmNCU2pHMWxWV2tCbUo4aGMxTGgxZDRGN3pJTU5zbG5yT013cFhpVFNuZ3pfQlhSNHRNb1hWTHFMR1NWUWlpdlotQ3NMMmxTMkY5dVRWZzNsZGlUQUJYNzlCT0d4LXfSAXtBVV95cUxOSHc2VHJmcGhCbkdTcTRDUUxUMUxsY0dLOTluczF4RTlqNDg4WlF3SjRjM2xtYU5tdkZGdmwxZ3BaTFRqeW1Xa0xUZnFHZFMwd2M5U3FSTGhyQ2k0RzllRWtJRVhmVVhyUm5OTFBHZEhUMWtBaUhCZkpiY1k?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Critical Fortinet FortiManager Authentication Bypass Vulnerability Actively Exploited in the Wild",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-11T04:41:20Z",
+   "date": "2026-12-10T11:47:20Z"
+  },
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc0d1U3FQY2RvakhGN3B5M09NWERxUE9MTDg5X09FSHFzTW83WVlzTjVJajVrbVlxeFhjb1Q4S2E4RXZ6OGhZSktkV2o2S1BRMm1tZDNRMFJEY3VCX3VWdDZZYmhGcnJBcXRocU94ZTJvcE9tdWkybUpsVXh2Z1Q2MjR3SzNjaEdEM295eVFPaWU2VkwtbzRaOEJpalN4WGtMLUxlMQ?oc=5": {
+   "verdict": "rejected",
+   "cves": [
+    "CVE-2026-105519"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "What is CVE-2026-105519? The exploited IIS zero-day Microsoft patched out of band, and how to fix it",
+   "reason": "Judul menandakan iklan/panduan, bukan temuan baru.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-11T04:41:20Z",
+   "date": "2026-12-10T21:15:44Z"
+  },
+  "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1LejRvdlNEWTRZT0VENWtSMXVmRGJ2c1ItLTNFeldTODktVnYyQloxVHRLZ0pDSVB1VF9aUUh3bFNFQU10eENmYk9RcTF4UXNGSmdUSllGONIBXEFVX3lxTFBFREE4VHZjNTNDSTRkSGdXOElvbkI1eTBPcFhlbWhNRXFIR09Sc3dfSEZjNmRlMDQ0bTBsSUNpbVljU2kxeGpHcnFPS0ZXbi1mUlJZYXAzV2o2TFZf?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Hackers Use Cairn AI to Breach Government Systems and Exploit Zero-Day Vulnerability",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-11T04:41:20Z",
+   "date": "2026-12-10T10:37:18Z"
+  },
+  "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcGltVnJKTHZaaENYNHhxTkRteHBKcEZzcE84SklvaWZReU5UT3J5NWhWckJ1WUpXb0N3THg0Z3lXT3I4UGdRVV8xT241UHNrZURCVmdJNWhoQ3hqR3F1eER1aU9udTVHc25mMHFfOWtrT0pTcW1JRm1nTnRuRHVNMFNIbWdYb19YODltcUxJNkJjNEFyMTJzblRycUxyWFRnT1ZHVlV0Z2VRbTY1a2ttbjJ2d2ZMMXItdkE?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Microsoft Confirms 2 Zero-Day Attacks—What You Need To Do Now",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-11T04:41:20Z",
+   "date": "2026-12-09T13:49:11Z"
+  },
+  "https://news.google.com/rss/articles/CBMiakFVX3lxTE11N3lnZnkzWHFsOUFhVTVDSnoteWxqZFVvV040cFJHWVdVZ1p4OFdQUFpRaEhkbE5vd1UwZ2Rib1l0Rnp2dWJ6TmlXYnQyakMwcmY1OWFhUmVXVkZ2TDAtbFBEemMzRUFyalE?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Microsoft Patches Exploited IIS Zero-Day Vulnerability",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-11T04:41:20Z",
+   "date": "2026-12-10T20:53:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JakthTWhpcjNzRzMtZWttZFNXcGNXSjR2YVdyeGVmclRzMTVEZ2MxUEhSYmVrVTE4NlIya3Ywb1hCUVJKNDVhTE5yWXB3UzNyVGZwaVZndVB6Z1lGb1BlTA?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Microsoft Patches Exploited IIS Zero Day Vulnerability",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-11T04:41:20Z",
+   "date": "2026-12-10T20:54:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEWnBTZ3BTNXJaSFZya1k0UHQxSFV0T2x5ZU9JY29lTnpreHQtUVhRalNqd2pxRTRjSkRxOVRqOEMtZ1d6dUtXTXR4Vms5dmp2dW1MeV9LV0R2OXA1a2lTZ2ljdTFLdw?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Microsoft Patches Exploited IIS Zero Day Vulnerability",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-11T04:41:20Z",
+   "date": "2026-12-10T20:55:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQ1JkeUdfbTl6aUhfQWdTaWNwT1dyUU85WnpLRkU5M2xsWDB0S24xUmlDMGFudUNvVXBjLXZWWlZ6THBjdFg2amJSVEJzOTE2b3V2WXpPbjQtMm1XYUFVcGlYOEdJRE54MzU5N2k1NmwxUjM4SHlFN2ZtWTc1dzBNbEpjUHFkVnJuSEw4MngzQUxiMEh3SEdpWU9EWkt6czlLZ3Z5X1RkMXlWLWRJRGlKejc1ZE9iUVJjZ01obGtKb0lJYzQ?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Cisco Warns of Exploited Secure Email Gateway Zero-Day",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-11T04:41:20Z",
+   "date": "2026-12-10T14:40:02Z"
+  },
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVnhMS3FzbW4xR1FLbmlHVnpTR2E4b3VXbWFWZ2pOMXVwRTk3UndUTnRhN25pUXFLdXVOcVBub3NVcGdxZ1U3ak9DcF9JcFlXczhPbEhrbEo3dmJ1eURuam5RUkdOb0pIU2dHby05TkdNYjRad0l0QnlMQXB5VTM4aXQtSEs3R05vaWt2aWIzLU4?oc=5": {
+   "verdict": "likely",
+   "cves": [
+    "CVE-2026-105519"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "Microsoft Says Windows Flaw CVE-2026-105519 Is Exploited in the Wild",
+   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-11T04:41:20Z",
+   "date": "2026-12-10T21:02:00Z"
   }
  }
 }
