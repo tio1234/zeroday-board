@@ -1,15 +1,37 @@
 {
- "generated_at": "2026-12-11T21:30:17Z",
+ "generated_at": "2026-12-12T11:29:40Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 68,
+  "total": 65,
   "confirmed": 48,
   "likely": 0,
-  "watch": 20
+  "watch": 17
  },
  "items": [
+  {
+   "id": "ART-ef59e3cc8c",
+   "cves": [],
+   "title": "Microsoft Patches Second Critical IIS Zero-Day in Days as NemesIIS Exploitation Surges",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-12T00:07:57Z",
+   "sources": [
+    {
+     "name": "news.lavx.hu",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMGxPODJSbDVwT1lCMkRta1JiNEdCWlBDY29uOHF4bHE0VUF5LVplWTVxSFBOTEk0Q3o0UnE5bUdlbXF5VVk4UFNITlNmbjExcjFUNUNNNUNQQUhQalNDald5czNWd3J4bjBKWDJDRDV1Nm1DemxEOGRUYmJIN0VVdEVHeFJVRUgwNVNENnE5YWo3V0FfVXBnSHZFQmFYU2JkQ0xfNm5fZmNuemtoMUQ2SWU5TnZ1Zw?oc=5",
+     "title": "Microsoft Patches Second Critical IIS Zero-Day in Days as NemesIIS Exploitation Surges",
+     "date": "2026-12-12T00:07:57Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-12T00:07:57Z"
+  },
   {
    "id": "ART-480f4457d4",
    "cves": [],
@@ -31,6 +53,28 @@
    "kev": null,
    "analysis": "rules",
    "last_update": "2026-12-11T20:53:00Z"
+  },
+  {
+   "id": "ART-1fbb83530c",
+   "cves": [],
+   "title": "An AI agent exploited a Power BI Report Server zero-day, Zscaler says — and Microsoft hasn't confirmed a fix",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-11T20:48:19Z",
+   "sources": [
+    {
+     "name": "VentureBeat",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTzJOOFNwU1ZEZnF4ZFRaYXNOYVR2NFVRQ0ZEX01LVndBQ21CaTNQSm9uel9tSk1WMWtGQk5MVHlQaHVsMEs5Sjl6Y3pwVGdxelRrX013YjZ3dHZrZzVnM3BwdUdpSndMNVJsVVJzZ1dINXd2OWJZYVo2VXlqNXVXY2VzVVdpYnVVd013RDJBUTllNFRJWFE4SG55TlJkbS0xRnVIT1cxWTVKRXE2Zm9abU9mSlloeWgtM3U0Y1FDeHpQcTQtZ0JqdlUxWVAxdDZPbGlZ?oc=5",
+     "title": "An AI agent exploited a Power BI Report Server zero-day, Zscaler says — and Microsoft hasn't confirmed a fix",
+     "date": "2026-12-11T20:48:19Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-11T20:48:19Z"
   },
   {
    "id": "ART-ee4842eb21",
@@ -652,72 +696,6 @@
    "last_update": "2026-12-10T13:48:30Z"
   },
   {
-   "id": "ART-101dd64ab8",
-   "cves": [],
-   "title": "Cisco Secure Email Gateway Zero-Day Exploited for Root Access",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-10T11:20:47Z",
-   "sources": [
-    {
-     "name": "SQ Magazine",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1pcVBodGs4dEZydmwtZGNoTmhMUmJKNUN4c1V2cXlmc2V4YnVIeGdhaS12UW5GRDA3aW11U1ctQWFQWmJGREdoRzlrUmxGa05HbGF1ajBoeFJTRE5naHVVTWhKU3F2U2l0MVVBOWJfUDVDeV81WlJDSnBncw?oc=5",
-     "title": "Cisco Secure Email Gateway Zero-Day Exploited for Root Access",
-     "date": "2026-12-10T11:20:47Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-10T11:20:47Z"
-  },
-  {
-   "id": "ART-ba958675a7",
-   "cves": [],
-   "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-10T09:44:22Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdDFvZmZSajBkUnBCYUJ3MGU5QkJHN19zamR5TVc4OXQ4MjFnQ3FCaVFPRnBtazE4U01pNnhINXhRaHVYWVhPbURoQlY4VkVqTE5VX0EwenFYWTRkQVBqQkM2bGpmdWNoYlhxc2hTanMwVV9PdjF2WG4yeHQyaDYwbmI0bW9vWFNvZFRBZENmcGVMUjFybmNkbnJQNHRqY1ZvZ043a2NBY0toY2szR0lfX19lVVhuY2dJ0gG-AUFVX3lxTFBKdno0Q2ZkanhfNEhuMXNXRGlqRFB5SWRwS1kyamtYc1QtNFBZRTl5SXJLY25ic1h5VV96NFJWSEdZZ0NuMHNaLVhLVUJaV3F0RGp5enNKNlFXM1NuQVVEUEtxNTA5OWRhblRZMGhWd00zaDR4Q0U4UFg1UGhKR3l6WWhENTJtYVpISmk0cXNCenhvS1dRcnM3Sm9ZRTVRb1UxNmI0ZmV1Z1ctdFIxalRqN0NoeWRhVVVORmZ1aWc?oc=5",
-     "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
-     "date": "2026-12-10T09:44:22Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-10T09:44:22Z"
-  },
-  {
-   "id": "ART-a5a93fd232",
-   "cves": [],
-   "title": "Zscaler Warns Cairn AI Hackers Exploited Zero-Day in Campaign Targeting Over 50 Organizations",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-10T09:28:24Z",
-   "sources": [
-    {
-     "name": "Cyber Press",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10T2NYc25wWGZxMG5IS0lzSUM3eGlEZFRnTndCU3pzMUdBNmlMOTVGc3NtSDFIR2EybFF6aXZ0QUlWSTlQci1KZi1BWFFPVmpfTGdkZjhsVElVYjllU0tERmFvVEhxeHBW0gFoQVVfeXFMTXRPY1hzbnBYZnEwbkhLSXNJQzd4aURkVGdOd0JTenMxR0E2aUw5NUZzc21IMUhHYTJsUXppdnRBSVZJOVByLUpmLUFYUU9Wal9MZ2RmOGxUSVViOWVTS0RGYW9USHF4cFY?oc=5",
-     "title": "Zscaler Warns Cairn AI Hackers Exploited Zero-Day in Campaign Targeting Over 50 Organizations",
-     "date": "2026-12-10T09:28:24Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-10T09:28:24Z"
-  },
-  {
    "id": "CVE-2026-131530",
    "cves": [
     "CVE-2026-131530"
@@ -754,28 +732,6 @@
    "last_update": "2026-12-10T06:20:08Z"
   },
   {
-   "id": "ART-2fe90ef791",
-   "cves": [],
-   "title": "Microsoft Confirms Two Actively Exploited Zero-Days, 1,541 Flaws",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-10T05:13:23Z",
-   "sources": [
-    {
-     "name": "TechJuice",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE94Z2pPengybDNCaUVnSm9rRzZTckx1WlRkZVc2dTUwc1B5dU16VllXSGNyUUtjWnBvQWV1bjNZRENfckVxYTN1MkYzaXhqMk5jMENVY2RrTk1RbHRxWmZqX0Y1dXlZX1p5QnFDV05PWTVvbDY4WHE5S0Ixa3lzQQ?oc=5",
-     "title": "Microsoft Confirms Two Actively Exploited Zero-Days, 1,541 Flaws",
-     "date": "2026-12-10T05:13:24Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-10T05:13:24Z"
-  },
-  {
    "id": "CVE-2026-136858",
    "cves": [
     "CVE-2026-136858"
@@ -803,28 +759,6 @@
    "analysis": "",
    "description": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts.",
    "last_update": "2026-12-10T00:00:00Z"
-  },
-  {
-   "id": "ART-b97a98f09f",
-   "cves": [],
-   "title": "Microsoft Exchange Zero-Day Remains Unpatched - THE ELEC, Korea Electronics Industry Media",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-09T23:24:23Z",
-   "sources": [
-    {
-     "name": "Google News (EN)",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XZzBTNUVxUWxpQmRSNmhMQXhiMUNMSmdEZzF3QlJfbUdBMXllaWZhWU41d0taOWhXSUw3N0lfVnVyRjdNdnRxYktjOWpHZXloaDFlUEU0cHQyeTBXbkRKV1Baa29PaW8?oc=5",
-     "title": "Microsoft Exchange Zero-Day Remains Unpatched - THE ELEC, Korea Electronics Industry Media",
-     "date": "2026-12-09T23:24:23Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-09T23:24:23Z"
   },
   {
    "id": "CVE-2026-23871",
@@ -897,13 +831,6 @@
    "first_seen": "2026-12-07T00:00:00Z",
    "sources": [
     {
-     "name": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-     "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
-     "date": "2026-12-07T06:16:21Z",
-     "primary": false
-    },
-    {
      "name": "CISA KEV",
      "date": "2026-12-07T00:00:00Z",
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
@@ -918,7 +845,7 @@
    },
    "analysis": "rules",
    "description": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user.",
-   "last_update": "2026-12-07T06:16:21Z"
+   "last_update": "2026-12-07T00:00:00Z"
   },
   {
    "id": "CVE-2026-139934",
@@ -6678,6 +6605,92 @@
    "rv": 4,
    "analyzed_at": "2026-12-11T21:30:17Z",
    "date": "2026-12-11T04:55:02Z"
+  },
+  "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTzJOOFNwU1ZEZnF4ZFRaYXNOYVR2NFVRQ0ZEX01LVndBQ21CaTNQSm9uel9tSk1WMWtGQk5MVHlQaHVsMEs5Sjl6Y3pwVGdxelRrX013YjZ3dHZrZzVnM3BwdUdpSndMNVJsVVJzZ1dINXd2OWJZYVo2VXlqNXVXY2VzVVdpYnVVd013RDJBUTllNFRJWFE4SG55TlJkbS0xRnVIT1cxWTVKRXE2Zm9abU9mSlloeWgtM3U0Y1FDeHpQcTQtZ0JqdlUxWVAxdDZPbGlZ?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "An AI agent exploited a Power BI Report Server zero-day, Zscaler says — and Microsoft hasn't confirmed a fix",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-12T11:29:40Z",
+   "date": "2026-12-11T20:48:19Z"
+  },
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQ0dsc3MxSmp5SWQ2WUEwbi1XMVZEa3Rpd2xybUhGcWxDbkdQV2F4c1ZSTVY4Vm5aQVlkLV9QVG4zanRYZkVtVU1MMzBJTE1iVlgwcFFKRmNYSHZadmUxYXN0RDBvblJmTktGZDB1WUJPcXE2LS1Od1MxTzNHVnY0V3RlN2dzQUFMWjR5SGtoeGZxRmRIUWVpSTFYUlFOWklKQjRGVm82VWFFUmNDMHFXODA5UzEwVGs?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Plume Castle cyberespionage group exploits sharepoint zero-day and netscaler firewalls",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-12T11:29:40Z",
+   "date": "2026-12-11T22:48:02Z"
+  },
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxNczhoeC1MU0NKQXhhSjF2UUZNNEFMU3dVRUVTeFBTVHVLMjZ3akRON0F3eHo0X2hHdXY2bThvSUI4VVY3U1NxdUx0a19LdVh5YU1WQU5rNk5Fdmh2TXpqb2d5WnpsVW5fZzlSRUZxU0ZBWm5mVFQ1MDFBNmNqQURvVGYxcUFIZ1VKbUhhTHVDS2dfYVloeHJLdk9MMUp4ZFg4M3VlRjJ1SHJyTmM2anBMZkN1MFJaU2s?oc=5": {
+   "verdict": "rejected",
+   "cves": [
+    "CVE-2026-105519"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "Imperva Protects Against CVE-2026-105519: Microsoft IIS Zero-Day Vulnerability",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-12T11:29:40Z",
+   "date": "2026-12-11T23:50:25Z"
+  },
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMGxPODJSbDVwT1lCMkRta1JiNEdCWlBDY29uOHF4bHE0VUF5LVplWTVxSFBOTEk0Q3o0UnE5bUdlbXF5VVk4UFNITlNmbjExcjFUNUNNNUNQQUhQalNDald5czNWd3J4bjBKWDJDRDV1Nm1DemxEOGRUYmJIN0VVdEVHeFJVRUgwNVNENnE5YWo3V0FfVXBnSHZFQmFYU2JkQ0xfNm5fZmNuemtoMUQ2SWU5TnZ1Zw?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Microsoft Patches Second Critical IIS Zero-Day in Days as NemesIIS Exploitation Surges",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-12T11:29:40Z",
+   "date": "2026-12-12T00:07:57Z"
+  },
+  "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBzcWNSWnE2YW11d2RPNVFnTV93cUViUHNrSzk2WXJhanU0UGJhdW9pNDNfcVJsejF0NEtxRDdqM0MxcHN6OWY2R1Jxc1BhNG1DalBoMDFOQjjSAVhBVV95cUxQc3FjUlpxNmFtdXdkTzVRZ01fd3FFYlBza0s5NllyYWp1NFBiYXVvaTQzX3FSbHoxdDRLcUQ3ajNDMXBzejlmNkdScXNQYTRtQ2pQaDAxTkI4?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Critical IIS Zero-Day Could Let Hackers Bypass Access Controls Without Authentication",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-12T11:29:40Z",
+   "date": "2026-12-11T06:46:21Z"
+  },
+  "https://news.google.com/rss/articles/CBMif0FVX3lxTE95bktnMXhsSGMxYl9FRzlJamgzY1RmamQ4T1ZFdlRJVzNTMW1HWG1pYjlGRXNWWmxqNjZrcEhGTVRBaE5TYzEwZVEwbnJZb2wwZi1aX1VabWtlT0MwUjV0OWlyVUFBZUNGSXNhWVlJODQzSXlmY0V1V3QtMFBUX3c?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Chinese-Speaking Attacker Uses AI Agent to Exploit Power BI Zero-Day in Campaign Hitting 50-Plus Organizations",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-12T11:29:40Z",
+   "date": "2026-12-11T21:32:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeUkxWElIV25hSVZULWN5Qll3UmJPaTBfcUZqQXhFNmpacHlXMXhvYUk1WVNUa09rTktnM013NjVOU0RYTS1uMFU4NzBkM0RBbDFSNEV2YVdmTjYzS0JGZnlvYjVEWUZuU29TTk1ZVGo1WERSOG9lLURVMkVfQ2dVVlNuWG5MNGxzaXhYeWgxMW1pajBYVFlyUHNKLTNZWmM5Q04zWE5PMkVSYWJBLUtkZENDYktBVnIwTGZSTlZhLThpQmt3WlRpYzYzb3FWQ0E?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Microsoft Menambal Zero-Day Kritis Kedua di IIS dalam Hitungan Hari saat Eksploitasi NemesIIS Melonjak",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-12T11:29:40Z",
+   "date": "2026-12-12T00:07:57Z"
   }
  }
 }
