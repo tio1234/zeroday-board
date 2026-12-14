@@ -1,15 +1,102 @@
 {
- "generated_at": "2026-12-13T18:00:57Z",
+ "generated_at": "2026-12-14T07:47:09Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 47,
+  "total": 49,
   "confirmed": 46,
   "likely": 0,
-  "watch": 1
+  "watch": 3
  },
  "items": [
+  {
+   "id": "CVE-2026-105519",
+   "cves": [
+    "CVE-2026-105519"
+   ],
+   "title": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+   "vendor": "Microsoft",
+   "product": "Windows",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-10T00:00:00Z",
+   "sources": [
+    {
+     "name": "Security Boulevard",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZHRFZkpyVHljSUdoTTZVWk15Z20zZllydUEwbERWdGdTdTVldkF1S2dtRkZ2Z05GTDZ1OXFJN3ZJN0xsMUN3MTRCc2VwcXc5dWdBa1BjZFNnRFkxYVV0elZoUjdNZzhxYVc1anRHWFk4Wnk5c250LURKMTFlWklkTXJOeUw5N3Fxa3oyc1pyczl2SHZKWUN4LVlHRWtIU0s5WTc4M0c4YzM1YmJXSVY3UUtSRTlwQzZndEpaNlZVSXhuNmw3ZWhCVQ?oc=5",
+     "title": "Microsoft IIS Zero-Day CVE-2026-105519: SafeBreach Coverage for the Exploited Access Bypass",
+     "date": "2026-12-12T16:16:05Z",
+     "primary": false
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+     "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+     "date": "2026-12-11T05:03:54Z",
+     "primary": false
+    },
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-10T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-10",
+    "due_date": "2026-12-13",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "rules",
+   "description": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.",
+   "last_update": "2026-12-12T16:16:05Z"
+  },
+  {
+   "id": "ART-61a3743901",
+   "cves": [],
+   "title": "An AI agent exploited a Power BI Report Server zero-day, Zscaler says: what admins should check",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-12T12:42:55Z",
+   "sources": [
+    {
+     "name": "OpenTools",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaHdyMnE5WGdyMGE4XzBYbDJXWXpaUEc1ai1lWlVfZmJCVFN5eUYwVVA3Q0d1T2xlRGZOS2swQnc3NTVwQ1o3cmllS1YtUVFDNkJBN281Uzc4ZmtpdHVEVVQ4VjhuTUhuV3d4NVZZYjZILVlkdGpQbmdTc3ZBTGdmR2hfOVNxYU9GOVk2TWVoSkFIWDdXN3RjVHhn?oc=5",
+     "title": "An AI agent exploited a Power BI Report Server zero-day, Zscaler says: what admins should check",
+     "date": "2026-12-12T12:42:55Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-12T12:42:55Z"
+  },
+  {
+   "id": "ART-67ff8a4c33",
+   "cves": [],
+   "title": "Microsoft Releases Out-of-Band Security Update for Actively Exploited IIS Zero-Day",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-12T09:07:04Z",
+   "sources": [
+    {
+     "name": "GBHackers News",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBlZkRMYVhyMVpNMkNFZ1FqbFpfNDNTVGkta0RvNEdOOTF5WktzaF90Z1FyZlJoaWI5Z1JyNlJEa045VDU3czFSbGpoRU8zMDdsUV9UTVF2TjZ6dUFDVWNZaGVpRzl4UThRb3h4XzVmaURGRTE1LTVkMtIBfkFVX3lxTE9veTBXSDNlMHJwSE51X244dHJaZExoUks3eEZNaDZKUEt5MzJrcFlTZG9tTXdWeVM4NnZzM2ZrSlRXUGJvM2NNYkdKcW53a0wyYVFBNEtJQjZHS1FZM2psUE0xWHplc0ROLTl3V2NteFQxVmxNbFJ4LWtEWWxRdw?oc=5",
+     "title": "Microsoft Releases Out-of-Band Security Update for Actively Exploited IIS Zero-Day",
+     "date": "2026-12-12T09:07:04Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-12T09:07:04Z"
+  },
   {
    "id": "CVE-2026-145717",
    "cves": [
@@ -134,42 +221,6 @@
    "kev": null,
    "analysis": "rules",
    "last_update": "2026-12-11T09:19:37Z"
-  },
-  {
-   "id": "CVE-2026-105519",
-   "cves": [
-    "CVE-2026-105519"
-   ],
-   "title": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
-   "vendor": "Microsoft",
-   "product": "Windows",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-12-10T00:00:00Z",
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-     "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-     "date": "2026-12-11T05:03:54Z",
-     "primary": false
-    },
-    {
-     "name": "CISA KEV",
-     "date": "2026-12-10T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-12-10",
-    "due_date": "2026-12-13",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "rules",
-   "description": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.",
-   "last_update": "2026-12-11T05:03:54Z"
   },
   {
    "id": "CVE-2026-140097",
@@ -6277,6 +6328,42 @@
    "rv": 4,
    "analyzed_at": "2026-12-13T03:14:16Z",
    "date": "2026-12-12T12:42:55Z"
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IX0NkVWhYZTl4b0Fac3R3QU1tejB2RmIzZ212ZU1QUGlGcDBZS1kzUmk5N0YzaDNJRDNkeDJySzhEbFp5T0hiUmItWG9lclduYThGYzhkZFVJWUJlNm5zZDFWcXItT0g0YkdRcXoxMEZRMkNFMHc?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "'Zero Day' review: Robert De Niro's first TV series is unable to handle this political moment",
+   "reason": "Judul menandakan iklan/panduan, bukan temuan baru.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-14T07:47:09Z",
+   "date": "2026-12-14T04:30:31Z"
+  },
+  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wUDN3YjlZWFFGRUlXbGgwSWprQndXWUhaZndieFV4NlNCS2k4Qlhwc3gyeElQbUVkRmFFMVlkOUpVNmJvSmFLZlpGcmV6VDdteG5DWDI4aE9vUW1VOGZZS29EY1RnREk?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Cisco Email Security Zero-Day Lets Attackers Gain Root Access Through Malicious Email - THE ELEC, Korea Electronics Indu",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-14T07:47:09Z",
+   "date": "2026-12-14T01:10:21Z"
+  },
+  "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbzg2d0MzaXo0dlFEajV5TE1EUTZoU0VIS3hmV3RIakRkcDdIcXJKWExZR2cwY3o3NEtXYmx0OGdKeFFGVUk2bldfNlEteXlqMk1iZmJZcHpiT2VVSC1Rc1V4b192OVpuXzJaSjNTa2FWLXZzZ0UtQWFteGxaZW81M0luRVVxSVZhdlJ3R3d3UngydlB3RWpzS0RyR2xZUWZkdUJEbXYtVXpDLWFvUDJTdnd5enMwZXdTZ1RjODNpN3g4bUVMZnZRTXlvdkxfOUdEV3VVUlZn?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Windows 11: Microsoft Releases 3 Updates In 4 Days To Fix Zero-Day And Bluetooth Flaws",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-14T07:47:09Z",
+   "date": "2026-12-13T19:00:03Z"
   }
  }
 }
