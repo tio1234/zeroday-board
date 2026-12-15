@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-14T07:47:09Z",
+ "generated_at": "2026-12-15T04:06:52Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 49,
-  "confirmed": 46,
+  "total": 46,
+  "confirmed": 45,
   "likely": 0,
-  "watch": 3
+  "watch": 1
  },
  "items": [
   {
@@ -23,10 +23,10 @@
    "first_seen": "2026-12-10T00:00:00Z",
    "sources": [
     {
-     "name": "Security Boulevard",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZHRFZkpyVHljSUdoTTZVWk15Z20zZllydUEwbERWdGdTdTVldkF1S2dtRkZ2Z05GTDZ1OXFJN3ZJN0xsMUN3MTRCc2VwcXc5dWdBa1BjZFNnRFkxYVV0elZoUjdNZzhxYVc1anRHWFk4Wnk5c250LURKMTFlWklkTXJOeUw5N3Fxa3oyc1pyczl2SHZKWUN4LVlHRWtIU0s5WTc4M0c4YzM1YmJXSVY3UUtSRTlwQzZndEpaNlZVSXhuNmw3ZWhCVQ?oc=5",
-     "title": "Microsoft IIS Zero-Day CVE-2026-105519: SafeBreach Coverage for the Exploited Access Bypass",
-     "date": "2026-12-12T16:16:05Z",
+     "name": "Howl.Link",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1vN0F4NHpabmR2dno4Qzh1ZlZzSDVaRFB3bThOc3VLTXhoMFJFdWJPVDZyTmx5WkJYYlBB?oc=5",
+     "title": "Actively Exploited Microsoft IIS Path-Equivalence Zero-Day (CVE-2026-105519) Triggers Emergency Out-of-Band Patch and Key Rotation + Video",
+     "date": "2026-12-14T13:37:16Z",
      "primary": false
     },
     {
@@ -51,154 +51,7 @@
    },
    "analysis": "rules",
    "description": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.",
-   "last_update": "2026-12-12T16:16:05Z"
-  },
-  {
-   "id": "ART-61a3743901",
-   "cves": [],
-   "title": "An AI agent exploited a Power BI Report Server zero-day, Zscaler says: what admins should check",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-12T12:42:55Z",
-   "sources": [
-    {
-     "name": "OpenTools",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaHdyMnE5WGdyMGE4XzBYbDJXWXpaUEc1ai1lWlVfZmJCVFN5eUYwVVA3Q0d1T2xlRGZOS2swQnc3NTVwQ1o3cmllS1YtUVFDNkJBN281Uzc4ZmtpdHVEVVQ4VjhuTUhuV3d4NVZZYjZILVlkdGpQbmdTc3ZBTGdmR2hfOVNxYU9GOVk2TWVoSkFIWDdXN3RjVHhn?oc=5",
-     "title": "An AI agent exploited a Power BI Report Server zero-day, Zscaler says: what admins should check",
-     "date": "2026-12-12T12:42:55Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-12T12:42:55Z"
-  },
-  {
-   "id": "ART-67ff8a4c33",
-   "cves": [],
-   "title": "Microsoft Releases Out-of-Band Security Update for Actively Exploited IIS Zero-Day",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-12T09:07:04Z",
-   "sources": [
-    {
-     "name": "GBHackers News",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBlZkRMYVhyMVpNMkNFZ1FqbFpfNDNTVGkta0RvNEdOOTF5WktzaF90Z1FyZlJoaWI5Z1JyNlJEa045VDU3czFSbGpoRU8zMDdsUV9UTVF2TjZ6dUFDVWNZaGVpRzl4UThRb3h4XzVmaURGRTE1LTVkMtIBfkFVX3lxTE9veTBXSDNlMHJwSE51X244dHJaZExoUks3eEZNaDZKUEt5MzJrcFlTZG9tTXdWeVM4NnZzM2ZrSlRXUGJvM2NNYkdKcW53a0wyYVFBNEtJQjZHS1FZM2psUE0xWHplc0ROLTl3V2NteFQxVmxNbFJ4LWtEWWxRdw?oc=5",
-     "title": "Microsoft Releases Out-of-Band Security Update for Actively Exploited IIS Zero-Day",
-     "date": "2026-12-12T09:07:04Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-12T09:07:04Z"
-  },
-  {
-   "id": "CVE-2026-145717",
-   "cves": [
-    "CVE-2026-145717"
-   ],
-   "title": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
-   "vendor": "F5",
-   "product": "BIG-IP APM",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-12-09T00:00:00Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-     "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-     "date": "2026-12-11T09:34:17Z",
-     "primary": false
-    },
-    {
-     "name": "CISA KEV",
-     "date": "2026-12-09T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-12-09",
-    "due_date": "2026-12-12",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "rules",
-   "description": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.",
-   "last_update": "2026-12-11T09:34:17Z"
-  },
-  {
-   "id": "CVE-2026-144435",
-   "cves": [
-    "CVE-2026-144435"
-   ],
-   "title": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
-   "vendor": "F5",
-   "product": "AI Guardrails and Red Team",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-12-09T00:00:00Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-     "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-     "date": "2026-12-11T09:34:17Z",
-     "primary": false
-    },
-    {
-     "name": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
-     "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
-     "date": "2026-12-10T06:25:53Z",
-     "primary": false
-    },
-    {
-     "name": "CISA KEV",
-     "date": "2026-12-09T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-12-09",
-    "due_date": "2026-12-23",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "rules",
-   "description": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network.",
-   "last_update": "2026-12-11T09:34:17Z"
-  },
-  {
-   "id": "CVE-2026-94127",
-   "cves": [
-    "CVE-2026-94127"
-   ],
-   "title": "F5 BIG-IP APM Heap-based Buffer Overflow Vulnerability",
-   "vendor": "F5",
-   "product": "BIG-IP APM",
-   "verdict": "confirmed",
-   "reason": "Dilaporkan sebagai zero-day dan tercatat di CISA KEV.",
-   "first_seen": "2026-12-11T09:34:17Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-     "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-     "date": "2026-12-11T09:34:17Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-11T09:34:17Z"
+   "last_update": "2026-12-14T13:37:16Z"
   },
   {
    "id": "ART-1108d4cb65",
@@ -322,6 +175,42 @@
    "analysis": "rules",
    "description": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
    "last_update": "2026-12-10T18:18:28Z"
+  },
+  {
+   "id": "CVE-2026-144435",
+   "cves": [
+    "CVE-2026-144435"
+   ],
+   "title": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+   "vendor": "F5",
+   "product": "AI Guardrails and Red Team",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-09T00:00:00Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+     "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+     "date": "2026-12-10T06:25:53Z",
+     "primary": false
+    },
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-09T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-09",
+    "due_date": "2026-12-23",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "rules",
+   "description": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network.",
+   "last_update": "2026-12-10T06:25:53Z"
   },
   {
    "id": "CVE-2026-131530",
@@ -473,6 +362,35 @@
    },
    "analysis": "rules",
    "description": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
+   "last_update": "2026-12-09T00:00:00Z"
+  },
+  {
+   "id": "CVE-2026-145717",
+   "cves": [
+    "CVE-2026-145717"
+   ],
+   "title": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+   "vendor": "F5",
+   "product": "BIG-IP APM",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-09T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-09T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-09",
+    "due_date": "2026-12-12",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "rules",
+   "description": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.",
    "last_update": "2026-12-09T00:00:00Z"
   },
   {
@@ -6364,6 +6282,308 @@
    "rv": 4,
    "analyzed_at": "2026-12-14T07:47:09Z",
    "date": "2026-12-13T19:00:03Z"
+  },
+  "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-15T04:06:52Z",
+   "date": "2026-12-14T15:37:39Z"
+  },
+  "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-15T04:06:52Z",
+   "date": "2026-12-14T13:16:33Z"
+  },
+  "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-15T04:06:52Z",
+   "date": "2026-12-14T07:48:35Z"
+  },
+  "https://aws.amazon.com/blogs/security/extend-aws-sign-in-duration-up-to-90-days-for-aws-cli-sdk-and-mcp/": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Extend AWS sign-in duration up to 90 days for AWS CLI, SDK, and MCP",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-15T04:06:52Z",
+   "date": "2026-12-14T20:05:50Z"
+  },
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdnBOcGM0NEk5SmoxVVVwc0U4ZFBBUHdxNG9pRS13eHRza2d4RFphc2ZuMzdfZ01uSnlVTTE5OU5Pa1p0cVppaDNWcV9rSkh0SWh6aUZua1NrQmZYWlhSNmlDOWpPb0NrcFhyTkt2TnBBOWplSGFkaTJMMnRMblZQeFNXSU04QnlRVHhicmhfMEUzNkpudXhacktHbU1yRW9ib0ozXzFYZFFqa1k?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "The Spyware Supply Chain: behind Intellexa’s zero-day arsenal",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-15T04:06:52Z",
+   "date": "2026-12-14T03:40:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQeWpLbUZFczAxdjV6RjV4ZlEtYWpJS3NZdnNqZFRXSllHOWpaQkdFV0tSeWw1WU0yQkR5dnNpMFVfamR1Wi1QUG1zRUNPZDZraG9tb1dxaVRHM29kZjBYbWpRY0l0UUpYSGxCcUZlRXdhcWp5ODJDWjZoejFYdTZaZ2NYTXVjUDU1QzFheWdmTTRuckNQdTRoZi13T1NuODBVWGozTi1aTW16U0V6eENqZDlDeWlnRU1qR1FrclZ2aWtjcUZqQ2IxNmRTTnc2cW9IWXlJZnA0UTJpMzByWEdDMEt5S1U?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "'Without them, Predator was useless': Researchers finger US vendor as spyware strain's 0-day source",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-15T04:06:52Z",
+   "date": "2026-12-14T16:34:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOTBwckFiUTV3NXpTcTk4a2podENCbjQxWkthb2xHckpydUFSMDcyZmNTSzhjdlBORjF3cDV1NU5qOGNQTVRGZW9ZZlM4WnJEdjNwSndTcGRDSGhzYTBoN1pTN2xQcTd3bWxDOE51LTlZZXh3N1ctY1VSUUhlcmFLWmkxWGQzVlJBbVI3N1MxME8zV091Q2N2YnQ0WGVuWFNKdmYyOTY1SlNUUE9GS2Fyci13?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Cybersecurity News: Another Microsoft IIS zero-day, DHS admonishes CISA, UK passport breach",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-15T04:06:52Z",
+   "date": "2026-12-14T11:00:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMingFBVV95cUxQUHY0aTlIMTAyYjlZRDRNRHlqM2xxeFdRb24zZE0yQnozTF9YbkhhUHNoWlh5b0czSDVyTUhOZkVTWkwzNDlNSzZPcFh5c21VdktaUmtzMXBTUV9sVzZPNThNejIyaWxJZnZWWl9XRjBKQlVDRjZTUGtBUUh4WEJ3UzdUU3BCU0g4MmZHRFlRN19oYzZhSGQtSlNaUFp2UQ?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "New iOS zero-day exploit allows sandbox bypass on iPhones and iPads",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-15T04:06:52Z",
+   "date": "2026-12-15T02:11:09Z"
+  },
+  "https://news.google.com/rss/articles/CBMie0FVX3lxTE40N01sRGhqNFF2ZFJtbmppZ0I2ZmM2S2R2UTZvWmd6WElZVXN6eHlYQmRFUHMwbU1kNmFkQTZXczJJWjZQYVlMVTVBOUdpUF9taHlaZzN3WHFCdktpYUxkWmNZTURmOG5kbUlZZzNiTk84Y1NQckVvNWRZNA?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-15T04:06:52Z",
+   "date": "2026-12-14T15:37:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1vN0F4NHpabmR2dno4Qzh1ZlZzSDVaRFB3bThOc3VLTXhoMFJFdWJPVDZyTmx5WkJYYlBB?oc=5": {
+   "verdict": "likely",
+   "cves": [
+    "CVE-2026-105519"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "Actively Exploited Microsoft IIS Path-Equivalence Zero-Day (CVE-2026-105519) Triggers Emergency Out-of-Band Patch and Ke",
+   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-15T04:06:52Z",
+   "date": "2026-12-14T13:37:16Z"
+  },
+  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcjduWHNpVmJRSUVDZWljTFZHUmtUd05ESTktT3lORHA2WVFBQmVHb1l1RjJnRkdqUlcxblJSdi1maDNSTjBodElULUFyUldONHBIS3l3R1ljdnYybDI0R2FiVzZBRXlRU0lvVmpTbTBQbGhVWVF1RG0zV1oxRWVLVnlLTlE5NWhoSmtJQk1yQnpNanNUVnBTUjZFM3h0QVh2Ukp4OFI2dDdFMlVvd0xTcksxMzRBazFiUkUzdy1MaGs?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Attackers use ARTEX to crack Microsoft IIS zero day and access US government servers",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-15T04:06:52Z",
+   "date": "2026-12-14T15:40:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMihAFBVV95cUxOM2lCOXp6RERsbU9WZjVJd0N5bVk1dF9ydm1LRUhKT2tJeXdXR2h1QVp1X05PSC1vS0F2XzN3Y2pEZ0pRRWZjYXNjWWptSVp4elZqLW5qYU4yR0V5Nkt2Q2kxOGtWcVpPc2ROSUtoTDFfODduTW95OExNNVdvOTZRNkx6U1k?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Kryptos Logic supplied zero-day exploits for Intellexa’s Predator spyware, investigators say",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-15T04:06:52Z",
+   "date": "2026-12-14T14:02:52Z"
+  },
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE1FZGJZN0xyM1JfT09yd1lzQ0djaloxblJoME5ncFliNGJacVp2bWhmUXJraU9vQlJPVWZjbmlyRHBMclhNU1IxUDAzcWwzMk1FczAyamk1NWJuYkZPSDllTHR2WmRxZXg1eG040gFwQVVfeXFMUHpNU3haV0h5UWxQdDg1SDBlQWR5WklNLW41YW5rdWdTNUpYdVpDY2JIZ2hyT3BzVXdnWGhWdVd1MzR4WDliXy1id1V2RTYySG1nVWc2d29MS0NUU2ZJT2tjcmJpdlJvQTk3dXhpV1hKbA?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "New Apple iOS Zero-Day Vulnerability Lets Hackers Escape Sandbox and Access Sensitive App Data",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-15T04:06:52Z",
+   "date": "2026-12-14T09:31:25Z"
+  },
+  "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaFdPdENOYlRXbk1ScHNaVFF0OEs5STZvTmZDaDdIR3RfUFNKMWwtM2VKVjVXQ1NLMVhOclhMZy1JSk5MckRCLUg4MDdxYTBoTTc1eDBib2VuMG10T0lydTJZdWk0SUplVlkwb2ZvNDl4ZWhxdXdaMHN3WUlTQ2h3Tw?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Amnesty exposes the zero-day suppliers behind Predator spyware",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-15T04:06:52Z",
+   "date": "2026-12-14T13:31:30Z"
+  },
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUlY4UGlQclV0TEIxNVRyRmtwX0hfVkMwMk1CS01SbVBwaVY4Mkl4enpLZmJyVU54RWt0ZHJ1U1U0Q3NWNkVBczBtQmFJS1cyZVlRWThwYV9Qd3haOUlzOWgwdC1fWTJ0M0gzaldEb3pUUTloX2UyUlk2QjFVOXp6RXUzYmUzMFhHZC16LTg4Yw?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Amnesty links US firm Kryptos Logic to Predator spyware zero-days",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-15T04:06:52Z",
+   "date": "2026-12-14T15:12:38Z"
+  },
+  "https://news.google.com/rss/articles/CBMid0FVX3lxTE16dGJLTDdUcWlnaTF0N08wd3lVWGtjRGRtYzY5VXZSZ0VFcGM5SFdjVlhFeVp2SHFmR0lXZXhTRXExTEhLM2s4ZzhEZlBQQ25NNEg2MlV3d1QwM2NHNVF0UDZhWWpPTG1Gdjg2ZUw4d2lWcVFBRGl3?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "iOS zero-day lets apps escape sandbox and access private data",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-15T04:06:52Z",
+   "date": "2026-12-14T12:31:30Z"
+  },
+  "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLVZlQ3dLYy1jYTAzRURPM1pvUUpJVXBEcUN5MTBvdXR4TTlLNDFYMGlGR3dFQTltcjJxNFFJd3FkTF9ITGNoMll4TzA5am1Fc2U5VnVmb0hkREhGUk1jX3FUVkMtWGQwamN4WHpXS2kzbXlFZjNVLUs0cjZTVjVBZUxn?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-15T04:06:52Z",
+   "date": "2026-12-14T13:16:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xRHI1R2VqM1hhWG50Yl81X3ZDcUd1c0RJcm90ZFRWYW8zTG9PNl85OFZ1M2YyRzdTdEQ4bXVkWmdrWlZlVnNaRFVNMkhwRzBRRkhVV0JqeVhCb2x0RktFblRvWnU4RWN3c3FLT3B6V0lKNDBEWGc?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Researchers Link U.S. Firm Kryptos Logic to Zero-Days Behind Intellexa's Predator Spyware",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-15T04:06:52Z",
+   "date": "2026-12-14T16:55:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMiO0FVX3lxTE02X1JxeVJpNTQ1UGIzLTFvWEk4UVFsQUExelotVlFvYUc2YktBdVNXRkV3cG0wZVpOMUxJ?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Researchers Link Kryptos Logic to Zero-Days Used in Intellexa Predator Attacks · cyber.hendryadrian.com",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-15T04:06:52Z",
+   "date": "2026-12-14T17:27:27Z"
+  },
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ueHZzejMxcDlGMEdmeTYtazBGNkRhTWktX1B6c0pEbk16QTFZc0xlRlZsU2NFRnQwdVdXVU5LaHpVMV9MdzRtaDVGWXBxQmhucUtwY0RaYVlzMVJkd2NN0gFkQVVfeXFMTXp3SEZRWnlEenVLdlBtUENWRER4eDdlVjFQRHc0UFYwalNrbHA5eFRLYlZlLTJMMUR5MnppbGVTOTg0UnFCSVRqMlg2NEZMMlp2ajdYOW5zdGNMbUw4ZjBrQ1JTUQ?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "New iPhone Zero-Day Lets Malicious Apps Access Private Data From Other Apps",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-15T04:06:52Z",
+   "date": "2026-12-14T11:08:42Z"
+  },
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44dGhGem9HaW16N3dHZ2lBajVmck5aRW8xYkdFeENpOEJOQWliWk0zSTBxWFJKS2tJa0NxZERQVTIydzNQNlBRc2JvUmlUMDNUQnkxNTh6OVB3Q3BiajFZ0gFfQVVfeXFMTjh0aEZ6b0dpbXo3d0dnaUFqNWZyTlpFbzFiR0V4Q2k4Qk5BaWJaTTNJMHFYUkpLa0lrQ3FkRFBVMjJ3M1A2UFFzYm9SaVQwM1RCeTE1OHo5UHdDcGJqMVk?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "New iOS Zero-Day Sandbox Escape Exploit Allows Access to App Data and Private Files",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-15T04:06:52Z",
+   "date": "2026-12-14T09:44:30Z"
+  },
+  "https://news.google.com/rss/articles/CBMif0FVX3lxTE05Skp5X1dkZzNvQXotbVVEby1HUGZPZE9SVG5jRkFtY1RuaEpCczhpMk1LMmNhTTdyVnhJS3pwdkxPNlRYSW1oSFJSTTZ0UjFrTVRGRlZqZmh3UUJ0NWgxUm45WTQ0Q3lWaGp2WFQtMzFaOXZwcmh0SFpibXVfZ0E?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Kryptos Logic: Zero-day vendor for Predator spyware",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-15T04:06:52Z",
+   "date": "2026-12-14T14:35:49Z"
+  },
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNUtjTWgxWVBTZ3RLTzNoU2ZpSUhYTXBWRnFMTXlyNXhEWE5RNXB3SzA3ZF9PdE84S1ZfZnJab0lJcnBWR21MTzl1a0V2RHZPMVpxZXBkYUZwOGtLVzJDeXlPMlQ1SmJBNllVTWJ4eU9TTVhjd2tDZkh1WnlUUTByME9KcExfYjI2NnZtZVNmUi1Lb3llOXV0dmpPeF9OdXJyVXc?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Apple iOS Zero-Day Hotd0g Flaw Echoes Binance’s iPhone Crypto Warning",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-15T04:06:52Z",
+   "date": "2026-12-14T09:54:56Z"
+  },
+  "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IRnBaM1BfUkFMN1NaNGJvdlNaYXJkUVpyX0ROdlNCTFMycEJtV2NpbEdRUVBOcDRZWW90MzQ3QzZyTVl0YkxsX3lUSFEtMExib3FDR3dleU9IeF9ud0taaXE5d2Z3RmNEU2hwYg?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Ziggo: Zero-day destroyed 11,000 business modems – What to watch out for",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-15T04:06:52Z",
+   "date": "2026-12-14T04:57:25Z"
+  },
+  "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUTRZTWR6b3hZWl9vNGNuNHNEMF9QNDROSHZpMVRPa2ZqckEyRElDRkFNdkNmU1NtYXpOSFhYalEwcFdVa0pjejNpelVGODh2bTVlV0xYTkoxT2RvLTNRNkl3Ym1ELUkxdmRDUkUzLXRHU0E3bUZfbXY1YUZEMTBrRmlrR3I?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "MiCollab: Critical vulnerabilities actively exploited - Updated Hardening Script",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-15T04:06:52Z",
+   "date": "2026-12-14T10:45:42Z"
   }
  }
 }
