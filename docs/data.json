@@ -1,111 +1,15 @@
 {
- "generated_at": "2026-12-16T00:19:36Z",
+ "generated_at": "2026-12-16T11:49:56Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 52,
-  "confirmed": 51,
+  "total": 49,
+  "confirmed": 47,
   "likely": 0,
-  "watch": 1
+  "watch": 2
  },
  "items": [
-  {
-   "id": "CVE-2023-41991",
-   "cves": [
-    "CVE-2023-41991"
-   ],
-   "title": "Apple Multiple Products Improper Certificate Validation Vulnerability",
-   "vendor": "Apple",
-   "product": "Multiple Products",
-   "verdict": "confirmed",
-   "reason": "Dilaporkan sebagai zero-day dan tercatat di CISA KEV.",
-   "first_seen": "2026-12-15T11:37:57Z",
-   "sources": [
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/",
-     "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
-     "date": "2026-12-15T11:37:57Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-15T11:37:57Z"
-  },
-  {
-   "id": "CVE-2023-41992",
-   "cves": [
-    "CVE-2023-41992"
-   ],
-   "title": "Apple Multiple Products Kernel Privilege Escalation Vulnerability",
-   "vendor": "Apple",
-   "product": "Multiple Products",
-   "verdict": "confirmed",
-   "reason": "Dilaporkan sebagai zero-day dan tercatat di CISA KEV.",
-   "first_seen": "2026-12-15T11:37:57Z",
-   "sources": [
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/",
-     "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
-     "date": "2026-12-15T11:37:57Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-15T11:37:57Z"
-  },
-  {
-   "id": "CVE-2023-41993",
-   "cves": [
-    "CVE-2023-41993"
-   ],
-   "title": "Apple Multiple Products WebKit Code Execution Vulnerability",
-   "vendor": "Apple",
-   "product": "Multiple Products",
-   "verdict": "confirmed",
-   "reason": "Dilaporkan sebagai zero-day dan tercatat di CISA KEV.",
-   "first_seen": "2026-12-15T11:37:57Z",
-   "sources": [
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/",
-     "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
-     "date": "2026-12-15T11:37:57Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-15T11:37:57Z"
-  },
-  {
-   "id": "CVE-2023-4762",
-   "cves": [
-    "CVE-2023-4762"
-   ],
-   "title": "Google Chromium V8 Type Confusion Vulnerability",
-   "vendor": "Google",
-   "product": "Chromium V8",
-   "verdict": "confirmed",
-   "reason": "Dilaporkan sebagai zero-day dan tercatat di CISA KEV.",
-   "first_seen": "2026-12-15T11:37:57Z",
-   "sources": [
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/",
-     "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
-     "date": "2026-12-15T11:37:57Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-15T11:37:57Z"
-  },
   {
    "id": "CVE-2026-142119",
    "cves": [
@@ -119,6 +23,13 @@
    "first_seen": "2026-12-15T00:00:00Z",
    "sources": [
     {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
+     "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
+     "date": "2026-12-16T09:30:43Z",
+     "primary": false
+    },
+    {
      "name": "CISA KEV",
      "date": "2026-12-15T00:00:00Z",
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
@@ -131,9 +42,31 @@
     "ransomware": "Unknown",
     "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
    },
-   "analysis": "",
+   "analysis": "rules",
    "description": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account.",
-   "last_update": "2026-12-15T00:00:00Z"
+   "last_update": "2026-12-16T09:30:43Z"
+  },
+  {
+   "id": "ART-f69c85b058",
+   "cves": [],
+   "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-16T09:30:43Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeG9KYlRkWlhyMjlZTi1WQS1TREZHRUZRcFU0ZlRQWnVlTmdpMkhTdFItaHFHTmZESUIxNDhGcGRwR012OEU2WTJxR2huM0NFTWdGNk1fS0FYTmF0ZVZJcGdFLTU4cE52YnBuUVRSblVUZ2JaWDB5ZnVDWURFVmJIdFlYWFNCeGNhd3dIek94T3RFUlk0N2w4aUk2cmM0ay04bXc?oc=5",
+     "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
+     "date": "2026-12-16T09:30:43Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-16T09:30:43Z"
   },
   {
    "id": "CVE-2026-123903",
@@ -148,6 +81,13 @@
    "first_seen": "2026-12-15T00:00:00Z",
    "sources": [
     {
+     "name": "Howl.Link",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBfSUtFOTFNdzJvYW5fdkZRbGQ4ZVhvUkMwSWkzRmdHajYyMzdQTFhMTnRYZVhlTjYwVVBv?oc=5",
+     "title": "VMware vCenter CVE-2026-123903 Zero-Day Exploitation: Why Last Week’s VMSA-2026-0009 Patch Leaves Enterprise Hypervisors Exposed + Video",
+     "date": "2026-12-16T03:37:00Z",
+     "primary": false
+    },
+    {
      "name": "CISA KEV",
      "date": "2026-12-15T00:00:00Z",
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
@@ -160,9 +100,9 @@
     "ransomware": "Unknown",
     "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
    },
-   "analysis": "",
+   "analysis": "rules",
    "description": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.",
-   "last_update": "2026-12-15T00:00:00Z"
+   "last_update": "2026-12-16T03:37:00Z"
   },
   {
    "id": "ART-1108d4cb65",
@@ -360,42 +300,6 @@
    "last_update": "2026-12-10T06:25:53Z"
   },
   {
-   "id": "CVE-2026-131530",
-   "cves": [
-    "CVE-2026-131530"
-   ],
-   "title": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
-   "vendor": "Cisco",
-   "product": "Secure Email Gateway",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-12-09T00:00:00Z",
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
-     "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
-     "date": "2026-12-10T06:20:08Z",
-     "primary": false
-    },
-    {
-     "name": "CISA KEV",
-     "date": "2026-12-09T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-12-09",
-    "due_date": "2026-12-12",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "rules",
-   "description": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain SMTP headers, which may result in root-level command execution on the underlying operating system.",
-   "last_update": "2026-12-10T06:20:08Z"
-  },
-  {
    "id": "CVE-2026-136858",
    "cves": [
     "CVE-2026-136858"
@@ -538,6 +442,35 @@
    },
    "analysis": "rules",
    "description": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.",
+   "last_update": "2026-12-09T00:00:00Z"
+  },
+  {
+   "id": "CVE-2026-131530",
+   "cves": [
+    "CVE-2026-131530"
+   ],
+   "title": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+   "vendor": "Cisco",
+   "product": "Secure Email Gateway",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-09T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-09T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-09",
+    "due_date": "2026-12-12",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "rules",
+   "description": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain SMTP headers, which may result in root-level command execution on the underlying operating system.",
    "last_update": "2026-12-09T00:00:00Z"
   },
   {
@@ -6892,6 +6825,94 @@
    "rv": 4,
    "analyzed_at": "2026-12-16T00:19:36Z",
    "date": "2026-12-15T04:05:42Z"
+  },
+  "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/": {
+   "verdict": "likely",
+   "cves": [
+    "CVE-2026-142119"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
+   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-16T11:49:56Z",
+   "date": "2026-12-16T09:30:43Z"
+  },
+  "https://www.helpnetsecurity.com/2026/12/16/greg-frank-mace-ai-agent-audit-logs/": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Three things a CISO should do when an AI agent goes live in 30 days",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-16T11:49:56Z",
+   "date": "2026-12-16T07:30:24Z"
+  },
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeG9KYlRkWlhyMjlZTi1WQS1TREZHRUZRcFU0ZlRQWnVlTmdpMkhTdFItaHFHTmZESUIxNDhGcGRwR012OEU2WTJxR2huM0NFTWdGNk1fS0FYTmF0ZVZJcGdFLTU4cE52YnBuUVRSblVUZ2JaWDB5ZnVDWURFVmJIdFlYWFNCeGNhd3dIek94T3RFUlk0N2w4aUk2cmM0ay04bXc?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-16T11:49:56Z",
+   "date": "2026-12-16T09:30:43Z"
+  },
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYUh4cHdQRnNDYVZzaWVMNXRFeEdBbERTNlpjVDUyVm51M1RJenozVlZRdUFGaFNqMWZqcC15djFtbXhHdldZQ3FuV2RnSDFpV19hbWg0amZVUGhkTmxLV0RrU1UtZVF1b29ONXhwMW5McHZCSWl5RncxMGdKOGF3RzQyZDBxTzd3UzFVdVBwM2FBYkNWV3QySEF3eUpjZDNsV0E?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Annoyed by Apple's Inaction, Researcher Releases iOS Zero-Day Flaw",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-16T11:49:56Z",
+   "date": "2026-12-16T04:54:16Z"
+  },
+  "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTHJJbno2SHFWbGJDdlRqamxEc2Rudm5jeVpRMHFJODVReW1kdloyU3ptQkpNaFVZNDJRdTNMa2k2U3ZiNV90ci1OcWJCam1BOFpCaUtzVXYxbHc0a2hXMzE0d0RRNmVUbUFzcTkzbF9sX0EyZktyQ3A0RzhvMGNJdWtfdTJxSXFsY2F1a2J0cnQ5NFhUdTE2eA?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "hotd0g iOS Zero-Day: Bounty Forfeited, 140 Days In",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-16T11:49:56Z",
+   "date": "2026-12-16T00:21:48Z"
+  },
+  "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBfSUtFOTFNdzJvYW5fdkZRbGQ4ZVhvUkMwSWkzRmdHajYyMzdQTFhMTnRYZVhlTjYwVVBv?oc=5": {
+   "verdict": "likely",
+   "cves": [
+    "CVE-2026-123903"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "VMware vCenter CVE-2026-123903 Zero-Day Exploitation: Why Last Week’s VMSA-2026-0009 Patch Leaves Enterprise Hypervisors",
+   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-16T11:49:56Z",
+   "date": "2026-12-16T03:37:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdE9BeUx6SzVhOHUzTGtqXzJEZE9CN2tGd3lEYW1ZZG1NVXZTOXV2VGxhb1Zna29vRmFoalhlUGVSMjBkN1BfLXFGYWFidVJpUVNxdXBLZERnZUQwN2VKTVR6dHQ1WXZsMTQ1TmJ0eXFGSFN1WVJlMmN6MEptZm15d244d0ZoOXREdG9ldVRObkdwMXNwZ0VhaEJ1UmUzM2Qt?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Another Microsoft IIS zero-day, DHS admonishes CISA, UK passport breach",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-16T11:49:56Z",
+   "date": "2026-12-14T14:59:09Z"
   }
  }
 }
