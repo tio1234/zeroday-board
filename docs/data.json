@@ -1,15 +1,102 @@
 {
- "generated_at": "2026-12-16T11:49:56Z",
+ "generated_at": "2026-12-16T20:33:45Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 49,
-  "confirmed": 47,
+  "total": 72,
+  "confirmed": 68,
   "likely": 0,
-  "watch": 2
+  "watch": 4
  },
  "items": [
+  {
+   "id": "CVE-2026-131524",
+   "cves": [
+    "CVE-2026-131524"
+   ],
+   "title": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+   "vendor": "Cisco",
+   "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-16T00:00:00Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+     "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+     "date": "2026-12-16T19:04:36Z",
+     "primary": false
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+     "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+     "date": "2026-12-16T18:49:03Z",
+     "primary": false
+    },
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-16T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "rules",
+   "description": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
+   "last_update": "2026-12-16T19:04:36Z"
+  },
+  {
+   "id": "ART-05d54fdbab",
+   "cves": [],
+   "title": "Researcher Releases Unpatched iOS Zero-Day “hotd0g” That Still Works on iOS 27.3 RC",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-16T18:39:11Z",
+   "sources": [
+    {
+     "name": "iPhone in Canada",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVVJLNkZBSmw5SU8tVEh0XzJJeVpKT1BuV2o0SU1xdlpMSE1TbWxPbm9YYk12V1lMWTYtaHNkdU9vYVVCbVhyellBRXZBV1JTbFAtNlhHVFhnSlM2Yk54WE5iY1kzMjVXVkgza2pncjdyS2RkSEZXSFN4VXVMTEtnTjRWV2pXXzdmdmI0VWJfemZkY3RGT0JlR3JQby1sWUxQWFAtVmVCclAya3BEbExtRE1aZkFEc1JVNEVydVRnLVY?oc=5",
+     "title": "Researcher Releases Unpatched iOS Zero-Day “hotd0g” That Still Works on iOS 27.3 RC",
+     "date": "2026-12-16T18:39:11Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-16T18:39:11Z"
+  },
+  {
+   "id": "ART-659b7e6641",
+   "cves": [],
+   "title": "CISA orders federal agencies to patch critical OnlyOffice Workspace flaw exploited as zero-day",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-16T16:45:24Z",
+   "sources": [
+    {
+     "name": "CEO Economy",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUTJGcG5rMlVReGhPZ2RiaVlWMjJuTE1PMkJ6MklGdUYwS25lN29YeGZHUjRLN3dtNFFLRG1sSnpTZENzakNselJ6YzdPNEEwcVljVjJiLU9CYVVtQWNvbndRcDZDcG5MMjg5X0dkcFFxVU5GNy1reS04NXNkRXk4X3lKT2FpRExYR21zbGROdmJnQjFwZFJlc01WcHpFYUZpMVJR?oc=5",
+     "title": "CISA orders federal agencies to patch critical OnlyOffice Workspace flaw exploited as zero-day",
+     "date": "2026-12-16T16:45:24Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-16T16:45:24Z"
+  },
   {
    "id": "CVE-2026-142119",
    "cves": [
@@ -47,7 +134,7 @@
    "last_update": "2026-12-16T09:30:43Z"
   },
   {
-   "id": "ART-f69c85b058",
+   "id": "ART-3ed1bdbd07",
    "cves": [],
    "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
    "vendor": "",
@@ -58,7 +145,7 @@
    "sources": [
     {
      "name": "SecurityWeek",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeG9KYlRkWlhyMjlZTi1WQS1TREZHRUZRcFU0ZlRQWnVlTmdpMkhTdFItaHFHTmZESUIxNDhGcGRwR012OEU2WTJxR2huM0NFTWdGNk1fS0FYTmF0ZVZJcGdFLTU4cE52YnBuUVRSblVUZ2JaWDB5ZnVDWURFVmJIdFlYWFNCeGNhd3dIek94T3RFUlk0N2w4aUk2cmM0ay04bXc?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeG9KYlRkWlhyMjlZTi1WQS1TREZHRUZRcFU0ZlRQWnVlTmdpMkhTdFItaHFHTmZESUIxNDhGcGRwR012OEU2WTJxR2huM0NFTWdGNk1fS0FYTmF0ZVZJcGdFLTU4cE52YnBuUVRSblVUZ2JaWDB5ZnVDWURFVmJIdFlYWFNCeGNhd3dIek94T3RFUlk0N2w4aUk2cmM0ay04bXfSAacBQVVfeXFMTmJMX2dZaXloVlZmZDNpaXNTaE53a0txbEFrXzFlTWlXTFVxeTBaUk5tSFY1Uk4zNHFUNmJnRWlXVEU5UWY0M0UzbE94MkVYT255WW9qdEFSUnpwdGQyckdhaE5GYUJtRjAyQTNVaDFxLXYyS1RMZ1NacUN0MkxBbnl2al95ZDUydkI1LVZTajk5RU1EcFM0YzhLb2NVazVsQkI2VXJXQ0U?oc=5",
      "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
      "date": "2026-12-16T09:30:43Z",
      "primary": false
@@ -103,6 +190,586 @@
    "analysis": "rules",
    "description": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.",
    "last_update": "2026-12-16T03:37:00Z"
+  },
+  {
+   "id": "CVE-2022-32793",
+   "cves": [
+    "CVE-2022-32793"
+   ],
+   "title": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+   "vendor": "Apple",
+   "product": "Multiple Products",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-16T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-16T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "",
+   "description": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
+   "last_update": "2026-12-16T00:00:00Z"
+  },
+  {
+   "id": "CVE-2022-26771",
+   "cves": [
+    "CVE-2022-26771"
+   ],
+   "title": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+   "vendor": "Apple",
+   "product": "Multiple Products",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-16T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-16T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "",
+   "description": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.",
+   "last_update": "2026-12-16T00:00:00Z"
+  },
+  {
+   "id": "CVE-2024-3157",
+   "cves": [
+    "CVE-2024-3157"
+   ],
+   "title": "Google Chromium Out-of-Bounds Write Vulnerability",
+   "vendor": "Google",
+   "product": "Chromium",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-16T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-16T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-30",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "",
+   "description": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.",
+   "last_update": "2026-12-16T00:00:00Z"
+  },
+  {
+   "id": "CVE-2026-120017",
+   "cves": [
+    "CVE-2026-120017"
+   ],
+   "title": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+   "vendor": "SAP",
+   "product": "NetWeaver AS ABAP and ABAP Platform",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-16T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-16T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "",
+   "description": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems.",
+   "last_update": "2026-12-16T00:00:00Z"
+  },
+  {
+   "id": "CVE-2025-29927",
+   "cves": [
+    "CVE-2025-29927"
+   ],
+   "title": "Vercel Next.js Improper Authorization Vulnerability",
+   "vendor": "Vercel",
+   "product": "Next.js",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-16T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-16T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable."
+   },
+   "analysis": "",
+   "description": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
+   "last_update": "2026-12-16T00:00:00Z"
+  },
+  {
+   "id": "CVE-2026-86934",
+   "cves": [
+    "CVE-2026-86934"
+   ],
+   "title": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+   "vendor": "Claris",
+   "product": "FileMaker Server",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-16T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-16T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "",
+   "description": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.",
+   "last_update": "2026-12-16T00:00:00Z"
+  },
+  {
+   "id": "CVE-2026-58072",
+   "cves": [
+    "CVE-2026-58072"
+   ],
+   "title": "Veeam Service Provider Console Path Traversal Vulnerability",
+   "vendor": "Veeam",
+   "product": "Service Provider Console",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-16T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-16T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "",
+   "description": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
+   "last_update": "2026-12-16T00:00:00Z"
+  },
+  {
+   "id": "CVE-2026-58073",
+   "cves": [
+    "CVE-2026-58073"
+   ],
+   "title": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "vendor": "Veeam",
+   "product": "Service Provider Console",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-16T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-16T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "",
+   "description": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials.",
+   "last_update": "2026-12-16T00:00:00Z"
+  },
+  {
+   "id": "CVE-2026-41225",
+   "cves": [
+    "CVE-2026-41225"
+   ],
+   "title": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+   "vendor": "F5",
+   "product": "BIG-IP",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-16T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-16T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "",
+   "description": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.",
+   "last_update": "2026-12-16T00:00:00Z"
+  },
+  {
+   "id": "CVE-2025-54249",
+   "cves": [
+    "CVE-2025-54249"
+   ],
+   "title": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+   "vendor": "Adobe",
+   "product": "Experience Manager",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-16T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-16T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-30",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "",
+   "description": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
+   "last_update": "2026-12-16T00:00:00Z"
+  },
+  {
+   "id": "CVE-2025-4576",
+   "cves": [
+    "CVE-2025-4576"
+   ],
+   "title": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+   "vendor": "Liferay",
+   "product": "Portal and DXP",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-16T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-16T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "",
+   "description": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser.",
+   "last_update": "2026-12-16T00:00:00Z"
+  },
+  {
+   "id": "CVE-2025-4123",
+   "cves": [
+    "CVE-2025-4123"
+   ],
+   "title": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+   "vendor": "Grafana",
+   "product": "Grafana",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-16T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-16T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-30",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "",
+   "description": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafana Image Renderer plugin is installed, the open redirect could also enable server-side request forgery and unauthorized reading of resources.",
+   "last_update": "2026-12-16T00:00:00Z"
+  },
+  {
+   "id": "CVE-2025-4388",
+   "cves": [
+    "CVE-2025-4388"
+   ],
+   "title": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+   "vendor": "Liferay",
+   "product": "Portal and DXP",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-16T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-16T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4388",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "",
+   "description": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.",
+   "last_update": "2026-12-16T00:00:00Z"
+  },
+  {
+   "id": "CVE-2025-46337",
+   "cves": [
+    "CVE-2025-46337"
+   ],
+   "title": "ADOdb SQL Injection Vulnerability",
+   "vendor": "ADOdb",
+   "product": "ADOdb",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-16T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-16T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "",
+   "description": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method.",
+   "last_update": "2026-12-16T00:00:00Z"
+  },
+  {
+   "id": "CVE-2024-38474",
+   "cves": [
+    "CVE-2024-38474"
+   ],
+   "title": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+   "vendor": "Apache",
+   "product": "HTTP Server",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-16T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-16T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "",
+   "description": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended to execute as CGI. Exploitability depends on the server’s rewrite rules and configuration.",
+   "last_update": "2026-12-16T00:00:00Z"
+  },
+  {
+   "id": "CVE-2024-25608",
+   "cves": [
+    "CVE-2024-25608"
+   ],
+   "title": "Liferay Portal and DXP Open Redirect Vulnerability",
+   "vendor": "Liferay",
+   "product": "Portal and DXP",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-16T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-16T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-25608",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-30",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "",
+   "description": "Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote attacker to bypass redirect validation and send users to an arbitrary external URL.",
+   "last_update": "2026-12-16T00:00:00Z"
+  },
+  {
+   "id": "CVE-2024-37152",
+   "cves": [
+    "CVE-2024-37152"
+   ],
+   "title": "Argo Project Argo CD Improper Authentication Vulnerability",
+   "vendor": "Argo Project",
+   "product": "Argo CD",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-16T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-16T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "",
+   "description": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting.",
+   "last_update": "2026-12-16T00:00:00Z"
+  },
+  {
+   "id": "CVE-2023-45648",
+   "cves": [
+    "CVE-2023-45648"
+   ],
+   "title": "Apache Tomcat Improper Input Validation Vulnerability",
+   "vendor": "Apache",
+   "product": "Tomcat",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-16T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-16T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "",
+   "description": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially enabling HTTP request smuggling when Tomcat is deployed behind a reverse proxy.",
+   "last_update": "2026-12-16T00:00:00Z"
+  },
+  {
+   "id": "CVE-2022-0342",
+   "cves": [
+    "CVE-2022-0342"
+   ],
+   "title": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+   "vendor": "Zyxel",
+   "product": "Multiple Firewalls",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-16T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-16T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "",
+   "description": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administrative access to an affected device.",
+   "last_update": "2026-12-16T00:00:00Z"
+  },
+  {
+   "id": "CVE-2026-142383",
+   "cves": [
+    "CVE-2026-142383"
+   ],
+   "title": "Fortinet FortiWeb Path Traversal Vulnerability",
+   "vendor": "Fortinet",
+   "product": "FortiWeb",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-16T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-16T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "",
+   "description": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
+   "last_update": "2026-12-16T00:00:00Z"
   },
   {
    "id": "ART-1108d4cb65",
@@ -264,42 +931,6 @@
    "last_update": "2026-12-10T18:18:28Z"
   },
   {
-   "id": "CVE-2026-144435",
-   "cves": [
-    "CVE-2026-144435"
-   ],
-   "title": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
-   "vendor": "F5",
-   "product": "AI Guardrails and Red Team",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-12-09T00:00:00Z",
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
-     "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
-     "date": "2026-12-10T06:25:53Z",
-     "primary": false
-    },
-    {
-     "name": "CISA KEV",
-     "date": "2026-12-09T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-12-09",
-    "due_date": "2026-12-23",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "rules",
-   "description": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network.",
-   "last_update": "2026-12-10T06:25:53Z"
-  },
-  {
    "id": "CVE-2026-136858",
    "cves": [
     "CVE-2026-136858"
@@ -442,6 +1073,35 @@
    },
    "analysis": "rules",
    "description": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.",
+   "last_update": "2026-12-09T00:00:00Z"
+  },
+  {
+   "id": "CVE-2026-144435",
+   "cves": [
+    "CVE-2026-144435"
+   ],
+   "title": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+   "vendor": "F5",
+   "product": "AI Guardrails and Red Team",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-09T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-09T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-09",
+    "due_date": "2026-12-23",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "rules",
+   "description": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network.",
    "last_update": "2026-12-09T00:00:00Z"
   },
   {
@@ -6913,6 +7573,166 @@
    "rv": 4,
    "analyzed_at": "2026-12-16T11:49:56Z",
    "date": "2026-12-14T14:59:09Z"
+  },
+  "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/": {
+   "verdict": "likely",
+   "cves": [
+    "CVE-2026-131524"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-16T20:33:45Z",
+   "date": "2026-12-16T19:04:36Z"
+  },
+  "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html": {
+   "verdict": "likely",
+   "cves": [
+    "CVE-2026-131524"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-16T20:33:45Z",
+   "date": "2026-12-16T18:49:03Z"
+  },
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeG9KYlRkWlhyMjlZTi1WQS1TREZHRUZRcFU0ZlRQWnVlTmdpMkhTdFItaHFHTmZESUIxNDhGcGRwR012OEU2WTJxR2huM0NFTWdGNk1fS0FYTmF0ZVZJcGdFLTU4cE52YnBuUVRSblVUZ2JaWDB5ZnVDWURFVmJIdFlYWFNCeGNhd3dIek94T3RFUlk0N2w4aUk2cmM0ay04bXfSAacBQVVfeXFMTmJMX2dZaXloVlZmZDNpaXNTaE53a0txbEFrXzFlTWlXTFVxeTBaUk5tSFY1Uk4zNHFUNmJnRWlXVEU5UWY0M0UzbE94MkVYT255WW9qdEFSUnpwdGQyckdhaE5GYUJtRjAyQTNVaDFxLXYyS1RMZ1NacUN0MkxBbnl2al95ZDUydkI1LVZTajk5RU1EcFM0YzhLb2NVazVsQkI2VXJXQ0U?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-16T20:33:45Z",
+   "date": "2026-12-16T09:30:43Z"
+  },
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd0V1RU5MWXhQM3dscXpKc0l3OW5hWVFiQkhjQlo0N0J6VDMxU0RESVNNZExkNHNLZFRxTkVaQ3lQMUVmWGd0WXJtaVcxdDVHV1E3Q1UxTW5SdHJZdHM2MExfVFgtaThVNGRTeXlpSDdMdldaT0E4bjZlMmZxZUhQaDZfa0pZY0VjZkgxLUM1MDBya2dTQlhBZWhZY0hmV29wSGtKV1dvU2tEYmlnV0lnbEdXTi1LdU0?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Researcher reveals zero-day vulnerability that Apple failed to address",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-16T20:33:45Z",
+   "date": "2026-12-16T13:12:17Z"
+  },
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYUlRWTRZenBSak54WUU1NzFyNlJ3SUVaNVVHSHhvcEVjeXlNSEhvRTVhVURzb2JWOW1TWWgtWDM2bUpYWEJjdXp0ZGFuVkRrTEZpZlZZeDN6WUZ0Y2JndkxNZmJ4aHF5eHlSRVVGYzRBWU0wd0htS3c4U3ZzSGtfa2V3Zm9DSV93dnVrSHBBck52Nng3TENxamdlWQ?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "A researcher published an iOS zero-day after Apple ignored the report for five months",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-16T20:33:45Z",
+   "date": "2026-12-16T17:36:14Z"
+  },
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX0ttWUZ0ajhXdGRCT0RHTTZkQ0FrSlZJVWpPNmo2eVl1Z0txNFVvTzJmQXJFZlRCZzg4V19VNDQyeWFTanM3LUc2Y1VibkR3TnQ4eG55RmZwMGdZSTBBTm1SVDdkcVJiYkFTeF9LNEpBejNQb0dKRjRpTzJDd3N5cG95VEltRFRHTWVTOEFMazhMMmM5TEVHU05vYUdoWlRVYlQ2bw?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Google’s New Gemini Titanium Cyber Model Uncovered Over 100 Zero-Day Bugs in Just Two Days",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-16T20:33:45Z",
+   "date": "2026-12-16T16:39:25Z"
+  },
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUTJGcG5rMlVReGhPZ2RiaVlWMjJuTE1PMkJ6MklGdUYwS25lN29YeGZHUjRLN3dtNFFLRG1sSnpTZENzakNselJ6YzdPNEEwcVljVjJiLU9CYVVtQWNvbndRcDZDcG5MMjg5X0dkcFFxVU5GNy1reS04NXNkRXk4X3lKT2FpRExYR21zbGROdmJnQjFwZFJlc01WcHpFYUZpMVJR?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "CISA orders federal agencies to patch critical OnlyOffice Workspace flaw exploited as zero-day",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-16T20:33:45Z",
+   "date": "2026-12-16T16:45:24Z"
+  },
+  "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQZVNPMjMyRXF0Q3gyemQ3QnlRemxwckFzbkM5U0dvTjR4YzhRd1lQWVZGemJJYnctVUN4MzJyYi0zQk5zanhEQXhYOVhFanpVWm9BN0lZZi1XS0daMEZQVWdPeGdkV0U4THQ5aWtldm1zWnpQTWh1dVRIQ0NlNGtGS0FiUDdkMGVxUUFKN2ZHZHQ1XzlZRGl2Z09XWEFqNEI0NVJnd1BYZzd3QXhFUHk2bHlhZFdqQ0hwY2NUN2lSOTUxS0Z1UldOQ3d2blV2NkFmTnVTSHp6Zm1HcF8zTC1CVzdxcVZpRzVBQWR6UGpQeUlYTTdiY19F?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Harness Launches Hardened Images: Automated Base Image Migration and Zero-Day Remediation for Enterprise SDLC",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-16T20:33:45Z",
+   "date": "2026-12-16T16:00:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMiY0FVX3lxTE45enNlTVo5eTZ4bUJqSVdQY2dyT21qNWdtNndoSUtmSTYxQmpnWVNWdGR0YXI1OGpwdFIwemZVT3dWNnJDc2tNZUJaRHVHQnhYU2dEZ2pEeXdQUDBVZ283MzFLdw?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "A zero-day vulnerability in iOS, 'hotd0g,' has been disclosed, allowing iPhone and iPad apps to read, write, and modify ",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-16T20:33:45Z",
+   "date": "2026-12-16T09:23:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVVJLNkZBSmw5SU8tVEh0XzJJeVpKT1BuV2o0SU1xdlpMSE1TbWxPbm9YYk12V1lMWTYtaHNkdU9vYVVCbVhyellBRXZBV1JTbFAtNlhHVFhnSlM2Yk54WE5iY1kzMjVXVkgza2pncjdyS2RkSEZXSFN4VXVMTEtnTjRWV2pXXzdmdmI0VWJfemZkY3RGT0JlR3JQby1sWUxQWFAtVmVCclAya3BEbExtRE1aZkFEc1JVNEVydVRnLVY?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Researcher Releases Unpatched iOS Zero-Day “hotd0g” That Still Works on iOS 27.3 RC",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-16T20:33:45Z",
+   "date": "2026-12-16T18:39:11Z"
+  },
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSnJRaHV6b09pMEJaLUhkbVZ2cE5ITzliYlE4bzdRVDlGZHF5Z0hKNXh2SVZpdjVXV1pxbm9BUmxzNjZRLVBudGFkamdMQ2g4Xzl5dXNwemxnY2Q2bHVSdXdFZ3p3NEVoTWhlc0pwMVpLZV9QSFE5TE9ubnlDcFVnUHBjbEdOdlpQZi1hVkZ0UXZLeU9JMmpRaVJfMkM?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Google’s Gemini Titanium Uncovers 100+ Zero-Day Flaws in Just 48 Hours",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-16T20:33:45Z",
+   "date": "2026-12-16T17:23:18Z"
+  },
+  "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Dc0diUlcySjJZNU1XelJ3U09DbFVfUGgyLV8xTGZrY195ODV6Z1FubURfV243VEVKQ3Jta3I0dUdZOV8zZUtTekoxSll0ckJEYndEeENEUXV5dnNjSHR1RERMRkh0ZGx1RGNwNDlBZkFXUGFxWVJN?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Google Unveils Gemini Titanium, a Cybersecurity AI That Helped Find Over 100 Zero-Day Flaws in 48 Hours",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-16T20:33:45Z",
+   "date": "2026-12-16T18:51:10Z"
+  },
+  "https://news.google.com/rss/articles/CBMivgFBVV95cUxPY1NUbF82OFBWcG10c2paQjU2Y2JMWjVNT1FxUnd1Z2hVWHMxTTJYeHpaSFhPZnJpUF9aajk2MkVqa0VfbTl3SWsxbnZDVl9FUHpWSmdSd0REWUZQaHUwenhjMVFkblpYNzdzc3dDSlJZV2xTeFZ1UHRKOEY1SlF0TFF4R3RQMFdBeUFLZWI5Ni1sdzFTQkctRWwyeVBzeXNRMkEwQnhYal80UGNxYzR5Y2ZiYnhJRlRwb0pnYUJR?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Zero-day 'hotd0g' di iOS memungkinkan aplikasi keluar dari sandbox dan membaca data pribadi",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-16T20:33:45Z",
+   "date": "2026-12-15T20:15:27Z"
   }
  }
 }
