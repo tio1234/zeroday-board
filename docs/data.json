@@ -1,57 +1,168 @@
 {
- "generated_at": "2026-12-15T04:06:52Z",
+ "generated_at": "2026-12-16T00:19:36Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 46,
-  "confirmed": 45,
+  "total": 52,
+  "confirmed": 51,
   "likely": 0,
   "watch": 1
  },
  "items": [
   {
-   "id": "CVE-2026-105519",
+   "id": "CVE-2023-41991",
    "cves": [
-    "CVE-2026-105519"
+    "CVE-2023-41991"
    ],
-   "title": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
-   "vendor": "Microsoft",
-   "product": "Windows",
+   "title": "Apple Multiple Products Improper Certificate Validation Vulnerability",
+   "vendor": "Apple",
+   "product": "Multiple Products",
    "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-12-10T00:00:00Z",
+   "reason": "Dilaporkan sebagai zero-day dan tercatat di CISA KEV.",
+   "first_seen": "2026-12-15T11:37:57Z",
    "sources": [
     {
-     "name": "Howl.Link",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1vN0F4NHpabmR2dno4Qzh1ZlZzSDVaRFB3bThOc3VLTXhoMFJFdWJPVDZyTmx5WkJYYlBB?oc=5",
-     "title": "Actively Exploited Microsoft IIS Path-Equivalence Zero-Day (CVE-2026-105519) Triggers Emergency Out-of-Band Patch and Key Rotation + Video",
-     "date": "2026-12-14T13:37:16Z",
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/",
+     "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
+     "date": "2026-12-15T11:37:57Z",
      "primary": false
-    },
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-15T11:37:57Z"
+  },
+  {
+   "id": "CVE-2023-41992",
+   "cves": [
+    "CVE-2023-41992"
+   ],
+   "title": "Apple Multiple Products Kernel Privilege Escalation Vulnerability",
+   "vendor": "Apple",
+   "product": "Multiple Products",
+   "verdict": "confirmed",
+   "reason": "Dilaporkan sebagai zero-day dan tercatat di CISA KEV.",
+   "first_seen": "2026-12-15T11:37:57Z",
+   "sources": [
     {
-     "name": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-     "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-     "date": "2026-12-11T05:03:54Z",
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/",
+     "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
+     "date": "2026-12-15T11:37:57Z",
      "primary": false
-    },
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-15T11:37:57Z"
+  },
+  {
+   "id": "CVE-2023-41993",
+   "cves": [
+    "CVE-2023-41993"
+   ],
+   "title": "Apple Multiple Products WebKit Code Execution Vulnerability",
+   "vendor": "Apple",
+   "product": "Multiple Products",
+   "verdict": "confirmed",
+   "reason": "Dilaporkan sebagai zero-day dan tercatat di CISA KEV.",
+   "first_seen": "2026-12-15T11:37:57Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/",
+     "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
+     "date": "2026-12-15T11:37:57Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-15T11:37:57Z"
+  },
+  {
+   "id": "CVE-2023-4762",
+   "cves": [
+    "CVE-2023-4762"
+   ],
+   "title": "Google Chromium V8 Type Confusion Vulnerability",
+   "vendor": "Google",
+   "product": "Chromium V8",
+   "verdict": "confirmed",
+   "reason": "Dilaporkan sebagai zero-day dan tercatat di CISA KEV.",
+   "first_seen": "2026-12-15T11:37:57Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/",
+     "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
+     "date": "2026-12-15T11:37:57Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-15T11:37:57Z"
+  },
+  {
+   "id": "CVE-2026-142119",
+   "cves": [
+    "CVE-2026-142119"
+   ],
+   "title": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+   "vendor": "ONLYOFFICE",
+   "product": "Workspace",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-15T00:00:00Z",
+   "sources": [
     {
      "name": "CISA KEV",
-     "date": "2026-12-10T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
+     "date": "2026-12-15T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
      "title": "CISA KEV + detail NVD"
     }
    ],
    "kev": {
-    "date_added": "2026-12-10",
-    "due_date": "2026-12-13",
+    "date_added": "2026-12-15",
+    "due_date": "2026-12-18",
     "ransomware": "Unknown",
     "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
    },
-   "analysis": "rules",
-   "description": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.",
-   "last_update": "2026-12-14T13:37:16Z"
+   "analysis": "",
+   "description": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account.",
+   "last_update": "2026-12-15T00:00:00Z"
+  },
+  {
+   "id": "CVE-2026-123903",
+   "cves": [
+    "CVE-2026-123903"
+   ],
+   "title": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+   "vendor": "Broadcom",
+   "product": "VMware vCenter Server",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-15T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-15T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-15",
+    "due_date": "2026-12-18",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "",
+   "description": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.",
+   "last_update": "2026-12-15T00:00:00Z"
   },
   {
    "id": "ART-1108d4cb65",
@@ -74,6 +185,42 @@
    "kev": null,
    "analysis": "rules",
    "last_update": "2026-12-11T09:19:37Z"
+  },
+  {
+   "id": "CVE-2026-105519",
+   "cves": [
+    "CVE-2026-105519"
+   ],
+   "title": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+   "vendor": "Microsoft",
+   "product": "Windows",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-10T00:00:00Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+     "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+     "date": "2026-12-11T05:03:54Z",
+     "primary": false
+    },
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-10T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-10",
+    "due_date": "2026-12-13",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "rules",
+   "description": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.",
+   "last_update": "2026-12-11T05:03:54Z"
   },
   {
    "id": "CVE-2026-140097",
@@ -6584,6 +6731,167 @@
    "rv": 4,
    "analyzed_at": "2026-12-15T04:06:52Z",
    "date": "2026-12-14T10:45:42Z"
+  },
+  "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/": {
+   "verdict": "likely",
+   "cves": [
+    "CVE-2023-41991",
+    "CVE-2023-41992",
+    "CVE-2023-41993",
+    "CVE-2023-4762"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
+   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-16T00:19:36Z",
+   "date": "2026-12-15T11:37:57Z"
+  },
+  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYW80MjNhcVkwWm5iYUpqQ0RHNmhVZ2RiR0FsaWgxRTBaY1RXN1k3T0o3eEE4RlpzeWFuZXdZOWhwZ0V0Rmsya1BDMkt5OU1OSDFoanZnRGZaQVZzRzNka0dYa0V6MXR0ODgzX3p5ai1rdE80NTBrNUs1YXYwR0o4QTNYQUFFbTdFcmV5UHVGLWp1UmFXT3pHVDlDQ1ZWekx2dnhub0d5UWt0a1NtZ3NPenRzMld5MVFNR1ZyN0NOend6QQ?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Researcher forfeits bug bounty, publishes iOS sandbox escape zero day",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-16T00:19:36Z",
+   "date": "2026-12-15T21:58:23Z"
+  },
+  "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1RS0FwZGtyRklWNjV2RnAwYzduMnpfTWxBNUxWQ3VVUW5wZEVCTnBjVlU5T0NYWl9qRzdmYVVaRE10MmdMbThyczFBWkdJVWx6T0VLLU1qZHUtRGNjYWp2Q1ppVQ?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Researcher Publishes iPhone Zero-Day Hotd0g: What to Do Now",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-16T00:19:36Z",
+   "date": "2026-12-15T23:52:38Z"
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVzF1bV85QWxoVmU4OEJLMGhhOU45QnZSaVJlbUhlbEVLNVdzdVBCV1RHUFpTak0tZmhpVVpNRUNVRFBMZThwcXpFY3JwVGZIYVoyclRNdzA0NDFackpfcE5TNUxxQXNRZFJJLXJSeFNsaWdXVEowbWZ3YWFpUUxwVmF2a0UzN2diLXJXSm9XUzFwRG5vYUE?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Annoyed by Apple's Inaction, Researcher Releases iOS Zero-Day Flaw",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-16T00:19:36Z",
+   "date": "2026-12-15T20:51:44Z"
+  },
+  "https://news.google.com/rss/articles/CBMid0FVX3lxTE9RQTNwMUdjbnBhbHh1eUxwTVNTdFBGWGNoa3l6ZjVjdWt0SU1IYVRIWkRkMWlPZ01TclpSV2x3N3B2OGNxbzY0N1hfVjYyUXlub1BpXzUtSnd3d2J6SnVYSzk1LXNobDdMTmpvcVhac242THBCU0NF?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Researcher publishes iOS sandbox escape zero day, says Apple sat on report for months",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-16T00:19:36Z",
+   "date": "2026-12-15T22:04:45Z"
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTFBiWmxOejhxQ0tCZzNVOHItRG14YVJrSkJrUWlpR0c0YkRYMVNNelJtNUhvekFqdkJUM3lNWDRaS3Z3Mjc4SThlSWs2bm04N29vdE1kaU9fOE5jaHNDUEdRbk5RWk11cHNlcTF0SFI0UHB6empWSmc?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Bug Hunter Drops iOS Zero-Day, Forfeits Apple Bounty After Months of Silence",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-16T00:19:36Z",
+   "date": "2026-12-15T22:25:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMieEFVX3lxTE91d2VXYzFibFhrWGxDeThrVEFlWXlIY3kweGlWZGFrenZQRVZRanBFT1lHUGNXTWtQdFpBWXBjWDBKeWJhb1Bvd2ZSbXUybHEyU0NyTWdFQnJGbWl6VGdTU1hGd2Nwd1RYRTM3dE82d1c4M1kzTE5NSQ?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "iOS zero-day hotd0g reportedly bypasses app limits",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-16T00:19:36Z",
+   "date": "2026-12-15T13:48:36Z"
+  },
+  "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSmkyNERPdFhJb09KcHN4OHY0blRrMEZvT0x2WnJXSW1hUElJQ2tJNWxXR2lZUGI2NFk3dzVyOHlGbzBoSTRoT21oM0s2cy0tOWlMMTBOWVRsazA0Wno4UjBZN1FpckVPTHlDQ1BpU3ZHTlBQYnRJbEE2OG1oY1RQWtIBhgFBVV95cUxOeTdpTlplME95YjlXSW5jV0Z6OEpXSWVMdTdheDlJa1hBWHcwcjhNZlI2b2NwRkwtZEtFTlR4ak9NU0d6TDRDN1JUVExRWkF6U3NtT0lRRHVDWkllczlMQjI3bGJ0U1pianJlYndWQXBrSkJmZkw0dXk0VEJRR2l1MDdwOEFMUQ?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "US Cybersecurity Firm Linked to Zero-Day Exploits Used by Predator Spyware to Hack iPhones and Android Devices",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-16T00:19:36Z",
+   "date": "2026-12-15T11:26:38Z"
+  },
+  "https://news.google.com/rss/articles/CBMiigFBVV95cUxOb1lIUk1nZmJLRkpKQjVsUzcycENfMEZGVUdGME56TmpmZENIb1lodmM3dDZaQVYzV1NQbC04NGllc3BGQmNpR1JreDZDQTlNczFFeGw4N050Y1VkeDlxZlpncVg4bzJpNkg4WE4xT3k5SUdQWjFZeXM5blN0b3VHRFpHczRQaFhfTnc?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Hotd0g iOS zero-day lets apps escape sandbox on iOS 15 to 27.3",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-16T00:19:36Z",
+   "date": "2026-12-15T09:28:52Z"
+  },
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5OdjkzQ1BzejNoZTh5R1dZQnBZSUxVOFVwYU1mQzZYX3FZR3I1c0xMU3dHWWthVENwWTdQdGEybXRJYTBmWlhYcmRPLVg3MTdZaGQxMW1yRHo0WGNyVURB?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "The Zero-Day Close: Rillet's Stephen Hedlund on Agentic ERP, Real-Time Books & Outcome Pricing",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-16T00:19:36Z",
+   "date": "2026-12-15T19:11:34Z"
+  },
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNy00dkJNRWtWbURmYmJRcXhoTWN3S0hCaFZrdWxGdzFVdldKcmpPUGpOcTJFTUM4Wi1MR3NDVXNoU1AwWXo3Y2t6dy1ubjhtMVl2Qlk4MTFqS1Rabl9WN2Y0UWhack1yZS1VUGtNSUpVbTNwX044WHZ3a1E3blY5Y2plek0zUXN6VGY2d3dldGoxQWtQQ1ZKRUtJQQ?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "iOS 'hotd0g' zero-day lets apps escape sandbox and read private data",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-16T00:19:36Z",
+   "date": "2026-12-15T20:15:27Z"
+  },
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeDNhei1sVFRUcnY0eC1PVUVxVDRCTEk0UGgyVWtwZkg3R3JyR2luMkI5cm9PZkdzNEZsbVh5WHdwTUFlZGNJbmZxQWt2S01fREZCWEppcU90WDdGbmlXeW1ydnFtaFVTeHBSS185T3NXdWtFX2hENU1NTHFQMXl1dVRrVkFBTE5GSG1rUC1ud084TGpxd2c4MG0yN1NYZlV1T0hr?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Patch Tuesday: 4 Zero-Days, 1,300 to 1,541 Flaws",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-16T00:19:36Z",
+   "date": "2026-12-15T19:57:46Z"
+  },
+  "https://news.google.com/rss/articles/CBMigAFBVV95cUxOa1ZaS0VUZThFbF95OTNnWnF4VmNtYUN2M0NZcFk0SVRhbnVUMWhDVmFrNWF1eUZFQWhta2o0b2NXX2dJYy01SlRGdWdsLWVOTnJJR2FVOHRVMm8yTWUyc1FzaHRvQk81MHFhZ1o3azh4UEtUblhPYUR0RTg3U0VRdA?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Hotd0g iOS Zero-Day: Sandbox Escape Hits iOS 15-27.3",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-16T00:19:36Z",
+   "date": "2026-12-15T04:05:42Z"
   }
  }
 }
