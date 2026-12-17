@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-17T19:22:36Z",
+ "generated_at": "2026-12-17T22:59:09Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 74,
-  "confirmed": 70,
+  "total": 76,
+  "confirmed": 71,
   "likely": 0,
-  "watch": 4
+  "watch": 5
  },
  "items": [
   {
@@ -163,6 +163,35 @@
    "last_update": "2026-12-17T00:00:00Z"
   },
   {
+   "id": "CVE-2026-133146",
+   "cves": [
+    "CVE-2026-133146"
+   ],
+   "title": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+   "vendor": "Ping Identity",
+   "product": "PingAM",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-17T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-17T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-17",
+    "due_date": "2026-12-20",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "",
+   "description": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
+   "last_update": "2026-12-17T00:00:00Z"
+  },
+  {
    "id": "CVE-2026-131524",
    "cves": [
     "CVE-2026-131524"
@@ -174,13 +203,6 @@
    "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
    "first_seen": "2026-12-16T00:00:00Z",
    "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-     "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-     "date": "2026-12-16T19:04:36Z",
-     "primary": false
-    },
     {
      "name": "The Hacker News",
      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
@@ -203,7 +225,7 @@
    },
    "analysis": "rules",
    "description": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
-   "last_update": "2026-12-16T19:04:36Z"
+   "last_update": "2026-12-16T18:49:03Z"
   },
   {
    "id": "ART-05d54fdbab",
@@ -241,6 +263,28 @@
      "name": "CEO Economy",
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUTJGcG5rMlVReGhPZ2RiaVlWMjJuTE1PMkJ6MklGdUYwS25lN29YeGZHUjRLN3dtNFFLRG1sSnpTZENzakNselJ6YzdPNEEwcVljVjJiLU9CYVVtQWNvbndRcDZDcG5MMjg5X0dkcFFxVU5GNy1reS04NXNkRXk4X3lKT2FpRExYR21zbGROdmJnQjFwZFJlc01WcHpFYUZpMVJR?oc=5",
      "title": "CISA orders federal agencies to patch critical OnlyOffice Workspace flaw exploited as zero-day",
+     "date": "2026-12-16T16:45:24Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-16T16:45:24Z"
+  },
+  {
+   "id": "ART-17202421ae",
+   "cves": [],
+   "title": "CISA Perintahkan Lembaga Federal Tambal Celah Kritis OnlyOffice Workspace yang Dieksploitasi sebagai Zero-Day",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-16T16:45:24Z",
+   "sources": [
+    {
+     "name": "CEO Economy",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSzYxV1VRYTJCUWk2ZjZxNGFpQTJsVk9MSV81SnNHRGVlTUJqLXNZZEhkd2lmeGxtUUE4QTY2ajZBRmhCWHZEbXpOZDk1UVBhTlh0LTQ4ZC00dnV1c1dDWGxzY0VNQkRrNmFTbHJ3MDlpR3FUR24yMk9BQXNHa1BmNzRpZmRzWTlyejltY0oxR1VFUC14N2RLT3g0aFJETjIzM19VNzV0dw?oc=5",
+     "title": "CISA Perintahkan Lembaga Federal Tambal Celah Kritis OnlyOffice Workspace yang Dieksploitasi sebagai Zero-Day",
      "date": "2026-12-16T16:45:24Z",
      "primary": false
     }
@@ -8244,6 +8288,42 @@
    "rv": 4,
    "analyzed_at": "2026-12-17T19:22:36Z",
    "date": "2026-12-17T05:59:18Z"
+  },
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUWZMSkJyT0xadElnTW91dXBGUThNTTdRdE15eXN1ekJiWUs2TkgxVUJWNDlib1RiRW85TGZUR044bUpLX0FwSk8wUmI1ZGtjb3g1N3o4ekNPSG9pTmVjdy1sZF9LSXBTUGl6OUpKbmkxelBXR1dDa2FRRTFmaEszVFdZeFNJa3BfMDEyQVpOOHVpTVJJcnBhNkJxZmpMckZBWk5jZndkdkpPYjJ4b05mMGlaVQ?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Outpacing a Zero-Day Outbreak: How Continuous Red Teaming Contained the NemesIIS Threat",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-17T22:59:09Z",
+   "date": "2026-12-17T15:22:08Z"
+  },
+  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93Uks1SmVMbHVld1dURUJQdTZCS0Q1ZGFtMVlQLVc2djZkMDNjNnpuTS00Q1hhQUQ4YjhHTF9xdlp0eFNXTVhnZE4teVBCUmMtdWpwUU81OUlJQQ?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Researcher publishes iOS sandbox escape zero day, says Apple sat on report for months",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-17T22:59:09Z",
+   "date": "2026-12-16T08:09:04Z"
+  },
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSzYxV1VRYTJCUWk2ZjZxNGFpQTJsVk9MSV81SnNHRGVlTUJqLXNZZEhkd2lmeGxtUUE4QTY2ajZBRmhCWHZEbXpOZDk1UVBhTlh0LTQ4ZC00dnV1c1dDWGxzY0VNQkRrNmFTbHJ3MDlpR3FUR24yMk9BQXNHa1BmNzRpZmRzWTlyejltY0oxR1VFUC14N2RLT3g0aFJETjIzM19VNzV0dw?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "CISA Perintahkan Lembaga Federal Tambal Celah Kritis OnlyOffice Workspace yang Dieksploitasi sebagai Zero-Day",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-17T22:59:09Z",
+   "date": "2026-12-16T16:45:24Z"
   }
  }
 }
