@@ -1,15 +1,37 @@
 {
- "generated_at": "2026-12-17T07:45:49Z",
+ "generated_at": "2026-12-17T14:39:45Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 72,
+  "total": 73,
   "confirmed": 68,
   "likely": 0,
-  "watch": 4
+  "watch": 5
  },
  "items": [
+  {
+   "id": "ART-e838a68e6a",
+   "cves": [],
+   "title": "Harness automates container image hardening to accelerate zero-day remediation",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-17T08:43:03Z",
+   "sources": [
+    {
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/17/harness-hardened-images-security-testing-agent/",
+     "title": "Harness automates container image hardening to accelerate zero-day remediation",
+     "date": "2026-12-17T08:43:03Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-17T08:43:03Z"
+  },
   {
    "id": "CVE-2026-142383",
    "cves": [
@@ -132,42 +154,6 @@
    "kev": null,
    "analysis": "rules",
    "last_update": "2026-12-16T16:45:24Z"
-  },
-  {
-   "id": "CVE-2026-142119",
-   "cves": [
-    "CVE-2026-142119"
-   ],
-   "title": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
-   "vendor": "ONLYOFFICE",
-   "product": "Workspace",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-12-15T00:00:00Z",
-   "sources": [
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
-     "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
-     "date": "2026-12-16T09:30:43Z",
-     "primary": false
-    },
-    {
-     "name": "CISA KEV",
-     "date": "2026-12-15T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-12-15",
-    "due_date": "2026-12-18",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "rules",
-   "description": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account.",
-   "last_update": "2026-12-16T09:30:43Z"
   },
   {
    "id": "ART-3ed1bdbd07",
@@ -772,6 +758,35 @@
    "last_update": "2026-12-16T00:00:00Z"
   },
   {
+   "id": "CVE-2026-142119",
+   "cves": [
+    "CVE-2026-142119"
+   ],
+   "title": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+   "vendor": "ONLYOFFICE",
+   "product": "Workspace",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-15T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-15T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-15",
+    "due_date": "2026-12-18",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "rules",
+   "description": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account.",
+   "last_update": "2026-12-15T00:00:00Z"
+  },
+  {
    "id": "CVE-2026-123903",
    "cves": [
     "CVE-2026-123903"
@@ -823,42 +838,6 @@
    "last_update": "2026-12-11T09:19:37Z"
   },
   {
-   "id": "CVE-2026-105519",
-   "cves": [
-    "CVE-2026-105519"
-   ],
-   "title": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
-   "vendor": "Microsoft",
-   "product": "Windows",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-12-10T00:00:00Z",
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-     "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-     "date": "2026-12-11T05:03:54Z",
-     "primary": false
-    },
-    {
-     "name": "CISA KEV",
-     "date": "2026-12-10T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-12-10",
-    "due_date": "2026-12-13",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "rules",
-   "description": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.",
-   "last_update": "2026-12-11T05:03:54Z"
-  },
-  {
    "id": "CVE-2026-140097",
    "cves": [
     "CVE-2026-140097"
@@ -888,78 +867,6 @@
    "last_update": "2026-12-11T00:00:00Z"
   },
   {
-   "id": "CVE-2026-147577",
-   "cves": [
-    "CVE-2026-147577"
-   ],
-   "title": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
-   "vendor": "Fortinet",
-   "product": "FortiAnalyzer and FortiManager",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-12-10T00:00:00Z",
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
-     "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
-     "date": "2026-12-10T18:44:25Z",
-     "primary": false
-    },
-    {
-     "name": "CISA KEV",
-     "date": "2026-12-10T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-12-10",
-    "due_date": "2026-12-13",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "rules",
-   "description": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
-   "last_update": "2026-12-10T18:44:25Z"
-  },
-  {
-   "id": "CVE-2026-0342",
-   "cves": [
-    "CVE-2026-0342"
-   ],
-   "title": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
-   "vendor": "Palo Alto Networks",
-   "product": "PAN-OS",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-12-10T00:00:00Z",
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
-     "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
-     "date": "2026-12-10T18:18:28Z",
-     "primary": false
-    },
-    {
-     "name": "CISA KEV",
-     "date": "2026-12-10T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-12-10",
-    "due_date": "2026-12-24",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "rules",
-   "description": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
-   "last_update": "2026-12-10T18:18:28Z"
-  },
-  {
    "id": "CVE-2026-136858",
    "cves": [
     "CVE-2026-136858"
@@ -986,6 +893,93 @@
    },
    "analysis": "",
    "description": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts.",
+   "last_update": "2026-12-10T00:00:00Z"
+  },
+  {
+   "id": "CVE-2026-147577",
+   "cves": [
+    "CVE-2026-147577"
+   ],
+   "title": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+   "vendor": "Fortinet",
+   "product": "FortiAnalyzer and FortiManager",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-10T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-10T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-10",
+    "due_date": "2026-12-13",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "rules",
+   "description": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
+   "last_update": "2026-12-10T00:00:00Z"
+  },
+  {
+   "id": "CVE-2026-0342",
+   "cves": [
+    "CVE-2026-0342"
+   ],
+   "title": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+   "vendor": "Palo Alto Networks",
+   "product": "PAN-OS",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-10T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-10T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-10",
+    "due_date": "2026-12-24",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "rules",
+   "description": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
+   "last_update": "2026-12-10T00:00:00Z"
+  },
+  {
+   "id": "CVE-2026-105519",
+   "cves": [
+    "CVE-2026-105519"
+   ],
+   "title": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+   "vendor": "Microsoft",
+   "product": "Windows",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-10T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-10T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-10",
+    "due_date": "2026-12-13",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "rules",
+   "description": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.",
    "last_update": "2026-12-10T00:00:00Z"
   },
   {
@@ -7975,6 +7969,152 @@
    "rv": 4,
    "analyzed_at": "2026-12-17T07:45:49Z",
    "date": "2026-12-17T05:26:02Z"
+  },
+  "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/": {
+   "verdict": "rejected",
+   "cves": [
+    "CVE-2026-145705"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-17T14:39:45Z",
+   "date": "2026-12-17T11:53:15Z"
+  },
+  "https://www.helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model/": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Google opens its new zero-day hunting AI to vetted defenders only",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-17T14:39:45Z",
+   "date": "2026-12-17T09:12:42Z"
+  },
+  "https://www.helpnetsecurity.com/2026/12/17/harness-hardened-images-security-testing-agent/": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Harness automates container image hardening to accelerate zero-day remediation",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-17T14:39:45Z",
+   "date": "2026-12-17T08:43:03Z"
+  },
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVVgwY2ZBYnZKdGI5bkxWc054TjRycEVPZkgyTmUtbHczQW5vX3ZUeGh0RDlWSXZOV1JsMUp4YmdPSGlyZ0VFd3NORkdmNHE0NzNWUjhhbkg4MjNsSWxLb19reG9xcmluUm9VN3I4b2xRVmEzSUMyejFDVU9kSmRMMTFUaDhvelNuaTZRZk10aw?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Google opens its new zero-day hunting AI to vetted defenders only",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-17T14:39:45Z",
+   "date": "2026-12-17T09:12:42Z"
+  },
+  "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSG1yRlpGMnRqd2ZCTHNZaGF6WGloT3JzNDlxZFZzZ2Rjc2xRby0yOTgxNE42c3R5ZVJzbWR4MEFRV3FjdUJNNkFLcG9jSlhrTmczRVdOMjZNZUxJYTU1Y0JDTFdGaEFpeUhWREdwTjlHU01Oc2dKWVZWVEE2OFc0YmhpbmxoWmMyRHlBVlZPM0NVYjIxYXlObnNBOGZYN3pqQUQ4d25zcTVJQ2ZiWmJRTkNvdDYyTjFqcVE?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Researcher Reveals iOS Zero-Day After Waiting Nearly Five Months for Apple to Fix It",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-17T14:39:45Z",
+   "date": "2026-12-17T10:57:12Z"
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE12TUltWl81MTFpbFBrVUZTdHpITklZc3djNTh5b1ZrelRINl9UaXhvV0ZET1FKdTY2TGhlZENjcUJpZ0VuM0FUYmZfMFhIY3hWREFIc2dhYmdTaFdCVkdrYkZCTVRITTdlVVpqYWhR0gFzQVVfeXFMTWhxcUFCaVVzenpZdjYwWW8ySFJjZEdpQ2tVcU1tRnkxSzlnYmlJWkdpdWgzQV8wOHN5ZEVGZnh3Q05sZ1VsdVFDMXRmVDlJTGVfalpZQUN2Ty15YWpjelQtM29kZEFfQWVMY21MRk1zRkdfSQ?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Hackers Exploit Barracuda Email Security 0-Day to Take Over Devices and Erase Logs",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-17T14:39:45Z",
+   "date": "2026-12-17T10:19:54Z"
+  },
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbmVOaHVyY2VfMGU1VnZmX3NaQkZHUUxYWFZTZkM0UzNsSm0zamZnQThTbEU3a21rQjdidFFnZzczU1hqVzcyb3h1TzZkUmZwclF2bnBGOV9qZ25lejZUMVRsNE5oWk44Mzg0UjhkN3J4TEE1Z3FYcWNRZW5DeENWYmZyWEFxYXcw0gGOAUFVX3lxTE5pZmQxLWVkV3duUzVISTJXb2h0UGNkNXctZVRiVDl4eFZQVUtRZkZONHQ3Yk9DOXM2VFVuaU1FcEpXRjRDcmsxWklXS09QSC1LYVNxXzNCcG9mWk1ZZnpHMTkzUUkwZ2wwX3hBTFBpOHpvcmFPaUlPTTF4ZThJc3l2T1hmTWNVRVVpQW9Rdnc?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Critical SAP NetWeaver Authentication Bypass Vulnerability Actively Exploited in the Wild",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-17T14:39:45Z",
+   "date": "2026-12-17T11:53:41Z"
+  },
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxPR3luTnlBOVd4ZDJSZUl0NXRCN0VEaENtbXpTQlpCR3JXWmlpNVNzMnVCclBCRkZaSnFmQXptNl9aSkNMVkhyRVFxLVppWnFPQkxHOVJfalV4R1FON0Y1WHpaWjFYVy13Sm9VSVJlNU5vUEw0VjZvcGRyYjFBS0hUdGxSVEZIVXkzdlRHZENZRdIBlAFBVV95cUxNalFoRWZzeEd1VVFMcEdidVZIRzdncGdONlZUdS1pRjVMVkRleDRYdUFjbG5aYTUtblNJZHNHOUpURy1PTWhicUx3WjY5c0JsWFlPYjVTSVdia19UdDBvS1podDF1OEZpbVM3ZHF3RUtRYUVqbElUZ2ZSelFoVEQxNUI3YjFKV1V4RlI3b1Q5MEhVbzZ3?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Google Gemini Titanium AI Helps Researchers Discover 100+ Zero-Day Vulnerabilities in 48 Hours",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-17T14:39:45Z",
+   "date": "2026-12-17T07:01:21Z"
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UZ2FuQnZjNWlNRGl1Q1hYa1lpX1V5dlJvNVZ2cXNMbmx6YllzT01TVlNHamRhdUdxbWNJSmVyS2ZRVHNrRXJjZlZrM1VuOGs1VjNNaWc5bXhHRl9zX3VaTG5NNkpaSnVZRW5rV1hmNE5tLWM5eWfSAXtBVV95cUxOSmdDMGtwRHJuLV9wWEMxYm9WQXIzdzhEcXltYWFVQVFKakk0am5kVVJxWGVrM2d4c0tCNGtmbHhKWnNjSWtTWlUtSEc2S1gyUEV1UHFIQlllU21WYnhZWWdxUkY3MXZLYTdnemN4RkFfMjMyQUhPVHRrajQ?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Gemini Titanium Uncovers 100 Zero-Day Vulnerabilities in Just 48 Hours",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-17T14:39:45Z",
+   "date": "2026-12-17T08:24:54Z"
+  },
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdFYyT0I3ekpTWDJJV2Ffd2Fld1AxVUVSTG11Q2hwNFU3NXRBelhzZTY5MUdHTTZtYnE2MlJiZ1A1SkxUNjljcXVwam42Y25rTUdRU29UaVBjSFkzMmtwR1F2U2RhNWpqVDZ2alNqZ1FTWWQyRV9KY09lblUzaENkQ1kxLWw0X0t0ejZiamF4dWI?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "​Google’s Gemini Titanium AI Finds Over 100 Zero-Day Flaws in 48 Hours",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-17T14:39:45Z",
+   "date": "2026-12-17T07:46:26Z"
+  },
+  "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PM1pIS2UxQnQwbGwxT01XMFZHZFVhd2dpb0NWak81eVU4OTdGcjFuUU02QnVXSzB0d05VUVpHRTVsUk4zZUM5U01QNlFZOTJfZVdfVVE4UUNkbktIS0Jhc3dnOWRuYjNkT3JxNjhqUWx1R3F1UlpIa3pOeWtxa3c?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "FortiWeb, Cisco ASA and SAP NetWeaver Flaws Exploited in the Wild",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-17T14:39:45Z",
+   "date": "2026-12-17T08:18:59Z"
+  },
+  "https://news.google.com/rss/articles/CBMie0FVX3lxTE0zcUFFNVg4OFlQZURGbTlHb2N3QWpMV1VRZ1NYWDIyV0pncmpTQWM4NW92TEJ6MU51QXliX0RRWVpWQmNTTEpfdEdUSW12M3JiWnBSUEp0ZTdNV2xPclBQMUtQYm84OEpjVTBQdVlMbGZPTndXY2tLSUx3OA?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Google Launches Gemini Titanium Security Model, Surfacing 100+ Zero-Day Vulnerabilities in 48 Hours — Access Limited to ",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-17T14:39:45Z",
+   "date": "2026-12-16T22:58:00Z"
   }
  }
 }
