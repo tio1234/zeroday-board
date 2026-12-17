@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T01:36:34Z",
+ "generated_at": "2026-12-17T07:45:49Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
@@ -10,6 +10,42 @@
   "watch": 4
  },
  "items": [
+  {
+   "id": "CVE-2026-142383",
+   "cves": [
+    "CVE-2026-142383"
+   ],
+   "title": "Fortinet FortiWeb Path Traversal Vulnerability",
+   "vendor": "Fortinet",
+   "product": "FortiWeb",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-16T00:00:00Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+     "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+     "date": "2026-12-17T05:16:22Z",
+     "primary": false
+    },
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-16T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "rules",
+   "description": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
+   "last_update": "2026-12-17T05:16:22Z"
+  },
   {
    "id": "CVE-2026-131524",
    "cves": [
@@ -61,19 +97,19 @@
    "product": "",
    "verdict": "watch",
    "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-16T18:39:11Z",
+   "first_seen": "2026-12-16T18:35:23Z",
    "sources": [
     {
      "name": "iPhone in Canada",
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVVJLNkZBSmw5SU8tVEh0XzJJeVpKT1BuV2o0SU1xdlpMSE1TbWxPbm9YYk12V1lMWTYtaHNkdU9vYVVCbVhyellBRXZBV1JTbFAtNlhHVFhnSlM2Yk54WE5iY1kzMjVXVkgza2pncjdyS2RkSEZXSFN4VXVMTEtnTjRWV2pXXzdmdmI0VWJfemZkY3RGT0JlR3JQby1sWUxQWFAtVmVCclAya3BEbExtRE1aZkFEc1JVNEVydVRnLVY?oc=5",
      "title": "Researcher Releases Unpatched iOS Zero-Day “hotd0g” That Still Works on iOS 27.3 RC",
-     "date": "2026-12-16T18:58:57Z",
+     "date": "2026-12-16T18:35:23Z",
      "primary": false
     }
    ],
    "kev": null,
    "analysis": "rules",
-   "last_update": "2026-12-16T18:58:57Z"
+   "last_update": "2026-12-16T18:35:23Z"
   },
   {
    "id": "ART-659b7e6641",
@@ -704,35 +740,6 @@
    },
    "analysis": "",
    "description": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administrative access to an affected device.",
-   "last_update": "2026-12-16T00:00:00Z"
-  },
-  {
-   "id": "CVE-2026-142383",
-   "cves": [
-    "CVE-2026-142383"
-   ],
-   "title": "Fortinet FortiWeb Path Traversal Vulnerability",
-   "vendor": "Fortinet",
-   "product": "FortiWeb",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-12-16T00:00:00Z",
-   "sources": [
-    {
-     "name": "CISA KEV",
-     "date": "2026-12-16T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-12-16",
-    "due_date": "2026-12-19",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "",
-   "description": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
    "last_update": "2026-12-16T00:00:00Z"
   },
   {
@@ -7786,6 +7793,188 @@
    "rv": 4,
    "analyzed_at": "2026-12-17T01:36:34Z",
    "date": "2026-12-17T01:32:03Z"
+  },
+  "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-17T07:45:49Z",
+   "date": "2026-12-17T07:14:15Z"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html": {
+   "verdict": "likely",
+   "cves": [
+    "CVE-2026-142383"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-17T07:45:49Z",
+   "date": "2026-12-17T05:16:22Z"
+  },
+  "https://news.google.com/rss/articles/CBMickFVX3lxTFBYOWFkcW52cG5WOW41Z2xMc3ZQTXZROFJkSWVKWnVZWG5kQ0JmNWloTjdSYkxmWHk3WE96a3lWTkRaeU15S25zcTdnbHhqZXJ6OHAwb1JFXzlEVWE2SW00c1JLZnViOWdteXAyY1IyTVB3dw?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Zero-Day Vulnerability Response: What “Fast” Should Mean Before a Patch Exists",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-17T07:45:49Z",
+   "date": "2026-12-17T02:28:33Z"
+  },
+  "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQTlcyQzBwV2gzbHJHOWJncFhOa29WTE9pd1F5UlctUDFZMTZqVkxCS2hmSDhHRGpwZW9LTDlsdlY4YWowNjdPeWpxbTFzdWgzZFpnMXl0M2VXbVNCbGhKbjQwajYyUlpTVVA1YTctckVDcWRYNzRKQjljT0tZZEVrNFRqT0VyLXdocUE1SzZxUkJncTVRVC1Dd2tRd0wwWVBLaG1vMzlXcE0zM1RqeVlCUmxNc1ZKZHM4WVBuSnNjU3Fua3Y1a2IycERydzE3TVdGRjNPLWVJVzc0cF9HT2tpSks1ajItMHRmYndoVjFRd03SAfYBQVVfeXFMUFB0aUUwMVZxVXNkVTl4blBGYWg1ODZHek84UzY4b05zM1lQelV1Z2g0TXFZYzkxLXd1MXA1M0xObmwtdUFxX05vUDhlc1FpT09fY25DTGZNQURYRDlnZkdXQXNrQ2NBYk1mbjZraGFYcldBZ2VRWTFDLWdKSm9BMW9Wc0lqeC1sX1ROUENmNkUtUjF1OXN3RDE4M0JNa1dhMGVGMWZVMzV4STdLVDJ3RFZ4LVdhN2xKVV9Gb3pNRjUyRjByUjNOWWMybTg0ZV9EZkE5UjZfNTZTQXhZVFFEaDVBVUw2U0ZCc1ZuNV95Z1J4aWQxUk1B?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Google launches Titanium cybersecurity AI model, says it uncovered over 100 zero-day vulnerabilities in 48 hours",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-17T07:45:49Z",
+   "date": "2026-12-17T05:46:02Z"
+  },
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTFBiMGpkWUhRMDdpWmxjekp3TGlnUlY1M0F2bVJuYmZGWFdadGdYejV6YUFFWVFmYmRtQWdvLWJ3YlFRODJvbm5hWEU2bS1xTTJ0WFZUdmV0V0NHYXlOTF9SQkprQUNqV1RTQ2lB0gFwQVVfeXFMUGhIdjh4VVZYUHduS0tSYmRKSDdOUWFxcVRWNkxCdkVVUVlETEp0S2VuaDFBQnFEWF9TLVlyVzhEUEpTanAzNVZ0MXlyMG9TdWJiVmtqRW9ST3F5NTJKalIwLU1RYkktNXRnQUY4MW84MA?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Cisco Confirms Hackers Actively Exploiting ASA and FTD 0-Day Flaw to Gain Root Access",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-17T07:45:49Z",
+   "date": "2026-12-17T05:37:04Z"
+  },
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeFZEbVhZRTQxSGUxak5oc1NmRTd3YWZEcW42YXI0QkdnRDI2TUNvZGd1Nk5BZVRIaTFpU2xpZmNqb085NkxzVmYybHYzQ3VlblpSUUd5ZkRsNllvRWNwZUREcE1OQTkzN3AxYWE4TDNObFhXSllzVWRRTlJEcGFkMXZ0S3VZM2FEYTFRZEVRX291VFJSU3U1N0FhbUdoUFZRMVRTc1BLVFJaQQ?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Upgrade now! Cisco ASA and FTD vulnerability exploited in the wild",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-17T07:45:49Z",
+   "date": "2026-12-17T01:28:16Z"
+  },
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSklBQ0lQTUlIYW9WOVNJYUxBcWQwdFFNbG1uQmR2TGh3QjkwcjFaZWFBSENVNmpzblU0YjBIU2hZWGR4dkdZMTlGLXVLZHJWZWpSTGg4bjREY29qdlR2Q3E4U2ZyOXUzV3ozU1lfUDhoY0RWdkR4SDFKUV9hRzdMSlBmM21GT2IwWWhFcUprVzZMRG1qbHNMeERYRldxdU1rNlZZYjd1UVNxM3NSS3BoUEtNZGZuNnVoNXNoXzVXUdIBxAFBVV95cUxQczJoQ3RMZmNIY3Vabmc3NmdJbWFNWGttMWNxRWVadUFBTGJGSEc4UFh0T1ZITG5LU1BucURlbldPTVhva0lWTmN1MVFvNVR0VllUc3paVDFzTGlpdExQdGZIeHdidVBNcVBZcjlnc1pXa0xVN0tiWHRCVHM1SVk4amU3V0h5U1RDbHJTMzRrTXBpdXNJNUlTWFhXOWZUYmpKelU4MUxodDFCMkRVU1c5ZGVYQXNtMVl3NVg0R0p0QndmRVEy?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Amnesty accuses Kryptos Logic of supplying zero-day exploits to Intellexa",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-17T07:45:49Z",
+   "date": "2026-12-17T06:39:53Z"
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Kdmg0VTJyLWNOTDU4cXpYdWpiNVlEamRfb0xCN3BMbm1hR3ZQdVg2Z0Q3OUtaVFhKRGM0LUhnNTQxdzB1RGx2clZwdGRSMWZZNDNrUFpEZ0xJQ2FFWDdvTEZWbkR0OFRHbENKV29EbXA4X3RIc0E?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Fortinet FortiWeb Zero-Day Under Active Attack; CISA Sets 3-Day Federal Deadline",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-17T07:45:49Z",
+   "date": "2026-12-17T05:35:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQVlVTVGNWeThyVGVWUFJVX0dpWF94VjhfeVJZVFVBX2JEa25Za2RiOWo4NVRkbW1IVGtBRExNR2djUTB3dTNoU2lOU2VfOHBFT3g4eWdEX29YQjVGOEIzX1RTMDk4THJRV1UzeHBLc0tXR2w0OEFUQkhXQms2bWE4NTJWR3BqSTF5VHpRbzZpZTR4Q1cwWjBHbm81Y3RrNlpFcGgyOG1pY0dvYVJqd1lUeEUwQmQzX2s2MXB1Uld0QXRCYURpMXdGN1hBaVNrVy1hRWswSDRBZjZ3WmF1NThXekVEb2FNM3M3Q2hHdHJWZnp3bVBGX2laN9IB_gFBVV95cUxON1pFQlFWdVVPWldudUdKRENMOEh0UmJWbjZic0dxLVJjcDI4ZU40RkhzRzdrNHpkaXZGVzVlUVo5M0VCY3F6YTV4MXZ3em15Mmd2YzRiNE9GZWVfc2lxdlRXbHBQQV9WUU9tMmJxVVpMOGpzY0JkemdBT0J6WHJNaC1yNVhCZ3lVMmcxTkl6Nk5tOGhJaXJjdWt3YnhRWEFGWFIzSUdEOXNkNDhKMmhxcVl5NE11elN6UHQ3eGh3MU1MLW00Zll6eHktbHlnSDY0QkxWTldqanBjVjF3bV8yRDJ3TlFQQXo1ZUtKUHVGSmJyc3Y4STZESEJ0OWNGZw?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Google launches Titanium AI model for cybersecurity, claims it uncovered over 100 zero-day vulnerabilities in 48 hours",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-17T07:45:49Z",
+   "date": "2026-12-17T03:11:15Z"
+  },
+  "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZEJmY2xmdlFoaHFMSDliN0M2V092NEhuRHUycy1jNWg5VmJoclV2enl2Mk5ibVRrSjVEd2oxS0tteXJRMmtBcE9sQ0hnSUVVX2owa2VlaUhqM3ZzQ2xjMFY1U3ZkLTc1WUNsZ2ZzVEtkelg0TTA5aWNnLU9KOEJsOWxJaW4xNldJTTktMzExcnJabnBVZ1E0c2J3LVdPbVFvSWYyT1VHa29yZlFEcGktZmZNMmFvbVU2dG9mMzZrR0dMLU1qNkxGZWNQcTNldFM3dlZFeGRkbE9rWWswTGgzUzVab18wQ1NU?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Google Launches Advanced Cybersecurity AI Model Gemini Titanium, Discovers Over 100 Zero-Day Vulnerabilities in 48 Hours",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-17T07:45:49Z",
+   "date": "2026-12-17T03:53:28Z"
+  },
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMDh0MU54alJrYUpLbWJzMTA1TGxXUzhyMGREN0ZBQlVsbmk4bmRrRHhYTWc1TE5VazV2VkVGWGtjcXhfYzJhQ3VwQl9iLU14RHZEUTMwSmN2dXBBTkticlI5UjN2Q3U2LUJ5SFN2SGdFT25MT0wtbjN4a2R5b19QM3BoWlgydDRKdUdkVWM4aTI3dzdRTVpTMXJEWjE5UmVDTnBIeFp2ay14MVlfYUHSAbMBQVVfeXFMTUlFRUZ4eU02T1BQWWVjWjZMdU9kbFVPTEd0YnhWRS1BU3dkYmFaY2tjUFllVzVVUHpTUzh0bUprWDl2V2VqUFBpaUZyd1JmdENnYnhjaTc3dHdEZ0pHaTVJVXdHQlM1WWNvT19rSE9RNDVvVDZ5cEM3UlIxR3hYTFNMUDJjUUhGSC05dVJHV3VBRG9qT3dZeW4tcUxpWnRoTFJlQnBVZHpMNENXeXZuSm5uNHc?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Frustrated Researcher Shares iOS Zero-Day Exploit That Apple Has Yet to Fix",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-17T07:45:49Z",
+   "date": "2026-12-15T08:00:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRlpvWGJ6aWVTb0JSRGplUF94UnJ5TzhfMXItOFBISFhZakVYa0pib0pmNVZ5QVhoWXJGY1QwRkVvUEpyVzI3SzFKXzRmX1Q3cFBqUXZET1NwdVRoc0lCRWE3NlhhY0JyQzROS1pTZjJlR0pCN29JV0tPMDUyU1hETWVaUmtHbkRxU0d5c2xTcVRjZEkxWExNSnFqNThCN1BYQ3VnZU5xRk44RU1XQjdQWUxRWQ?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Google unveils its most powerful cybersecurity AI model, detecting over a hundred zero-day vulnerabilities in 48 hours, ",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-17T07:45:49Z",
+   "date": "2026-12-16T20:41:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQOWpWUGRESWhDeTFRQ2ExaFJYekQtbF9WN2FHVDdfaHFDU0Y2ZUE5MFVnSUFMM0N5Y3JVU3ZfbXFKT0w2b01yakdYLTU4anVwT1VMRm1kMUszZEd3Vm8tU09zcDl0VXpfTjlzRUpMSHJGX01JMlBKLVhvcGVnQktQNkVVVGdVaUxHQjR5d0xEWENzNXA2Tnc1aU1tdEVseWNfZ2VWWkJNamt5dFlvU2haY1RwSzhfRGVUNXotZmVReHUzOThtMXh1WHFKaTBZVU1ZaHVFZEMwbVJHSnlTTXB5YkU4UGg?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Avengers: Doomsday Final Advance Booking Report Worldwide Box Office Collection Prediction Daywise (0 Day to Go)",
+   "reason": "Judul menandakan iklan/panduan, bukan temuan baru.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-17T07:45:49Z",
+   "date": "2026-12-17T03:28:15Z"
+  },
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcW5pVkxxM1pncmVFa3dRWnJoNF9WNVQwZFJCS3hsY1hpakx2ZXNacVVzMDRQU3ZYd0lWMWRzYWFYa3RpWllXaG1mN0RSYjlDNFg4MFdJbWZNU1ZldHkyeFV1SVEyVVdlNUxOQnA4SS1rancxTjR6dHh5dnJuMGxsbFc2R0x6NU5T?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "*sshole OpenSSH Flaw Exploited in the Wild Within 9 Hours",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-17T07:45:49Z",
+   "date": "2026-12-15T14:11:58Z"
+  },
+  "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQWRFQjlqQjZEcFRrLTE1Z2dpLUtLeTJ6ZFBBQkZ0YlZGQUJUeUw3MHFRWUJIYW9FMkFtcXJwNEhQOG14dTJMYXU5X1VFeExrT2xHekxQYUt0WGI0UkM3OGFSYVE3NXlZQlNtTWV2NmtxUXlqUWJkYldGOTh5TEFMWk5LVmxqV20xWHlEUXkyODdyTWQx?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Google Rilis Gemini Titanium, Klaim Temukan 100 Zero-Day dalam 48 Jam",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-17T07:45:49Z",
+   "date": "2026-12-17T05:26:02Z"
   }
  }
 }
