@@ -1,15 +1,51 @@
 {
- "generated_at": "2026-12-17T14:39:45Z",
+ "generated_at": "2026-12-17T19:22:36Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 73,
-  "confirmed": 68,
+  "total": 74,
+  "confirmed": 70,
   "likely": 0,
-  "watch": 5
+  "watch": 4
  },
  "items": [
+  {
+   "id": "CVE-2026-120017",
+   "cves": [
+    "CVE-2026-120017"
+   ],
+   "title": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+   "vendor": "SAP",
+   "product": "NetWeaver AS ABAP and ABAP Platform",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-16T00:00:00Z",
+   "sources": [
+    {
+     "name": "SOC Prime",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTDNmYTAzaXJHTWdNS2dIWVFieWh2ekdGRVVkM0lmZTlTODlvLXZKdXN2eGJoZU9GOHVLeWhYb1dkRVhjbFFKLXdHVjVMS3VoWEV0ME9xQUotWkpwT1hzaGZuMW9LT0QxZkcySi1KaHg2dm9nRTJMbGkyckJLNjlCcTJsUQ?oc=5",
+     "title": "CVE-2026-120017: Critical SAP NetWeaver SAML Authentication Bypass Vulnerability Exploited in the Wild",
+     "date": "2026-12-17T18:08:40Z",
+     "primary": false
+    },
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-16T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "rules",
+   "description": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems.",
+   "last_update": "2026-12-17T18:08:40Z"
+  },
   {
    "id": "ART-e838a68e6a",
    "cves": [],
@@ -67,6 +103,64 @@
    "analysis": "rules",
    "description": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
    "last_update": "2026-12-17T05:16:22Z"
+  },
+  {
+   "id": "CVE-2026-151754",
+   "cves": [
+    "CVE-2026-151754"
+   ],
+   "title": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+   "vendor": "Barracuda Networks",
+   "product": "Email Security Gateway (ESG)",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-17T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-17T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-17",
+    "due_date": "2026-12-20",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "",
+   "description": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
+   "last_update": "2026-12-17T00:00:00Z"
+  },
+  {
+   "id": "CVE-2026-154269",
+   "cves": [
+    "CVE-2026-154269"
+   ],
+   "title": "Drupal Core Missing Authorization Vulnerability",
+   "vendor": "Drupal",
+   "product": "Core",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-17T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-17T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-17",
+    "due_date": "2026-12-20",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "",
+   "description": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
+   "last_update": "2026-12-17T00:00:00Z"
   },
   {
    "id": "CVE-2026-131524",
@@ -262,35 +356,6 @@
    },
    "analysis": "",
    "description": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.",
-   "last_update": "2026-12-16T00:00:00Z"
-  },
-  {
-   "id": "CVE-2026-120017",
-   "cves": [
-    "CVE-2026-120017"
-   ],
-   "title": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
-   "vendor": "SAP",
-   "product": "NetWeaver AS ABAP and ABAP Platform",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-12-16T00:00:00Z",
-   "sources": [
-    {
-     "name": "CISA KEV",
-     "date": "2026-12-16T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-12-16",
-    "due_date": "2026-12-19",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "",
-   "description": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems.",
    "last_update": "2026-12-16T00:00:00Z"
   },
   {
@@ -814,28 +879,6 @@
    "analysis": "rules",
    "description": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.",
    "last_update": "2026-12-15T00:00:00Z"
-  },
-  {
-   "id": "ART-1108d4cb65",
-   "cves": [],
-   "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-11T09:19:37Z",
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
-     "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-     "date": "2026-12-11T09:19:37Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-11T09:19:37Z"
   },
   {
    "id": "CVE-2026-140097",
@@ -8115,6 +8158,92 @@
    "rv": 4,
    "analyzed_at": "2026-12-17T14:39:45Z",
    "date": "2026-12-16T22:58:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVlo1NzUxRjNVWjVFWGtGWE1TOWprdTd4ZG5naC1kT3ptX3c3dU0yV2tWSGN1TUFCQktqVllQd3pCcE00Y1lJT2hVV1U5M1pscUlqRmNwRjRWVXdhU2lvVUZvUVZ5STQxOVFHdWRrVFFhNDNtZURqM3p2T1Q4QnRpbmljX2ZRUmVCX0VhdVpqZ0NjTzVTZEVyb1Y2cGgxTmZUYW4tbV9XS210eTVndjc3ZGJEN3I?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Outpacing a Zero-Day Outbreak: How Continuous Red Teaming Contained the NemesIIS Threat",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-17T19:22:36Z",
+   "date": "2026-12-17T15:22:08Z"
+  },
+  "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNSklVa1hPRV8tX2xxQnBMem9aaXd4dGJ1a0YxeDFfcEY3bV82eE5pY0FsWDloUVRDempqZHZtRVhFRTF2SU1mTUNkSmxDSVZzQnJuODZITG5EUHp0bE1nQ3RWdHBzYTVUakZjZU45bF9COFFudWhLRkZub0ZxcGVBVFQ4UHE5Tnd6NkE2YWRkb2lBNEh6RXgxcVJpVTdkR3hJZVI2LVNCXzR2cUNDS0J3NVRGVHY3cTU0cVRrNndVTEFVdTlsQnpEZzZSUy13cHZCeGhIVEFwYmd6bHpmMGVHOHFPY3hrZldTdFhCczZDVTJ2QjhGaGhVSWJ3?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "'I really didn't want to drop this as a 0 day': Researcher releases iOS security flaw after getting annoyed at Apple's l",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-17T19:22:36Z",
+   "date": "2026-12-17T17:05:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83azhSV3ZlZ0lkWlF0UFVNNXJOLWV2SjZMWm1DeHRCLXBzZFdEVEpOeFhRLUh0bU5LZHlST2dHVk5sdDdmbDVWZnU2Sm8xcTlLQUQ5U255dkV4RWRBWFZoRUlPVlFaQdIBZkFVX3lxTE83azhSV3ZlZ0lkWlF0UFVNNXJOLWV2SjZMWm1DeHRCLXBzZFdEVEpOeFhRLUh0bU5LZHlST2dHVk5sdDdmbDVWZnU2Sm8xcTlLQUQ5U255dkV4RWRBWFZoRUlPVlFaQQ?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Google Gemini Titanium Discovers 100+ Zero-Day Vulnerabilities in 48 Hours",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-17T19:22:36Z",
+   "date": "2026-12-17T06:19:41Z"
+  },
+  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9KSnRXWlZ6Z0RWbWhyTHFkWVlmLXpRVGQ1SjdPbzc5bTdvRlhPSS1UeGJfRTJLMDlGYk9oMDM2QlBMZjJwMWk0RFE4SmJOSEd5NWNtRnUwRnYyZEwwRmhhZHd6eWdSS2_SAWdBVV95cUxPSkp0V1pWemdEVm1ockxxZFlZZi16UVRkNUo3T283OW03b0ZYT0ktVHhiX0UySzA5RmJPaDAzNkJQTGYycDFpNERROEpiTkhHeTVjbUZ1MEZ2MmRMMEZoYWR3enlnUktv?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Hackers Exploit Critical Cisco Firewall Zero-Day for Unauthenticated Root Access",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-17T19:22:36Z",
+   "date": "2026-12-17T06:06:40Z"
+  },
+  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeGotOVVHMlRWLTNYQnQ3YzJIcmVIS2pLbC1PWWI5eThPZ0FqU1RQSUtBdFpaM1lWdVNJdXBIX19Oa25jbTExMy10RF9RMWdoUHhmUmN1MHBHSmN3TUVkMVFqeTRTVGY4aW5vWkxNSkNCcm5RaEVHTjBNejdVWmtBSnoySk5JZ2kzZURzMDdBR29iazBtUUtvckdBVlM3dDFHTjd1NEMyWDZXWWZEZ0h5ZXBqUVNUZ1R0dWo0?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Warning: Critical Authentication Bypass Vulnerability in Fortinet FortiWeb exploited in the wild, Patch Immediately!",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-17T19:22:36Z",
+   "date": "2026-12-17T17:12:16Z"
+  },
+  "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTDNmYTAzaXJHTWdNS2dIWVFieWh2ekdGRVVkM0lmZTlTODlvLXZKdXN2eGJoZU9GOHVLeWhYb1dkRVhjbFFKLXdHVjVMS3VoWEV0ME9xQUotWkpwT1hzaGZuMW9LT0QxZkcySi1KaHg2dm9nRTJMbGkyckJLNjlCcTJsUQ?oc=5": {
+   "verdict": "likely",
+   "cves": [
+    "CVE-2026-120017"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "CVE-2026-120017: Critical SAP NetWeaver SAML Authentication Bypass Vulnerability Exploited in the Wild",
+   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-17T19:22:36Z",
+   "date": "2026-12-17T18:08:40Z"
+  },
+  "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdXBiWTB0eHVuc1Z1ZWxjRnI5M1Nwc1BwSDMxLUd0TEdWX2pCZS12WVctQnlyak9RdFJNVGpyMzlPcy1kd2xTbXlXTmZsaTFuXzM3eEZrQ1p5UWc2dmZkRkJLcERJSWt1MVJHMGZRc001ZUxSUFpSbnh5aFlISkdZckUwSF9LNEs0V0pnelBQOUdidEhIWWpwcVFQMXlqVUswMkVjRlYyTnBMeWxadXNkQU5rSkJJMEJENGpncU5mODR2VVk2VFFIQURTSnRCRHJXUlE?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Google Introduces Gemini Titanium Cybersecurity Model After Researchers Report More Than 100 Zero-Day Findings",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-17T19:22:36Z",
+   "date": "2026-12-17T05:59:18Z"
   }
  }
 }
