@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T20:33:45Z",
+ "generated_at": "2026-12-17T01:36:34Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
@@ -67,13 +67,13 @@
      "name": "iPhone in Canada",
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVVJLNkZBSmw5SU8tVEh0XzJJeVpKT1BuV2o0SU1xdlpMSE1TbWxPbm9YYk12V1lMWTYtaHNkdU9vYVVCbVhyellBRXZBV1JTbFAtNlhHVFhnSlM2Yk54WE5iY1kzMjVXVkgza2pncjdyS2RkSEZXSFN4VXVMTEtnTjRWV2pXXzdmdmI0VWJfemZkY3RGT0JlR3JQby1sWUxQWFAtVmVCclAya3BEbExtRE1aZkFEc1JVNEVydVRnLVY?oc=5",
      "title": "Researcher Releases Unpatched iOS Zero-Day “hotd0g” That Still Works on iOS 27.3 RC",
-     "date": "2026-12-16T18:39:11Z",
+     "date": "2026-12-16T18:58:57Z",
      "primary": false
     }
    ],
    "kev": null,
    "analysis": "rules",
-   "last_update": "2026-12-16T18:39:11Z"
+   "last_update": "2026-12-16T18:58:57Z"
   },
   {
    "id": "ART-659b7e6641",
@@ -154,42 +154,6 @@
    "kev": null,
    "analysis": "rules",
    "last_update": "2026-12-16T09:30:43Z"
-  },
-  {
-   "id": "CVE-2026-123903",
-   "cves": [
-    "CVE-2026-123903"
-   ],
-   "title": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
-   "vendor": "Broadcom",
-   "product": "VMware vCenter Server",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-12-15T00:00:00Z",
-   "sources": [
-    {
-     "name": "Howl.Link",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBfSUtFOTFNdzJvYW5fdkZRbGQ4ZVhvUkMwSWkzRmdHajYyMzdQTFhMTnRYZVhlTjYwVVBv?oc=5",
-     "title": "VMware vCenter CVE-2026-123903 Zero-Day Exploitation: Why Last Week’s VMSA-2026-0009 Patch Leaves Enterprise Hypervisors Exposed + Video",
-     "date": "2026-12-16T03:37:00Z",
-     "primary": false
-    },
-    {
-     "name": "CISA KEV",
-     "date": "2026-12-15T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-12-15",
-    "due_date": "2026-12-18",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "rules",
-   "description": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.",
-   "last_update": "2026-12-16T03:37:00Z"
   },
   {
    "id": "CVE-2022-32793",
@@ -770,6 +734,64 @@
    "analysis": "",
    "description": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
    "last_update": "2026-12-16T00:00:00Z"
+  },
+  {
+   "id": "CVE-2026-145705",
+   "cves": [
+    "CVE-2026-145705"
+   ],
+   "title": "Microsoft Windows Out-of-bounds Read Vulnerability",
+   "vendor": "Microsoft",
+   "product": "Windows",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-16T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-16T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "",
+   "description": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
+   "last_update": "2026-12-16T00:00:00Z"
+  },
+  {
+   "id": "CVE-2026-123903",
+   "cves": [
+    "CVE-2026-123903"
+   ],
+   "title": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+   "vendor": "Broadcom",
+   "product": "VMware vCenter Server",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-15T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-15T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-15",
+    "due_date": "2026-12-18",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "rules",
+   "description": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.",
+   "last_update": "2026-12-15T00:00:00Z"
   },
   {
    "id": "ART-1108d4cb65",
@@ -2089,35 +2111,6 @@
    "analysis": "",
    "description": "Apache Axis contains an unsafe reflection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary code via a crafted SOAP fault message that causes Axis to load and instantiate an attacker-specified class when a suitable class is available on the application classpath. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users are advised to discontinue use and/or transition to a supported version.",
    "last_update": "2026-11-18T00:00:00Z"
-  },
-  {
-   "id": "CVE-2026-115731",
-   "cves": [
-    "CVE-2026-115731"
-   ],
-   "title": "Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability",
-   "vendor": "Perforce",
-   "product": "Puppet Enterprise",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-11-17T00:00:00Z",
-   "sources": [
-    {
-     "name": "CISA KEV",
-     "date": "2026-11-17T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115731",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-11-17",
-    "due_date": "2026-12-01",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "",
-   "description": "Perforce Puppet Enterprise contains a deserialization of untrusted data vulnerability in Puppet’s report-processing code that allows a client with any CA-signed agent certificate to execute arbitrary code on the Puppet Server as the service user by submitting a report containing a crafted rich-data type through a PUT request. If the certificate authority automatically signs requests without strong verification, an unauthenticated network attacker can obtain a valid certificate and exploit the vulnerability.",
-   "last_update": "2026-11-17T00:00:00Z"
   }
  ],
  "analysis_cache": {
@@ -7733,6 +7726,66 @@
    "rv": 4,
    "analyzed_at": "2026-12-16T20:33:45Z",
    "date": "2026-12-15T20:15:27Z"
+  },
+  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vcVdxZDNsYi16ZmUzZHBCVkhGSzhPTHFGVHRSMlN6cXZObFd4Z0NZU2I5ajFlaFAxNGoxeGtqbEtDa2lxbUNEc1A3NUdfWTg0SWhFeWtWZndLU29PTnFWZ2JjSE8zNHc?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "ONLYOFFICE Docs 10.0.5: 570 Fixes and a Patched Zero-Day",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-17T01:36:34Z",
+   "date": "2026-12-16T14:13:49Z"
+  },
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdDcyRjJhaFIzaHhMZDJ0MEY3Yi1LdGc5clNlTG1jb2NqU1hLVTltQjVhaFZ4bEFvYmhSQlNieEFrclgwQm5HSGJucl9YaDVBVlByQVI1Ry0zV2t2NVlJN1VCdkQ5dGpUdXZPbXB6Vm5lUWJSZlY1MEtPT201d09qWVhUNXU5ODYza2NWZWVzOFRoZktkblNV0gGcAUFVX3lxTFA1bEd0UnpQU2d0T2l6clpFeVZENW1MMGVkam9pVE8zektwaXV0WWUzbUMxd2xKa0N5bk5JclZaNERrMm10RkFyMG5HWXgzZjN3YWRxNjVPTGkwQ3lsZnBuMjc0T1dYV2FZS21idkgwRlFfbVRkT0JCaVBXLWVUM3ZzaG1FZG41NkpORC1FMkJtSXBpa3F0U2pBMldaTQ?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Google Unveils Gemini Titanium, a Cybersecurity AI Model That Found More Than 100 Zero-Day Vulnerabilities in 48 Hours",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-17T01:36:34Z",
+   "date": "2026-12-16T19:48:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMiygFBVV95cUxPY1lhUVV3ZlVPUzFGaC1NYzhHazB6WU53bzhsRXl2RXlDeTVqTU14bG1QVzl5ZmhmakVtY09IS2RNX1FhUkJFSmRudFpQSEtCNFdQU0JLQUhvTnJCR2xSTUwwaHVwLVFZdVdzNl9TQm83WkMxX1YwbE1HMmNNY3JPSEdNRDhMa3ZyWnUtYUpYdnhtM3NFUTk0aHpwRkhSdjF5QTlwaEo2NmtxNldkekd0MEFYUmc2emI4NXBNNmg4V3I1Z1YySmNvMHhR?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-17T01:36:34Z",
+   "date": "2026-12-16T19:02:15Z"
+  },
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBORW43SlRGRmNmRU8wYkNyblJNYkVMcWNIUzNhRHN4MVpfLW0yZktaaGVKVWdIa3l1c1psbmlOLVRuYXJOMlNYNzhSWm9WdHlUNUhlekstTDVaajQ?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Google Says Gemini Titanium Found More Than 100 Zero-Day Flaws",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-17T01:36:34Z",
+   "date": "2026-12-16T21:26:28Z"
+  },
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxNc2Nua1IxRlNldmhWYklUMXMzUmF4bUlKdGpJX3BhSUgybkh1ZVN4eF9HRUwzRDJaOWVQMUhIOGN5cUw2c294ZFktT2dMamFNUS0tNW1mUmt6Q3FUVGs0NDlfTno2SUtjR3pucHl4bVlOSmhEM0lpZ3pSQU9VNm94ZGFZR3p2LUR3VUNXVnNGc2RnbER1Y1k2Tmh3?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Google Rilis Gemini Titanium, Klaim Temukan 100 Zero-Day dalam 48 Jam",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-17T01:36:34Z",
+   "date": "2026-12-17T01:32:03Z"
   }
  }
 }
