@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-18T02:06:21Z",
+ "generated_at": "2026-12-18T08:08:59Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 71,
+  "total": 70,
   "confirmed": 67,
   "likely": 0,
-  "watch": 4
+  "watch": 3
  },
  "items": [
   {
@@ -45,28 +45,6 @@
    "analysis": "rules",
    "description": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems.",
    "last_update": "2026-12-17T18:08:40Z"
-  },
-  {
-   "id": "ART-e838a68e6a",
-   "cves": [],
-   "title": "Harness automates container image hardening to accelerate zero-day remediation",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-17T08:43:03Z",
-   "sources": [
-    {
-     "name": "Help Net Security",
-     "url": "https://www.helpnetsecurity.com/2026/12/17/harness-hardened-images-security-testing-agent/",
-     "title": "Harness automates container image hardening to accelerate zero-day remediation",
-     "date": "2026-12-17T08:43:03Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-17T08:43:03Z"
   },
   {
    "id": "CVE-2026-142383",
@@ -8210,6 +8188,18 @@
    "rv": 4,
    "analyzed_at": "2026-12-18T02:06:21Z",
    "date": "2026-12-18T01:03:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbl94TmxyV3pDODNrdTNESmdlbzFrMUVzWF9MYWUwOUFhd1V2VWIyNVdYX1RpQ0ltanVuRktISEhmLWhqVWNQOEMzbFBOdTJaUHBBVTB2ZWJqZW9CbFo0NW1BNDlLd3l4OGNXZFNzcUhXZXJPNGxEZDFpSGl1ci12R3FiV0FGb3B2bnF4N2NycWlEUTdtMnBQaWVWSQ?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Google's Gemini Titanium finds 100-plus zero-day vulnerabilities in 48 hours",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-18T08:08:59Z",
+   "date": "2026-12-18T04:11:09Z"
   }
  }
 }
