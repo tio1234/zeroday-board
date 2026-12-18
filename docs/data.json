@@ -1,15 +1,277 @@
 {
- "generated_at": "2026-12-18T08:08:59Z",
+ "generated_at": "2026-12-18T15:00:29Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 70,
-  "confirmed": 67,
+  "total": 75,
+  "confirmed": 70,
   "likely": 0,
-  "watch": 3
+  "watch": 5
  },
  "items": [
+  {
+   "id": "CVE-2026-151754",
+   "cves": [
+    "CVE-2026-151754"
+   ],
+   "title": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+   "vendor": "Barracuda Networks",
+   "product": "Email Security Gateway (ESG)",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-17T00:00:00Z",
+   "sources": [
+    {
+     "name": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/",
+     "title": "Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754)",
+     "date": "2026-12-18T13:02:58Z",
+     "primary": false
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+     "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+     "date": "2026-12-18T11:24:48Z",
+     "primary": false
+    },
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-17T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-17",
+    "due_date": "2026-12-20",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "rules",
+   "description": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
+   "last_update": "2026-12-18T13:02:58Z"
+  },
+  {
+   "id": "CVE-2023-2868",
+   "cves": [
+    "CVE-2023-2868"
+   ],
+   "title": "Barracuda Networks ESG Appliance Improper Input Validation Vulnerability",
+   "vendor": "Barracuda Networks",
+   "product": "Email Security Gateway (ESG) Appliance",
+   "verdict": "confirmed",
+   "reason": "Dilaporkan sebagai zero-day dan tercatat di CISA KEV.",
+   "first_seen": "2026-12-18T11:24:48Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+     "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+     "date": "2026-12-18T11:24:48Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-18T11:24:48Z"
+  },
+  {
+   "id": "CVE-2023-7102",
+   "cves": [
+    "CVE-2023-7102"
+   ],
+   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: baru satu sumber. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-18T11:24:48Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+     "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+     "date": "2026-12-18T11:24:48Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-18T11:24:48Z"
+  },
+  {
+   "id": "CVE-2026-111560",
+   "cves": [
+    "CVE-2026-111560"
+   ],
+   "title": "Barracuda Networks Multiple Products OS Command Injection Vulnerability",
+   "vendor": "Barracuda Networks",
+   "product": "Multiple Products",
+   "verdict": "confirmed",
+   "reason": "Dilaporkan sebagai zero-day dan tercatat di CISA KEV.",
+   "first_seen": "2026-12-18T11:24:48Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+     "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+     "date": "2026-12-18T11:24:48Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-18T11:24:48Z"
+  },
+  {
+   "id": "CVE-2026-116606",
+   "cves": [
+    "CVE-2026-116606"
+   ],
+   "title": "Barracuda Networks Email Security Gateway (ESG) Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "vendor": "Barracuda Networks",
+   "product": "Barracuda Email Security Gateway (ESG)",
+   "verdict": "confirmed",
+   "reason": "Dilaporkan sebagai zero-day dan tercatat di CISA KEV.",
+   "first_seen": "2026-12-18T11:24:48Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+     "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+     "date": "2026-12-18T11:24:48Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-18T11:24:48Z"
+  },
+  {
+   "id": "ART-3bc9f48feb",
+   "cves": [],
+   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-18T11:24:48Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSHpBMDZIRmtlN28yeExwb0w4YVN2NEl4Q2Mzc3Q2eU4wM1NSdzF3b1g0X1ltUG94YWtCdTRocjRGNndNOGxNMXlXTXY2RHIxWTdBWklaek9tcUcybWNYRWlTNU53Szkxak4wOC1XY3RuTFdFRldZN0Ita3F3dURMRjBaT0Z2SjRBMlR3Z2JuTGI2R0Jrakt5eThWZldGZnQ3SFhqZE5XOXBmMDZBSjFISmR30gG3AUFVX3lxTFBIRFlIeHNUWlBjT3ZXVDFvLTRjeWtYZTAwaXBvSGNoQndzRFlhZEV4dTNzZlFwZWZFdzAwT1dkNDg3V3dzVkFTOFJLNWN1VnNVdlFvTUFjc3Q4NThxQmxGbXRkRXlBN1c0ckppX0xQWUxxS255MXAyMGtXSjdQRnhaMTAzNEUzMUlpazY1UDFObkc2RklUV1M0V0d3Rk94dmNFZXR2bHE5WVVwRzdTbFFJZjRpLXNsQQ?oc=5",
+     "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+     "date": "2026-12-18T11:24:48Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-18T11:24:48Z"
+  },
+  {
+   "id": "ART-de9e11b0cf",
+   "cves": [],
+   "title": "Frustrated Researcher Publishes Unpatched iOS Zero-Day \"hotd0g\" After Waiting Nearly Five Months for Apple to Fix It",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-18T10:12:05Z",
+   "sources": [
+    {
+     "name": "Andro-News",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcGhKSFRkNjE4MUU0aVpFaUxGZF9SR2p2SDlYUGk1VG9sM09jQTV5akFQODNKeGV5eTd3aDB3czUzOGl0VlROZVAwQjVPSWZ4WjBJdjZZcURTNkxGb2NTcV9BYWZ5aVk4eW92QUs5RGhwdlFNOFFzM0JhSGlGckc1QWpEbFFfRnZ0bDhMbFNZbDMwOFAzb2dsby05RWhBLW1xNUE5eUVsRTE3VklZamp2WmkwV1ppNWNKaEpiQ29ocDVjVExFb0pzUjR2RjQyeHozc3FHQmk4V08?oc=5",
+     "title": "Frustrated Researcher Publishes Unpatched iOS Zero-Day \"hotd0g\" After Waiting Nearly Five Months for Apple to Fix It",
+     "date": "2026-12-18T10:12:05Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-18T10:12:05Z"
+  },
+  {
+   "id": "CVE-2026-131524",
+   "cves": [
+    "CVE-2026-131524"
+   ],
+   "title": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+   "vendor": "Cisco",
+   "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-16T00:00:00Z",
+   "sources": [
+    {
+     "name": "The Cyber Express",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9nZnJaUjBGdV80V1J6NXJTME1UdEJWRFdIbzI2RVZGQnVIT3o4c1kxcmZrYnJzd01HcGRGVnZ1RWVsRjdoZjNZMmdYTnZ2c0szUS15aVdxU21IS1NqamFiZHBPY3dmdUo5cmtIbjRaVnlleUVo0gF0QVVfeXFMT2dmclpSMEZ1XzRXUno1clMwTVR0QlZEV0hvMjZFVkZCdUhPejhzWTFyZmticnN3TUdwZEZWdnVFZWxGN2hmM1kyZ1hOdnZzSzNRLXlpV3FTbUhLU2pqYWJkcE9jd2Z1Sjlya0huNFpWeWV5RWg?oc=5",
+     "title": "Cisco Secure Firewall CVE-2026-131524 Exploited in the Wild",
+     "date": "2026-12-18T04:12:31Z",
+     "primary": false
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+     "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+     "date": "2026-12-16T18:49:03Z",
+     "primary": false
+    },
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-16T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "rules",
+   "description": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
+   "last_update": "2026-12-18T04:12:31Z"
+  },
+  {
+   "id": "CVE-2026-142119",
+   "cves": [
+    "CVE-2026-142119"
+   ],
+   "title": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+   "vendor": "ONLYOFFICE",
+   "product": "Workspace",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-15T00:00:00Z",
+   "sources": [
+    {
+     "name": "Meteora Web",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ0x0VEl3bkh3VUxlVmRoQ0s3NW1RS1FkUWQwS29YNzJQTjlPXzdsbDF4WVNQZ214a3R1QVBHbEhmUFpEeGtZaGwyU25rTXFDc3dPUmNaRkJtVUxVTGNQcTUtUkJNRUU4bUJvSFJuU2VhUGNQUGVjQUx5bVBlbHJhLTYzcXRuaEo0MkY1Uy1WdmQ1b3M?oc=5",
+     "title": "OnlyOffice Workspace CVE-2026-142119 exploited in the wild, ACN reports",
+     "date": "2026-12-18T03:23:44Z",
+     "primary": false
+    },
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-15T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-15",
+    "due_date": "2026-12-18",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "rules",
+   "description": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account.",
+   "last_update": "2026-12-18T03:23:44Z"
+  },
   {
    "id": "CVE-2026-120017",
    "cves": [
@@ -83,35 +345,6 @@
    "last_update": "2026-12-17T05:16:22Z"
   },
   {
-   "id": "CVE-2026-151754",
-   "cves": [
-    "CVE-2026-151754"
-   ],
-   "title": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
-   "vendor": "Barracuda Networks",
-   "product": "Email Security Gateway (ESG)",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-12-17T00:00:00Z",
-   "sources": [
-    {
-     "name": "CISA KEV",
-     "date": "2026-12-17T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-12-17",
-    "due_date": "2026-12-20",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "",
-   "description": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
-   "last_update": "2026-12-17T00:00:00Z"
-  },
-  {
    "id": "CVE-2026-154269",
    "cves": [
     "CVE-2026-154269"
@@ -170,42 +403,6 @@
    "last_update": "2026-12-17T00:00:00Z"
   },
   {
-   "id": "CVE-2026-131524",
-   "cves": [
-    "CVE-2026-131524"
-   ],
-   "title": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
-   "vendor": "Cisco",
-   "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-12-16T00:00:00Z",
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-     "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-     "date": "2026-12-16T18:49:03Z",
-     "primary": false
-    },
-    {
-     "name": "CISA KEV",
-     "date": "2026-12-16T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-12-16",
-    "due_date": "2026-12-19",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "rules",
-   "description": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
-   "last_update": "2026-12-16T18:49:03Z"
-  },
-  {
    "id": "ART-05d54fdbab",
    "cves": [],
    "title": "Researcher Releases Unpatched iOS Zero-Day “hotd0g” That Still Works on iOS 27.3 RC",
@@ -248,28 +445,6 @@
    "kev": null,
    "analysis": "rules",
    "last_update": "2026-12-16T16:45:24Z"
-  },
-  {
-   "id": "ART-3ed1bdbd07",
-   "cves": [],
-   "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-16T09:30:43Z",
-   "sources": [
-    {
-     "name": "SecurityWeek",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeG9KYlRkWlhyMjlZTi1WQS1TREZHRUZRcFU0ZlRQWnVlTmdpMkhTdFItaHFHTmZESUIxNDhGcGRwR012OEU2WTJxR2huM0NFTWdGNk1fS0FYTmF0ZVZJcGdFLTU4cE52YnBuUVRSblVUZ2JaWDB5ZnVDWURFVmJIdFlYWFNCeGNhd3dIek94T3RFUlk0N2w4aUk2cmM0ay04bXfSAacBQVVfeXFMTmJMX2dZaXloVlZmZDNpaXNTaE53a0txbEFrXzFlTWlXTFVxeTBaUk5tSFY1Uk4zNHFUNmJnRWlXVEU5UWY0M0UzbE94MkVYT255WW9qdEFSUnpwdGQyckdhaE5GYUJtRjAyQTNVaDFxLXYyS1RMZ1NacUN0MkxBbnl2al95ZDUydkI1LVZTajk5RU1EcFM0YzhLb2NVazVsQkI2VXJXQ0U?oc=5",
-     "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
-     "date": "2026-12-16T09:30:43Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-16T09:30:43Z"
   },
   {
    "id": "CVE-2022-32793",
@@ -821,35 +996,6 @@
    "analysis": "",
    "description": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
    "last_update": "2026-12-16T00:00:00Z"
-  },
-  {
-   "id": "CVE-2026-142119",
-   "cves": [
-    "CVE-2026-142119"
-   ],
-   "title": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
-   "vendor": "ONLYOFFICE",
-   "product": "Workspace",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-12-15T00:00:00Z",
-   "sources": [
-    {
-     "name": "CISA KEV",
-     "date": "2026-12-15T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-12-15",
-    "due_date": "2026-12-18",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "rules",
-   "description": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account.",
-   "last_update": "2026-12-15T00:00:00Z"
   },
   {
    "id": "CVE-2026-123903",
@@ -8200,6 +8346,90 @@
    "rv": 4,
    "analyzed_at": "2026-12-18T08:08:59Z",
    "date": "2026-12-18T04:11:09Z"
+  },
+  "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/": {
+   "verdict": "likely",
+   "cves": [
+    "CVE-2023-2868",
+    "CVE-2023-7102",
+    "CVE-2026-111560",
+    "CVE-2026-116606",
+    "CVE-2026-151754"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-18T15:00:29Z",
+   "date": "2026-12-18T11:24:48Z"
+  },
+  "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/": {
+   "verdict": "likely",
+   "cves": [
+    "CVE-2026-151754"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754)",
+   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-18T15:00:29Z",
+   "date": "2026-12-18T13:02:58Z"
+  },
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSHpBMDZIRmtlN28yeExwb0w4YVN2NEl4Q2Mzc3Q2eU4wM1NSdzF3b1g0X1ltUG94YWtCdTRocjRGNndNOGxNMXlXTXY2RHIxWTdBWklaek9tcUcybWNYRWlTNU53Szkxak4wOC1XY3RuTFdFRldZN0Ita3F3dURMRjBaT0Z2SjRBMlR3Z2JuTGI2R0Jrakt5eThWZldGZnQ3SFhqZE5XOXBmMDZBSjFISmR30gG3AUFVX3lxTFBIRFlIeHNUWlBjT3ZXVDFvLTRjeWtYZTAwaXBvSGNoQndzRFlhZEV4dTNzZlFwZWZFdzAwT1dkNDg3V3dzVkFTOFJLNWN1VnNVdlFvTUFjc3Q4NThxQmxGbXRkRXlBN1c0ckppX0xQWUxxS255MXAyMGtXSjdQRnhaMTAzNEUzMUlpazY1UDFObkc2RklUV1M0V0d3Rk94dmNFZXR2bHE5WVVwRzdTbFFJZjRpLXNsQQ?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-18T15:00:29Z",
+   "date": "2026-12-18T11:24:48Z"
+  },
+  "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcGhKSFRkNjE4MUU0aVpFaUxGZF9SR2p2SDlYUGk1VG9sM09jQTV5akFQODNKeGV5eTd3aDB3czUzOGl0VlROZVAwQjVPSWZ4WjBJdjZZcURTNkxGb2NTcV9BYWZ5aVk4eW92QUs5RGhwdlFNOFFzM0JhSGlGckc1QWpEbFFfRnZ0bDhMbFNZbDMwOFAzb2dsby05RWhBLW1xNUE5eUVsRTE3VklZamp2WmkwV1ppNWNKaEpiQ29ocDVjVExFb0pzUjR2RjQyeHozc3FHQmk4V08?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Frustrated Researcher Publishes Unpatched iOS Zero-Day \"hotd0g\" After Waiting Nearly Five Months for Apple to Fix It",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-18T15:00:29Z",
+   "date": "2026-12-18T10:12:05Z"
+  },
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ0x0VEl3bkh3VUxlVmRoQ0s3NW1RS1FkUWQwS29YNzJQTjlPXzdsbDF4WVNQZ214a3R1QVBHbEhmUFpEeGtZaGwyU25rTXFDc3dPUmNaRkJtVUxVTGNQcTUtUkJNRUU4bUJvSFJuU2VhUGNQUGVjQUx5bVBlbHJhLTYzcXRuaEo0MkY1Uy1WdmQ1b3M?oc=5": {
+   "verdict": "likely",
+   "cves": [
+    "CVE-2026-142119"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "OnlyOffice Workspace CVE-2026-142119 exploited in the wild, ACN reports",
+   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-18T15:00:29Z",
+   "date": "2026-12-18T03:23:44Z"
+  },
+  "https://news.google.com/rss/articles/CBMidEFVX3lxTE9nZnJaUjBGdV80V1J6NXJTME1UdEJWRFdIbzI2RVZGQnVIT3o4c1kxcmZrYnJzd01HcGRGVnZ1RWVsRjdoZjNZMmdYTnZ2c0szUS15aVdxU21IS1NqamFiZHBPY3dmdUo5cmtIbjRaVnlleUVo0gF0QVVfeXFMT2dmclpSMEZ1XzRXUno1clMwTVR0QlZEV0hvMjZFVkZCdUhPejhzWTFyZmticnN3TUdwZEZWdnVFZWxGN2hmM1kyZ1hOdnZzSzNRLXlpV3FTbUhLU2pqYWJkcE9jd2Z1Sjlya0huNFpWeWV5RWg?oc=5": {
+   "verdict": "likely",
+   "cves": [
+    "CVE-2026-131524"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "Cisco Secure Firewall CVE-2026-131524 Exploited in the Wild",
+   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-18T15:00:29Z",
+   "date": "2026-12-18T04:12:31Z"
   }
  }
 }
