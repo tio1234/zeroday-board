@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-18T15:00:29Z",
+ "generated_at": "2026-12-18T19:43:24Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 75,
-  "confirmed": 70,
+  "total": 72,
+  "confirmed": 69,
   "likely": 0,
-  "watch": 5
+  "watch": 3
  },
  "items": [
   {
@@ -209,7 +209,7 @@
      "name": "The Cyber Express",
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9nZnJaUjBGdV80V1J6NXJTME1UdEJWRFdIbzI2RVZGQnVIT3o4c1kxcmZrYnJzd01HcGRGVnZ1RWVsRjdoZjNZMmdYTnZ2c0szUS15aVdxU21IS1NqamFiZHBPY3dmdUo5cmtIbjRaVnlleUVo0gF0QVVfeXFMT2dmclpSMEZ1XzRXUno1clMwTVR0QlZEV0hvMjZFVkZCdUhPejhzWTFyZmticnN3TUdwZEZWdnVFZWxGN2hmM1kyZ1hOdnZzSzNRLXlpV3FTbUhLU2pqYWJkcE9jd2Z1Sjlya0huNFpWeWV5RWg?oc=5",
      "title": "Cisco Secure Firewall CVE-2026-131524 Exploited in the Wild",
-     "date": "2026-12-18T04:12:31Z",
+     "date": "2026-12-18T04:12:10Z",
      "primary": false
     },
     {
@@ -234,7 +234,7 @@
    },
    "analysis": "rules",
    "description": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
-   "last_update": "2026-12-18T04:12:31Z"
+   "last_update": "2026-12-18T04:12:10Z"
   },
   {
    "id": "CVE-2026-142119",
@@ -401,50 +401,6 @@
    "analysis": "",
    "description": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
    "last_update": "2026-12-17T00:00:00Z"
-  },
-  {
-   "id": "ART-05d54fdbab",
-   "cves": [],
-   "title": "Researcher Releases Unpatched iOS Zero-Day “hotd0g” That Still Works on iOS 27.3 RC",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-16T18:35:23Z",
-   "sources": [
-    {
-     "name": "iPhone in Canada",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVVJLNkZBSmw5SU8tVEh0XzJJeVpKT1BuV2o0SU1xdlpMSE1TbWxPbm9YYk12V1lMWTYtaHNkdU9vYVVCbVhyellBRXZBV1JTbFAtNlhHVFhnSlM2Yk54WE5iY1kzMjVXVkgza2pncjdyS2RkSEZXSFN4VXVMTEtnTjRWV2pXXzdmdmI0VWJfemZkY3RGT0JlR3JQby1sWUxQWFAtVmVCclAya3BEbExtRE1aZkFEc1JVNEVydVRnLVY?oc=5",
-     "title": "Researcher Releases Unpatched iOS Zero-Day “hotd0g” That Still Works on iOS 27.3 RC",
-     "date": "2026-12-16T18:35:23Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-16T18:35:23Z"
-  },
-  {
-   "id": "ART-659b7e6641",
-   "cves": [],
-   "title": "CISA orders federal agencies to patch critical OnlyOffice Workspace flaw exploited as zero-day",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-16T16:45:24Z",
-   "sources": [
-    {
-     "name": "CEO Economy",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUTJGcG5rMlVReGhPZ2RiaVlWMjJuTE1PMkJ6MklGdUYwS25lN29YeGZHUjRLN3dtNFFLRG1sSnpTZENzakNselJ6YzdPNEEwcVljVjJiLU9CYVVtQWNvbndRcDZDcG5MMjg5X0dkcFFxVU5GNy1reS04NXNkRXk4X3lKT2FpRExYR21zbGROdmJnQjFwZFJlc01WcHpFYUZpMVJR?oc=5",
-     "title": "CISA orders federal agencies to patch critical OnlyOffice Workspace flaw exploited as zero-day",
-     "date": "2026-12-16T16:45:24Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-16T16:45:24Z"
   },
   {
    "id": "CVE-2022-32793",
@@ -2071,35 +2027,6 @@
    "last_update": "2026-11-23T00:00:00Z"
   },
   {
-   "id": "CVE-2026-129448",
-   "cves": [
-    "CVE-2026-129448"
-   ],
-   "title": "Apache Roller Deserialization of Untrusted Data Vulnerability",
-   "vendor": "Apache",
-   "product": "Roller",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-11-18T17:10:45Z",
-   "sources": [
-    {
-     "name": "CISA KEV",
-     "date": "2026-11-20T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129448",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-11-20",
-    "due_date": "2026-11-23",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "rules",
-   "description": "Apache Roller contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via the XML-RPC endpoint, which accepts and deserializes vendor extension types before authentication. This CVE covers the same underlying vulnerability as CVE-2026-82384 but applies to a broader range of affected versions.",
-   "last_update": "2026-11-20T00:00:00Z"
-  },
-  {
    "id": "CVE-2026-123890",
    "cves": [
     "CVE-2026-123890"
@@ -2264,20 +2191,6 @@
    "rv": 4,
    "analyzed_at": "2026-11-22T08:40:06Z",
    "date": "2026-11-19T15:11:06Z"
-  },
-  "https://thehackernews.com/2026/11/critical-apache-roller-rce-flaw-under.html": {
-   "verdict": "likely",
-   "cves": [
-    "CVE-2026-129448"
-   ],
-   "vendor": "",
-   "product": "",
-   "title": "Critical Apache Roller RCE Flaw Under Active Exploitation, No Authentication Required",
-   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-18T17:10:45Z"
   },
   "https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/": {
    "verdict": "likely",
@@ -8430,6 +8343,42 @@
    "rv": 4,
    "analyzed_at": "2026-12-18T15:00:29Z",
    "date": "2026-12-18T04:12:31Z"
+  },
+  "https://news.google.com/rss/articles/CBMizgFBVV95cUxObW1zSkRYc29GZ2tGVjlpWGxMVjRSNkY2Y01Ta1ZvRWtjNTdoVWxGUDFxQ3ZLQ09RUW1lVDRWVWNQSlRHV2hnQ2NQR29tVU1nWVRvaVJzaEw3LU1QcnNVNTc0N0luN3cwZHB6c3Zfa2VIcnNWa1cxQ2NRZW05bHQ2elBSRjUwOHNwb1VfcUdRV3hhM3dZREZFRVV1am9NdUEzaktlOTVRMUpTNDVqbHpLZi1fY05wT3U1N2g1akhMOFhyVzlaTHk4djhCT0hfQQ?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Google launches Titanium cybersecurity AI model, claims discovery of 100 zero-day vulnerabilities in 48 hours",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-18T19:43:24Z",
+   "date": "2026-12-18T11:09:41Z"
+  },
+  "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbWJSQUIzY3h4TUFmMmoyLWw1RE1QcVFDa3VITENnaXZ0eHUxVWw4bHo0X3FRT1kwMVFiQjRYeHk2NTBmRDQzOUp5ZlhEUnZHQkN3S3lzbGVrN2c3THk4anNFUV9UWjRxRThXWUtqZkpYR0trYUFBZFRMdmNqYUhPa0VVcS1LSlo0Tk9Bb0JLeGRrS1o5UHEtalBma052aG45X3hSNGFkN0wzOTV0b0hjTTkyZ3hQbVRJVFpFN2tR?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Barracuda ESG zero-day flaw: patch and security advice",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-18T19:43:24Z",
+   "date": "2026-12-18T17:23:50Z"
+  },
+  "https://news.google.com/rss/articles/CBMigAFBVV95cUxQM2RqT2MwTXNiNVhVZkh4XzFRQzg2ZFNydkpUbTFveVFJTlNQc0doeU5CTWF0UjFYbUFfU0ptZGFFT1pwc0hrNzFWM1VScy1rYm5ta3hMSGVaMXU4ZnM2U1VreUN1d2RqU3d3bS1udlQ2SXlzelNraHN0S1hyTmZpWA?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Google Releases Cybersecurity AI Model “Gemini Titanium,” Discovers Over 100 Zero-Day Vulnerabilities Within 48 Hours",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-18T19:43:24Z",
+   "date": "2026-12-18T10:56:51Z"
   }
  }
 }
