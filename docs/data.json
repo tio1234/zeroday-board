@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T23:09:43Z",
+ "generated_at": "2026-12-19T02:13:24Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
@@ -8640,6 +8640,18 @@
    "rv": 4,
    "analyzed_at": "2026-12-18T19:43:24Z",
    "date": "2026-12-18T10:56:51Z"
+  },
+  "https://news.google.com/rss/articles/CBMiigFBVV95cUxQXzNzRlh3N2t5eGFneC1SMXB1VUZoM1A5VTNUTWJFV2kyTk9Ed0F2eHFoNy02dTc3bmc1RkJDeFVVUmRnejFka2x6aER1VVFuN0RhWDgtVnJ0ZGJ6R2YyOURKZHNZcTJod1RVbnd4emdqNFJ3bERRV3BxdlNiVUdVS0VEeU1tUTg4Umc?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "🐱 Google's cyber AI found 100+ zero-days in 48 hours",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-19T02:13:24Z",
+   "date": "2026-12-17T09:31:50Z"
   }
  }
 }
