@@ -1,15 +1,37 @@
 {
- "generated_at": "2026-12-20T00:00:29Z",
+ "generated_at": "2026-12-20T04:51:29Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 77,
+  "total": 78,
   "confirmed": 74,
   "likely": 0,
-  "watch": 3
+  "watch": 4
  },
  "items": [
+  {
+   "id": "ART-a31d665a9f",
+   "cves": [],
+   "title": "2026 Threat Intelligence Alert: AI-Driven Phishing, Zero-Days, and Cloud Exploitation Surge Across Global Networks + Vid",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-19T14:10:39Z",
+   "sources": [
+    {
+     "name": "Howl.link",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE16QWo2Z0JnT0R0TWwzeF9YU3Etd2lQa1o5WkJwNzVWYWxHSzRJZlR3OUFIMThOeFp3MDJB?oc=5",
+     "title": "2026 Threat Intelligence Alert: AI-Driven Phishing, Zero-Days, and Cloud Exploitation Surge Across Global Networks + Video",
+     "date": "2026-12-19T14:10:39Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-19T14:10:39Z"
+  },
   {
    "id": "CVE-2026-151754",
    "cves": [
@@ -192,85 +214,6 @@
    "kev": null,
    "analysis": "rules",
    "last_update": "2026-12-18T10:12:05Z"
-  },
-  {
-   "id": "CVE-2026-131524",
-   "cves": [
-    "CVE-2026-131524"
-   ],
-   "title": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
-   "vendor": "Cisco",
-   "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-12-16T00:00:00Z",
-   "sources": [
-    {
-     "name": "The Cyber Express",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9nZnJaUjBGdV80V1J6NXJTME1UdEJWRFdIbzI2RVZGQnVIT3o4c1kxcmZrYnJzd01HcGRGVnZ1RWVsRjdoZjNZMmdYTnZ2c0szUS15aVdxU21IS1NqamFiZHBPY3dmdUo5cmtIbjRaVnlleUVo0gF0QVVfeXFMT2dmclpSMEZ1XzRXUno1clMwTVR0QlZEV0hvMjZFVkZCdUhPejhzWTFyZmticnN3TUdwZEZWdnVFZWxGN2hmM1kyZ1hOdnZzSzNRLXlpV3FTbUhLU2pqYWJkcE9jd2Z1Sjlya0huNFpWeWV5RWg?oc=5",
-     "title": "Cisco Secure Firewall CVE-2026-131524 Exploited in the Wild",
-     "date": "2026-12-18T04:12:10Z",
-     "primary": false
-    },
-    {
-     "name": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-     "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-     "date": "2026-12-16T18:49:03Z",
-     "primary": false
-    },
-    {
-     "name": "CISA KEV",
-     "date": "2026-12-16T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-12-16",
-    "due_date": "2026-12-19",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "rules",
-   "description": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
-   "last_update": "2026-12-18T04:12:10Z"
-  },
-  {
-   "id": "CVE-2026-142119",
-   "cves": [
-    "CVE-2026-142119"
-   ],
-   "title": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
-   "vendor": "ONLYOFFICE",
-   "product": "Workspace",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-12-15T00:00:00Z",
-   "sources": [
-    {
-     "name": "Meteora Web",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ0x0VEl3bkh3VUxlVmRoQ0s3NW1RS1FkUWQwS29YNzJQTjlPXzdsbDF4WVNQZ214a3R1QVBHbEhmUFpEeGtZaGwyU25rTXFDc3dPUmNaRkJtVUxVTGNQcTUtUkJNRUU4bUJvSFJuU2VhUGNQUGVjQUx5bVBlbHJhLTYzcXRuaEo0MkY1Uy1WdmQ1b3M?oc=5",
-     "title": "OnlyOffice Workspace CVE-2026-142119 exploited in the wild, ACN reports",
-     "date": "2026-12-18T03:23:44Z",
-     "primary": false
-    },
-    {
-     "name": "CISA KEV",
-     "date": "2026-12-15T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-12-15",
-    "due_date": "2026-12-18",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "rules",
-   "description": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account.",
-   "last_update": "2026-12-18T03:23:44Z"
   },
   {
    "id": "CVE-2026-152070",
@@ -655,6 +598,42 @@
    "analysis": "",
    "description": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
    "last_update": "2026-12-17T00:00:00Z"
+  },
+  {
+   "id": "CVE-2026-131524",
+   "cves": [
+    "CVE-2026-131524"
+   ],
+   "title": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+   "vendor": "Cisco",
+   "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-16T00:00:00Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+     "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+     "date": "2026-12-16T18:49:03Z",
+     "primary": false
+    },
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-16T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "rules",
+   "description": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
+   "last_update": "2026-12-16T18:49:03Z"
   },
   {
    "id": "CVE-2022-32793",
@@ -1235,6 +1214,35 @@
    "analysis": "",
    "description": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
    "last_update": "2026-12-16T00:00:00Z"
+  },
+  {
+   "id": "CVE-2026-142119",
+   "cves": [
+    "CVE-2026-142119"
+   ],
+   "title": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+   "vendor": "ONLYOFFICE",
+   "product": "Workspace",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-15T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-15T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-15",
+    "due_date": "2026-12-18",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "rules",
+   "description": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account.",
+   "last_update": "2026-12-15T00:00:00Z"
   },
   {
    "id": "CVE-2026-123903",
@@ -2264,21 +2272,6 @@
    "rv": 4,
    "analyzed_at": "2026-11-22T08:40:06Z",
    "date": "2026-11-20T17:30:00Z"
-  },
-  "https://www.bleepingcomputer.com/news/security/vmware-patches-vcenter-zero-day-exploited-in-attacks-since-september/": {
-   "verdict": "likely",
-   "cves": [
-    "CVE-2026-102764",
-    "CVE-2026-123890"
-   ],
-   "vendor": "",
-   "product": "",
-   "title": "VMware patches vCenter zero-day exploited in attacks since September",
-   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-20T00:26:25Z"
   },
   "https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html": {
    "verdict": "rejected",
@@ -8514,6 +8507,18 @@
    "rv": 4,
    "analyzed_at": "2026-12-20T00:00:29Z",
    "date": "2026-12-18T09:40:02Z"
+  },
+  "https://news.google.com/rss/articles/CBMiO0FVX3lxTE16QWo2Z0JnT0R0TWwzeF9YU3Etd2lQa1o5WkJwNzVWYWxHSzRJZlR3OUFIMThOeFp3MDJB?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "2026 Threat Intelligence Alert: AI-Driven Phishing, Zero-Days, and Cloud Exploitation Surge Across Global Networks + Vid",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-20T04:51:29Z",
+   "date": "2026-12-19T14:10:39Z"
   }
  }
 }
