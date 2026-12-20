@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-20T04:51:29Z",
+ "generated_at": "2026-12-20T10:39:05Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 78,
+  "total": 77,
   "confirmed": 74,
   "likely": 0,
-  "watch": 4
+  "watch": 3
  },
  "items": [
   {
@@ -192,28 +192,6 @@
    "kev": null,
    "analysis": "rules",
    "last_update": "2026-12-18T11:24:48Z"
-  },
-  {
-   "id": "ART-de9e11b0cf",
-   "cves": [],
-   "title": "Frustrated Researcher Publishes Unpatched iOS Zero-Day \"hotd0g\" After Waiting Nearly Five Months for Apple to Fix It",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-18T10:12:05Z",
-   "sources": [
-    {
-     "name": "Andro-News",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcGhKSFRkNjE4MUU0aVpFaUxGZF9SR2p2SDlYUGk1VG9sM09jQTV5akFQODNKeGV5eTd3aDB3czUzOGl0VlROZVAwQjVPSWZ4WjBJdjZZcURTNkxGb2NTcV9BYWZ5aVk4eW92QUs5RGhwdlFNOFFzM0JhSGlGckc1QWpEbFFfRnZ0bDhMbFNZbDMwOFAzb2dsby05RWhBLW1xNUE5eUVsRTE3VklZamp2WmkwV1ppNWNKaEpiQ29ocDVjVExFb0pzUjR2RjQyeHozc3FHQmk4V08?oc=5",
-     "title": "Frustrated Researcher Publishes Unpatched iOS Zero-Day \"hotd0g\" After Waiting Nearly Five Months for Apple to Fix It",
-     "date": "2026-12-18T10:12:05Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-18T10:12:05Z"
   },
   {
    "id": "CVE-2026-152070",
@@ -2285,32 +2263,6 @@
    "analyzed_at": "2026-11-22T08:40:06Z",
    "date": "2026-11-21T11:03:17Z"
   },
-  "https://thehackernews.com/2026/11/china-linked-hackers-exploit-critical.html": {
-   "verdict": "likely",
-   "cves": [
-    "CVE-2026-123890"
-   ],
-   "vendor": "",
-   "product": "",
-   "title": "China-Linked Hackers Exploit Critical VMware vCenter Zero-Day to Gain Admin Access and Steal Data",
-   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-20T09:38:15Z"
-  },
-  "https://thehackernews.com/2026/11/new-unpatched-windows-0-day-fastunlock.html": {
-   "verdict": "likely",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "New Unpatched Windows 0-Day FastUnlock Lets Someone Holding a Locked PC Run Programs on It",
-   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-20T05:30:01Z"
-  },
   "https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/": {
    "verdict": "likely",
    "cves": [],
@@ -2659,20 +2611,6 @@
    "analyzed_at": "2026-11-22T08:40:06Z",
    "date": "2026-11-21T00:25:00Z"
   },
-  "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMHFJdEtnQnMyelJ0d2JXS2oxM0cxQXBEcDVqMGl3NjdJYjR4YXJsVzFRU1ZQMndHY2RFZzBpaklybm5HazdHcE16bmhiVFl1bWZPeHlXcFJVODBIWlk2V0F4TGpVNmxFYXgzQ1RGdnRaYzd5WkRubWI4TE1TbGRJQndKeWZKR0JpOEh2VHFrWjdhRlExeDVtY0tzSVE?oc=5": {
-   "verdict": "likely",
-   "cves": [
-    "CVE-2026-123890"
-   ],
-   "vendor": "",
-   "product": "",
-   "title": "VMware vCenter, zero-day CVE-2026-123890 exploited since September by the ARMORY CASTLE group",
-   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-20T09:16:22Z"
-  },
   "https://news.google.com/rss/articles/CBMickFVX3lxTE5CMFVUSE5yM2kzLWJTeVZjRmh5NDduTG5xTGZ2STRqMzNDZ3VuQU9kdHd4S1hWc0FjclBabWNyMnpCWjlManNrOXJLWXluWXBmZjBQelllanRKRFRWejJGTE9UazhXbVVHREpiUmtvS2FLQdIBckFVX3lxTE5CMFVUSE5yM2kzLWJTeVZjRmh5NDduTG5xTGZ2STRqMzNDZ3VuQU9kdHd4S1hWc0FjclBabWNyMnpCWjlManNrOXJLWXluWXBmZjBQelllanRKRFRWejJGTE9UazhXbVVHREpiUmtvS2FLQQ?oc=5": {
    "verdict": "rejected",
    "cves": [],
@@ -2879,32 +2817,6 @@
    "analyzed_at": "2026-11-22T08:40:06Z",
    "date": "2026-11-20T12:37:14Z"
   },
-  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE10dG9UNWtUU0Rza0d6ZEFRYlZka2g3Vzd5VFlBanlfdnR0TmZUd216UTdyOVhyTUVEZTdWdndvVmNyNHFWdTByNk1QZ1JQQXg1Nk5MYzFPUWdDWW1kbktn0gFfQVVfeXFMTXR0b1Q1a1RTRHNrR3pkQVFiVmRraDdXN3lUWUFqeV92dHROZlR3bXpRN3I5WHJNRURlN1Z2d29WY3I0cVZ1MHI2TVBnUlBBeDU2TkxjMU9RZ0NZbWRuS2c?oc=5": {
-   "verdict": "rejected",
-   "cves": [
-    "CVE-2026-102764"
-   ],
-   "vendor": "",
-   "product": "",
-   "title": "ARMORY CASTLE Uses a vCenter Zero-Day After CVE-2026-102764",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-20T08:50:23Z"
-  },
-  "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMmNXcHdzOG1NWTBwazdJUnlRQlM5MG92U1dwNklfR3B1a0MtdTN0cXoxNWRBQWM1bDVuMERyNUtyV1VUMmpwYy1kZ3VTYVVtRC1iWXpxUnRtam9Ta2kwNHRabVFOejB5dktRaVU5VldCZHJPVm5iRExrT0ZSQ1p2MEZobEVZMFN0dUtHRndCZTRwNTR6RENiOGdnLTI2UVBzR2hnNkM5Z18zZjFxdEVPYQ?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Windows 11 FastUnlock Zero-Day Exploit Bypasses Lock Screen and BitLocker Protection",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-20T10:19:28Z"
-  },
   "https://news.google.com/rss/articles/CBMidkFVX3lxTE41NTYwc0dCcEp0bWk3X2stTGs1ci16MTBNQzBIV2VqOWtDbzlHUmw5MjBoMUl4RThzTVJFSTZhdF9Ed2dHMV9pTUdVY1hISzFuM3BPZm5zS0pQVWRZeDJKWk5XUHFrNkkzQ0NtakxnWHd1clpHenc?oc=5": {
    "verdict": "rejected",
    "cves": [],
@@ -2976,18 +2888,6 @@
    "rv": 4,
    "analyzed_at": "2026-11-22T08:40:06Z",
    "date": "2026-11-20T12:31:02Z"
-  },
-  "https://news.google.com/rss/articles/CBMid0FVX3lxTFBMNFE3Zkg0SlRQVklOSkxNdmhueUFhSnBvNHBXUTJXSXBVQUppeUk1b1pjR1JST1BJQVFaN25GTWlIQWJqVzJtWVN1UU9tX2hTS3dkOGhHUC1yamd2N3Bzb2xfaUMxZENKTVh0bkNQeWxjak5GRkxZ?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "FastUnlock: Zero-Day in Windows bypasses the lock screen",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-20T09:22:00Z"
   },
   "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNXhaaXdILUF4cWlzWC0xQmxKZzF4eXNzVnVqZTh2WXFCb2luLVNkYkNTa0ppWHRFTVdsaFk5Ull2d2FXR1BuMUpUb2MwSVh3TXd6UHE0emhraDVtdUtFTlFqSFhRUG92YUQ2ME40djA5MVFlZWZyTW5PQVMwNTZlZnJmcFF2bGlIYWRYWnJ0Tk5wLVZwZlhBY09naU9hbjhIMU5zNzFMcnFGQTBKOUV6V01Ld2ZDWEU?oc=5": {
    "verdict": "rejected",
