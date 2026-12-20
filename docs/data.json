@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T15:51:40Z",
+ "generated_at": "2026-12-20T19:51:44Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
@@ -2217,18 +2217,6 @@
   }
  ],
  "analysis_cache": {
-  "https://www.bleepingcomputer.com/news/security/hackers-use-autonomous-ai-tool-cairn-to-find-zero-day-take-over-server/": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Hackers use autonomous AI tool Cairn to find zero-day, take over server",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-20T17:30:00Z"
-  },
   "https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html": {
    "verdict": "rejected",
    "cves": [],
@@ -2252,18 +2240,6 @@
    "rv": 4,
    "analyzed_at": "2026-11-22T08:40:06Z",
    "date": "2026-11-21T12:08:50Z"
-  },
-  "https://aws.amazon.com/blogs/security/chinese-nexus-actors-cairn-ai-agents-found-a-zero-day-on-their-own/": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Chinese-nexus actor’s Cairn AI agents found a zero-day on their own",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-20T17:30:13Z"
   },
   "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbGVRdmxYQ01aU2hXZzlmR0tSbGp4M0JMVTVFcWI3ZTc5SUhyYXJrYTc4RW93VmlkTzNVR3pXS2pTa2ZEamxXX0R6VE9NTjBpRlF3X204bm0xcE9UNkV3cElGd2hsVnVzdG1Wa0FGeTctZlRTeEhpN0pLdkN3TjdfcXNDOTlxaUplVFYyWWJNRkQ2SHpreTFCbjJoZFVpekhJVjkxMmRQeE11a205QWc?oc=5": {
    "verdict": "rejected",
@@ -2375,30 +2351,6 @@
    "analyzed_at": "2026-11-22T08:40:06Z",
    "date": "2026-11-21T16:33:53Z"
   },
-  "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbjhZNzFVX0VqWkxza0hMWlFLOWNIM3F3YTNid2Z2Ym9pT1kyODFhUXlBTDJXby1vUzlvMFBuNXI5bk54eUVyOWJHd2hyWWM5ejM2U0o3ZjVIakZULUhRVjJtNDczVHIyRUVDdzJYV1ZXWERlTFE1NVFMTVNXbTZYT2NteXRhY09sZG1VVkNB?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Amazon says Chinese hackers used Cairn AI tool to discover apparent zero-day during attack on university",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-20T17:43:16Z"
-  },
-  "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQQk5YNHNjY29BZEEzTFFFbnNrd2JhMkprU1JSTlRDcWpmLTdwdFZvOElvc1lMS0F0X2FNUERKaFFka0M0UEZGeGZXblJ1UlotamZMaXFNTXhaQ1RBWUZ2ZVIzTUJNTWxucE1GeFRaek0ybXVKa1dRV0ZVWkk0SDlhLXVEWFR4NFdKTWZjUG9VQ19XYnZERjZQdHhMY0puc3FjdGZqVTVQRDg0RzdYQ1owT1NvZGlQdzF0NThfeFcyaEozNWJVVF9BNVJhWTBfUkhmbWFIRl9aLUQ0TWNIdGxhaTBZMzhFbzlXNm42eVo0SGF1R3dicEl1U3h0M3Bwdw?oc=5": {
-   "verdict": "likely",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "China attackers deployed AI agents that autonomously found and exploited a 0-day to take over a university server",
-   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-20T17:30:00Z"
-  },
   "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSy1NMGx5Sk1ZWnlTQjBZTmZQU05CSzhySmFDVGtPTV8xN1lrQmZXTDQ3TmNoNy1JUDRHTHlub3dwTzhvdDQyTGo0WTBTX0hmU2dMY25fLTl2Zy1nTnAwaE5tRlAtTTlELWs3anZuR0tiWWNQbV9VOVNFQ3dBWEpKSHpqd2tURnItN2h2eFB2UQ?oc=5": {
    "verdict": "likely",
    "cves": [],
@@ -2447,18 +2399,6 @@
    "analyzed_at": "2026-11-22T08:40:06Z",
    "date": "2026-11-21T06:12:30Z"
   },
-  "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZGVzUFN6Uk45UC1rS1JqSUc0b2tyLWhHSXR2a2hKX08xWlZjcW9veHpJM2FRQUVuM1JRSk5LSEpZSkpBa2RkVklXTHBvclFHN09oa3dYMjBDeU9ScTRWelNYeW1fdk1iVDFFaVcxSVp1ZDNtOER5aDdnblhYelZMeWxzZjVIYkFYU2haQU1kVVhTV1l6dFdaeG0zMkI3MElBZURWNFkwUXFJeW4yVTBDYm9TQUFwNWQzM1E?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Hackers use autonomous AI tool Cairn to find zero-day, take over server",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-20T17:30:00Z"
-  },
   "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQVE0R3M2MW1MUHk3YmhaSGFISlFCbExNWnRZQ1k3RXdEeXVuMXhNb3Q5aGZZLUR5Smo4bnp6MnZRaE5ZWlllVDB0RGZMT1hNbGQ0NFVXQjY3Vy1nMFpWSmlOd2tnWFNhSUs1aHdJbGZRdlJhMVpfaEpPb3VZZC1MS204UkRKaDBKWklxdGdyeFNfemg5WGN2U09oc3EzM19mdVFublpnLVI3VlAy?oc=5": {
    "verdict": "likely",
    "cves": [
@@ -2497,18 +2437,6 @@
    "analyzed_at": "2026-11-22T08:40:06Z",
    "date": "2026-11-21T09:08:38Z"
   },
-  "https://news.google.com/rss/articles/CBMigwFBVV95cUxOanNnZkpCTXFJRmlZZE1RUDlEUUl5Y3JkX1VWeXVudXhhUlpKcXh2VVNkVHM1Z2dvc28tX0FodjRWSGFzN3kzaDlOQ0J1MTRPUUg0X0VLZGdKX1BKNWE2YlZmRUdxQjhibEktWm1PMTJzSWhNRUkwTnIxLTdadk9QQzRkZw?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Cairn AI Agents Find a Zero-Day in MONAI Label",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-20T18:26:27Z"
-  },
   "https://news.google.com/rss/articles/CBMidkFVX3lxTFBwWk5sU2FMOUFfamRqVldmVlBIM3hCdjluc1BXWHEwZUJLT2diblVOZFdnMlB5dl9pUGhrX21Hd25oSTFHaWZWdnBrNF9oUGZtMnh3b2lCRjdCM09vYmV6UGkzeVJNTm9fcXFfNlpXRWl6dDZfb1E?oc=5": {
    "verdict": "rejected",
    "cves": [],
@@ -2533,20 +2461,6 @@
    "analyzed_at": "2026-11-22T08:40:06Z",
    "date": "2026-11-21T08:13:04Z"
   },
-  "https://news.google.com/rss/articles/CBMimAFBVV95cUxPblgwd1BUUGlHOVJsaTFlREJwUFNOT1NJS2ItRTh5ZzYwNWlTZTluVlhOLWwtdFViTUdUNnlRNnVSRXhEdXd1RFliNmNCMEQ4S05zSW1yU0daOHpCUi1TOEloMTVua1JkbzBjWXowTlJCcWdyTGkweDNIdm1kYXZZMXctRmtxOE9DNFNheUVWUnhpNnFHdFBRRw?oc=5": {
-   "verdict": "likely",
-   "cves": [
-    "CVE-2026-123890"
-   ],
-   "vendor": "",
-   "product": "",
-   "title": "VMware vCenter zero-day CVE-2026-123890 exploited since September, patch now",
-   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-20T16:57:05Z"
-  },
   "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWnRQMlM1QUExX21WbFZHM29heV81WUJHX0pqMkNHOW5rWG1QV01kNjFjRmlXSy1ZbVE1emNHVVc5SEUzQTdWbUo5Zm5qa2wxYXNlSnNYNlEyZUtRQUk1Njc3c21Va2d6dWt0dVhtNFFINDZNc1Z5c2wzLVRVUFB3WjIybUczeEZMcnlLWVRLams0bFU4VEl3LThyMXZYdjg?oc=5": {
    "verdict": "rejected",
    "cves": [],
@@ -2570,18 +2484,6 @@
    "rv": 4,
    "analyzed_at": "2026-11-22T08:40:06Z",
    "date": "2026-11-21T01:37:28Z"
-  },
-  "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOR1E2YU50WkxoNzA0TEFqR0E0VnlSRkxlRmpraktnNGpMZHZoTkVEQi1adGh4a1ZISWJYSHZmWWZ0eG5EbUdaV3lXYkh2TmhaZ2tPMkoyb2VpVzlZSW5OY1p1Ny0zZ1lBM3RqZjZ2bWdfZWVhc1c2WW1ORzBMOWJVaTAyazgwdGhJR0lHVnZqSlBVSTJnUGJrMmQ1cmJrbEZCMjNucFpoNDh6VWl1dHhmb2YwSkc2ZFp4dm1oOUVNZTY3OTlmTjNqSk5vaHMwTHNxWHN2RHg2aw?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Amazon says China-linked hackers used the open-source AI tool Cairn to find an apparent zero-day in a university attack",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-20T18:53:47Z"
   },
   "https://news.google.com/rss/articles/CBMiYkFVX3lxTE16SlJJN3I2d3Q3MWdUWEY4bFl5T3RadEoyUVVPYi1kb2tyX09OV3hEVjNtLXdtSjhMd21Sa3RZSlpGdTZLd2Iwb2w5NFhacnBqcFRLNkFWU3czZzBrTWdObnp3?oc=5": {
    "verdict": "rejected",
@@ -2618,18 +2520,6 @@
    "rv": 4,
    "analyzed_at": "2026-11-22T08:40:06Z",
    "date": "2026-11-21T10:18:36Z"
-  },
-  "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA3RVdyUmI1TUxubEFGSmF1SUhGSExOSlRaUmh4dXNSNmxXU0U0STdXN1V4LWRkdHE1LW10bGFwbGR0MEIyRHA4S3JB?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Windows 11 zero-day vulnerability raises security concerns",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-20T17:35:25Z"
   },
   "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TS0l3WDI2QXM2QnJaZFhLclRndTlOcFZOc3drbElaWTFrdHhpTVg3LWtnb2lzMkhUcXZncUJtekgwNHg5dE1JMU9IdXVTZG9GeGVHQmpyZVl2MEx3eXctQU1NYzMwbGVJaTBZdQ?oc=5": {
    "verdict": "rejected",
@@ -2678,18 +2568,6 @@
    "rv": 4,
    "analyzed_at": "2026-11-22T08:40:06Z",
    "date": "2026-11-21T15:23:00Z"
-  },
-  "https://news.google.com/rss/articles/CBMidkFVX3lxTE41NTYwc0dCcEp0bWk3X2stTGs1ci16MTBNQzBIV2VqOWtDbzlHUmw5MjBoMUl4RThzTVJFSTZhdF9Ed2dHMV9pTUdVY1hISzFuM3BPZm5zS0pQVWRZeDJKWk5XUHFrNkkzQ0NtakxnWHd1clpHenc?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Hackers Used Cairn AI Agents to Find a Zero-Day and Take Over a Server",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-20T18:51:45Z"
   },
   "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTTltYmIza3V0d1JMRjUtUTVNdnNyVWpoeXFab25DekNiOWd5T2haQkF6NFhkaF9GbHl0bGp2RnEyakwzbmtHT2dnTHNDZ3N6WHV3aDhqQnJaTHplM3pqR3AyZGhfdTNXNXNpUDEtbm11Nm1Ma3h4LXlyc0J5MjFMWmdRODZDUmxZWHZQNW1uMlhNYjBkZWZnWVVTdnpKV0dzb2R1N2tyR21iVmxPeUFDWUIxTFo0SnBoRGNPaTQ1RkZVTmF2ZTJ4dVBLbnk?oc=5": {
    "verdict": "rejected",
