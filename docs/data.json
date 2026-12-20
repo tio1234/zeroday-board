@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T19:51:44Z",
+ "generated_at": "2026-12-20T23:11:36Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
@@ -2303,18 +2303,6 @@
    "analyzed_at": "2026-11-22T08:40:06Z",
    "date": "2026-11-21T17:43:04Z"
   },
-  "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT2tWQWpaaGVqaTlPd2J0ZUtHTUxyX1pBOFpHRTJPeGFBZU16TWRVazRsamdtemY0VUZscERmU1ZUbVZCbjVxa3B1eHB5ellXVWpCb1ZMVU1rWlc3dGZIb3gxczRvaVRGRk9uSE5XQjJuaUQtcDM4WFZSZmVLdGRoM2JoaHFlaGNoUFViOEoxZ3N4YUtySG9tMVJUNUstZ00?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "China's 'Armory Castle' Lays Siege to VMware vCenter Zero-Day",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-20T21:17:53Z"
-  },
   "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUjQ5c0hsZDBTcWxGNUVxN0phZDdwRGhzTk1nWWEzZTdOSVpVT2h2WlI3OUVfeVZVMWt4eTFTQXFGZ1hoM1dMS2puekZ1YVYzSWV0aHMtYkVkNUpKdEJtaHlTRE9NRE5YZHRWbDk2YVZPVmdrOXN6cmJGbnFlcWxGODhZTVdaRGJ0aF9icTYwamtYakRaTFY0bGo4dHJMY21mRFFGTjNxYWkzN1J2d2tFX1g4Wk5US25oU0ZKTHoxSlU1dW9qODFRNEYyRTlaQm1aWmhIU05rMzJ4bmN5X1E?oc=5": {
    "verdict": "likely",
    "cves": [],
@@ -2362,18 +2350,6 @@
    "rv": 4,
    "analyzed_at": "2026-11-22T08:40:06Z",
    "date": "2026-11-21T13:00:04Z"
-  },
-  "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HdVJPcDByTjJyeHdobV9jRmJIaUVCXy1xdDJEMnJrZkxoS3ZWUVNVLS1YUTZseXVhSUVBUk1DTjI0amdpS3BVZTkxS09FSVc3QjRBQTBzSFZuel9Bel9tRUpKamg0OEdNNlE?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "VMware vCenter authentication bypass zero-day fixed",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-20T19:55:30Z"
   },
   "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUGc5dDVkQlhCdVRJcjZyYU5nc1REb2xRNXhpSjYzel9DWkZaR0M2WXdDSnl6b0NRYV9nc2N0T3NBQVN5MUQ5TDZBTW9OU0l0ZWxqemxNNHNvcEJRMHgxS3pidDY0VzUxMEFqX0Jza2JQWVQ4bDJUNW5JanZpN3hQYXo2SFVhTjhyem5CN20weWJqd0VmOUFv?oc=5": {
    "verdict": "likely",
@@ -2497,18 +2473,6 @@
    "analyzed_at": "2026-11-22T08:40:06Z",
    "date": "2026-11-21T09:23:57Z"
   },
-  "https://news.google.com/rss/articles/CBMiowFBVV95cUxPd0lLLVpxUWJYX3NYaUI1OE9Tcl9adllxZk5pTkRvWUdqRnlwbFFQN1puSW5XUkI5TDNjak8tSE4teUxDbk5udVc4RGoxZHdzZE91S0p6c0t6a3dxR2dlQmgzNGVLN2xPRW1zeHczOEpMYVpjR3Uxa2x3dWVhSFhpNUstNGxVRmlXUmV0ZXNnRFBQdTdxbUc3eUY4TDRta3ZlNmNv?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "FastUnlock zero-day bypasses the Windows 11 lock screen with Win+U",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-20T20:06:20Z"
-  },
   "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSSFhUNnVsczFNcWNLZy0zNlFrQ0x5MFR3SW11ZHI3cy11dUJaSk1sT0lzTlBYWTRmTF84ZWM5NlZQaWQweTVtanFxNE1uMHl1ME1KN1c0M1NWUDV3TzQydWdQd0xqclE5Z1hJ?oc=5": {
    "verdict": "rejected",
    "cves": [],
@@ -2581,18 +2545,6 @@
    "analyzed_at": "2026-11-22T08:40:06Z",
    "date": "2026-11-21T10:05:01Z"
   },
-  "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xNGprTEtqNWU0dmpjODU3cnhNNEJFaFZBU3pIYmVTSWVSUW5iazdncjBFcW1zSWotOG9WanFidnR5TnJBSFR5S1V0UktwS0diOXdZVThTN19kYnR0Zl9GdWpFSkJlQTAwVFNlLQ?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "MONAI Label Zero-day: The Cairn attack and protection measures",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-20T20:08:11Z"
-  },
   "https://news.google.com/rss/articles/CBMiZkFVX3lxTE84cldONUh1N3N5Rm1aajNKVXk0MG9TMFdwakNwNGpkd3d5ai1hejJIMVpzYzZPZ1ZPcUlhNUM3eFhuem5wMHQ1UVdoWEQ5Ykl0ZGlvX1R3WW1TSkJJZUhrSUpseFEzUQ?oc=5": {
    "verdict": "likely",
    "cves": [],
@@ -2640,18 +2592,6 @@
    "rv": 4,
    "analyzed_at": "2026-11-22T16:13:52Z",
    "date": "2026-11-22T13:07:30Z"
-  },
-  "https://news.google.com/rss/articles/CBMingFBVV95cUxPTHZUNjRfWVBFOFRyR3pyNEl1czlFeEphbGJqeGRWbHJOWjJqbWFGb3JJUFZBSzZZYVdsNnNhZWNGRnZ6THN0Q21JRmxDLURwUFg3aUJaNXVsM09vYUI0OU93SXQ5bmw1U2JOWUhMYUFlQlBFS21FcGE4Q3psaVYyTDNhcW5jLXA3MVFpUDd0ODZDdmhpbDFFWmFCeDVtQQ?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "AI agents find and exploit zero-day in university server, Amazon says",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T16:13:52Z",
-   "date": "2026-11-20T20:00:14Z"
   },
   "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeHlDRHZGRW5JN2xEY3BCS2U2WFE4b2pUUExtTVBGcm9aN1FKNHhvcTY0VVp1dENMQ091Z2VXVTlhM2ZpM1NYN29JRHhMM29VOFlzR1oxOWQ0SHVHR0tGaS1nV29WNHNKcEpnaXBYWWJmZm1IUzJjZDFHWWxNREVHWlFRSTZSTWN1TENFNUE4aHJfTmVfMzlYR2daaTFGRnk1RVdIWm0wdjVwWVhGMjhkakxSMlFLVGlNaFdCTWhNWHVjV2dJTkE?oc=5": {
    "verdict": "likely",
