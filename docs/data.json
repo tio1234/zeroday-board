@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-20T10:39:05Z",
+ "generated_at": "2026-12-20T15:51:40Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 77,
+  "total": 76,
   "confirmed": 74,
   "likely": 0,
-  "watch": 3
+  "watch": 2
  },
  "items": [
   {
@@ -162,28 +162,6 @@
     {
      "name": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-     "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-     "date": "2026-12-18T11:24:48Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-18T11:24:48Z"
-  },
-  {
-   "id": "ART-3bc9f48feb",
-   "cves": [],
-   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-18T11:24:48Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSHpBMDZIRmtlN28yeExwb0w4YVN2NEl4Q2Mzc3Q2eU4wM1NSdzF3b1g0X1ltUG94YWtCdTRocjRGNndNOGxNMXlXTXY2RHIxWTdBWklaek9tcUcybWNYRWlTNU53Szkxak4wOC1XY3RuTFdFRldZN0Ita3F3dURMRjBaT0Z2SjRBMlR3Z2JuTGI2R0Jrakt5eThWZldGZnQ3SFhqZE5XOXBmMDZBSjFISmR30gG3AUFVX3lxTFBIRFlIeHNUWlBjT3ZXVDFvLTRjeWtYZTAwaXBvSGNoQndzRFlhZEV4dTNzZlFwZWZFdzAwT1dkNDg3V3dzVkFTOFJLNWN1VnNVdlFvTUFjc3Q4NThxQmxGbXRkRXlBN1c0ckppX0xQWUxxS255MXAyMGtXSjdQRnhaMTAzNEUzMUlpazY1UDFObkc2RklUV1M0V0d3Rk94dmNFZXR2bHE5WVVwRzdTbFFJZjRpLXNsQQ?oc=5",
      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
      "date": "2026-12-18T11:24:48Z",
      "primary": false
@@ -2275,20 +2253,6 @@
    "analyzed_at": "2026-11-22T08:40:06Z",
    "date": "2026-11-21T12:08:50Z"
   },
-  "https://www.helpnetsecurity.com/2026/11/20/vmware-vcenter-zero-day-cve-2026-123890-exploited/": {
-   "verdict": "likely",
-   "cves": [
-    "CVE-2026-123890"
-   ],
-   "vendor": "",
-   "product": "",
-   "title": "VMware vCenter zero-day exploited for months before patch (CVE-2026-123890)",
-   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-20T12:30:19Z"
-  },
   "https://aws.amazon.com/blogs/security/chinese-nexus-actors-cairn-ai-agents-found-a-zero-day-on-their-own/": {
    "verdict": "rejected",
    "cves": [],
@@ -2362,20 +2326,6 @@
    "rv": 4,
    "analyzed_at": "2026-11-22T08:40:06Z",
    "date": "2026-11-21T17:43:04Z"
-  },
-  "https://news.google.com/rss/articles/CBMimAFBVV95cUxNME1FQXZQTWFzLU1oWGpIWWxqT2RTTnFTbTVHM2pIbElWOVo3MnQ1aUZCQW8zUGk4cWw1U1ZlNEVpRk1yTlFOWjZiTGtWSF9ybjMxN3NuemQwT0pwYU1yLXFUWXp0STEwUVRuaEpLWE5iSmtzRkQ5dTVyUjhYZjZJR3J1bk9FeUNyeUF6UGdhMGdHeUFWdDJrMg?oc=5": {
-   "verdict": "likely",
-   "cves": [
-    "CVE-2026-123890"
-   ],
-   "vendor": "",
-   "product": "",
-   "title": "VMware vCenter zero-day exploited for months before patch (CVE-2026-123890)",
-   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-20T12:30:19Z"
   },
   "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT2tWQWpaaGVqaTlPd2J0ZUtHTUxyX1pBOFpHRTJPeGFBZU16TWRVazRsamdtemY0VUZscERmU1ZUbVZCbjVxa3B1eHB5ellXVWpCb1ZMVU1rWlc3dGZIb3gxczRvaVRGRk9uSE5XQjJuaUQtcDM4WFZSZmVLdGRoM2JoaHFlaGNoUFViOEoxZ3N4YUtySG9tMVJUNUstZ00?oc=5": {
    "verdict": "rejected",
@@ -2461,20 +2411,6 @@
    "analyzed_at": "2026-11-22T08:40:06Z",
    "date": "2026-11-21T13:00:04Z"
   },
-  "https://news.google.com/rss/articles/CBMirgFBVV95cUxNa2s0UUhIZ1lGWC1pSWpqVXl1N0VuSmluX0QteGNIREd6Q2NmQUxiQ1JwNk42UzZNZmpSMjJfWERSdm1aS052X1RfZjl2OG1CRmc3ZVN4ZFI1djFDYlRYWXZ4Zy1WVW8yN3lsRXJfbDJSbk4zaHdMVGdSZGtocS1EVHpzOHgyWWphcUdDeEpLZlZiWXdFSjFYU3ZsYW9zVkh2bEtnaXNhQkEwNWVIaWc?oc=5": {
-   "verdict": "likely",
-   "cves": [
-    "CVE-2026-123890"
-   ],
-   "vendor": "",
-   "product": "",
-   "title": "CVE-2026-123890: Critical VMware vCenter Zero-Day Exploited by China-Linked Hackers",
-   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-20T14:14:50Z"
-  },
   "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HdVJPcDByTjJyeHdobV9jRmJIaUVCXy1xdDJEMnJrZkxoS3ZWUVNVLS1YUTZseXVhSUVBUk1DTjI0amdpS3BVZTkxS09FSVc3QjRBQTBzSFZuel9Bel9tRUpKamg0OEdNNlE?oc=5": {
    "verdict": "rejected",
    "cves": [],
@@ -2537,18 +2473,6 @@
    "analyzed_at": "2026-11-22T08:40:06Z",
    "date": "2026-11-22T05:36:31Z"
   },
-  "https://news.google.com/rss/articles/CBMinAFBVV95cUxNelFhS1NIZVdFNDdPUWlhaThNR3Nyd3RwS05UVFRGNnJHNUNMRE9YUU1aamV1eVhkQWpYcHZuTmZQUlgyTmhJeUtlNkViWnNKWkpQeDhaYVEyR3lpY0VIN1NNeDlxMnc4V2VxY2JnMGVOWkVlNTZxZjRIU0JzdUVyR2ZqSk9ocktJQVMtaGxheWtqREhxTXpkQzM3MUI?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "New FastUnlock zero-day vulnerability affects Windows lock screens",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-20T14:32:03Z"
-  },
   "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQzkxR2tfQmFBUDYyaE4tWnRtXzYtaUl5akZDY2dtR1pndHBlOVNPM0tnN2lBYnVwQm9YdEd2amlteV9fMlNVenA4bl9fSGNZOUtlN3ZPTEQ4TEVYU0g0YlVCWXhpck9fRFoyeDdaNHdKa0NWU2lZTkZocWZQMWJUVFIycDZjN2MzQ19BRjlsUXQ3QVozbHdKTGZJX1ZsMklveG16Tnk0YlRlS3pwNlBpUHZRdTlNSTQ2YTNicGpVY2tRR0xuMjFLcTRSTnJvRUxiblBNc2NZb1REUVA3dUthQlBRa05TVkk?oc=5": {
    "verdict": "rejected",
    "cves": [],
@@ -2585,20 +2509,6 @@
    "analyzed_at": "2026-11-22T08:40:06Z",
    "date": "2026-11-20T18:26:27Z"
   },
-  "https://news.google.com/rss/articles/CBMid0FVX3lxTFA4OVFyZmJubDRoQUpHV0Rfbm93ZFN0cVB6V25QdUdoYU1DMHRhS29sdDRyZURXS2JfdzhiZVlRMnE3NllLYTJ1bTk0ME4tOEV3VWxfV1VyQXN3T3lVa1ZFcjN0bF9xQ2FIRkVKaXg3eV82aUZ1cFlv?oc=5": {
-   "verdict": "likely",
-   "cves": [
-    "CVE-2026-123890"
-   ],
-   "vendor": "",
-   "product": "",
-   "title": "CVE-2026-123890: vCenter Zero-Day Exploited by Armory Castle",
-   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-20T14:36:37Z"
-  },
   "https://news.google.com/rss/articles/CBMidkFVX3lxTFBwWk5sU2FMOUFfamRqVldmVlBIM3hCdjluc1BXWHEwZUJLT2diblVOZFdnMlB5dl9pUGhrX21Hd25oSTFHaWZWdnBrNF9oUGZtMnh3b2lCRjdCM09vYmV6UGkzeVJNTm9fcXFfNlpXRWl6dDZfb1E?oc=5": {
    "verdict": "rejected",
    "cves": [],
@@ -2610,18 +2520,6 @@
    "rv": 4,
    "analyzed_at": "2026-11-22T08:40:06Z",
    "date": "2026-11-21T00:25:00Z"
-  },
-  "https://news.google.com/rss/articles/CBMickFVX3lxTE5CMFVUSE5yM2kzLWJTeVZjRmh5NDduTG5xTGZ2STRqMzNDZ3VuQU9kdHd4S1hWc0FjclBabWNyMnpCWjlManNrOXJLWXluWXBmZjBQelllanRKRFRWejJGTE9UazhXbVVHREpiUmtvS2FLQdIBckFVX3lxTE5CMFVUSE5yM2kzLWJTeVZjRmh5NDduTG5xTGZ2STRqMzNDZ3VuQU9kdHd4S1hWc0FjclBabWNyMnpCWjlManNrOXJLWXluWXBmZjBQelllanRKRFRWejJGTE9UazhXbVVHREpiUmtvS2FLQQ?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "New Windows 11 Zero-Day Vulnerability Lets Attackers Bypass Lock Screen and Execute Code",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-20T13:54:43Z"
   },
   "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9zT0pDQWplbHp0Y1Rnc1dVMlk3TTBiYVhZSVRrakNEcUtzbEFLZnlNSDBBcktUM3VTX0FBU0FXWVFuWjFfaUg1bTNtaXNWY1ZnZTZUT1pFMA?oc=5": {
    "verdict": "rejected",
@@ -2696,18 +2594,6 @@
    "rv": 4,
    "analyzed_at": "2026-11-22T08:40:06Z",
    "date": "2026-11-21T09:23:57Z"
-  },
-  "https://news.google.com/rss/articles/CBMihAFBVV95cUxORGxFX0xIQzQ2QjdLWmJ2bnhPWGEwY1BTLUVIVkVaUXc4aXhhamEyaEJGMm9kdFBZZzUwSkVQVTBpYVJhUzE5d3A2YlVMY2tqb0pkZU5CdGlNYmRSWl9oQmVYMWxBbnZ3Z282Uy1TemhHX21wTUtwUnU5Rm5sdllzMGpZWGo?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "New Windows Zero-Day FastUnlock Lets Attackers Run Programs Without Login",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-20T11:53:30Z"
   },
   "https://news.google.com/rss/articles/CBMiowFBVV95cUxPd0lLLVpxUWJYX3NYaUI1OE9Tcl9adllxZk5pTkRvWUdqRnlwbFFQN1puSW5XUkI5TDNjak8tSE4teUxDbk5udVc4RGoxZHdzZE91S0p6c0t6a3dxR2dlQmgzNGVLN2xPRW1zeHczOEpMYVpjR3Uxa2x3dWVhSFhpNUstNGxVRmlXUmV0ZXNnRFBQdTdxbUc3eUY4TDRta3ZlNmNv?oc=5": {
    "verdict": "rejected",
@@ -2793,30 +2679,6 @@
    "analyzed_at": "2026-11-22T08:40:06Z",
    "date": "2026-11-21T15:23:00Z"
   },
-  "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeE5tRjQ2a002dU1lekJCY2tieTFLYk5Bb3ZoazlPbFNYYkFsa0xUNW5PTW1OTnVvNkp5WWNKbUJoQThQaWt3VlV0ZXMwUmFHdFpuSFYzNVRBWlktX3hBT1VkNGNyUWxIOXR2VUJiNjJZOVZKNG8tcURDZm93LWh3WQ?oc=5": {
-   "verdict": "likely",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "VMware vCenter zero-day exploited by spies since September",
-   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-20T14:23:40Z"
-  },
-  "https://news.google.com/rss/articles/CBMieEFVX3lxTE9LekRlUmdLNU82TUlBWWFYcGN6NzZIWUxBUG03SllicUtZV0VXRlZzeVpXRUJKczBMdE1yTEdXTDhFSXRSNTBxcE9jc1cyaTAyVzJFLU9uUUVhSDNtZ1BfaGttYWRONXZNaFJYOVBqQ2dXTHlvSGlmatIBfkFVX3lxTE5nZDhyanMyWml0SmwyQ2JIWURqNWFKb0swZkVMOWE3RXFENHpSRmlmNHRRZTNYMW5acjNNQkRkTFRaNUVndmRILUZpUHNNVTdITS0tNUxIcmpvNk5oOXViNzdyWjhEdzUzLU1LOFpJTWcyeV9nVWxrSVh5bkI1Zw?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Hackers Use AI-Powered ARTEX Framework to Automate Cyberattacks Without Relying on Zero-Day Exploits",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-20T12:37:14Z"
-  },
   "https://news.google.com/rss/articles/CBMidkFVX3lxTE41NTYwc0dCcEp0bWk3X2stTGs1ci16MTBNQzBIV2VqOWtDbzlHUmw5MjBoMUl4RThzTVJFSTZhdF9Ed2dHMV9pTUdVY1hISzFuM3BPZm5zS0pQVWRZeDJKWk5XUHFrNkkzQ0NtakxnWHd1clpHenc?oc=5": {
    "verdict": "rejected",
    "cves": [],
@@ -2876,18 +2738,6 @@
    "rv": 4,
    "analyzed_at": "2026-11-22T08:40:06Z",
    "date": "2026-11-21T09:24:04Z"
-  },
-  "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQc25BWm1JVjBnU2FZWU1WcmtaVC03MnJWQldMMTdPdk1aR3RZUHNwX3Jic3BGNWZhNDBPT2YteUNQTDAxMTRacDlscHNmTk1aXzlDOWtGbmVHOWp6TmdMQkN4WW8tNDRzenhxc2VIb2NiVWZtRVE2emZ4U0picTZaYXduV0ZzVkJ6ZDVPS0JLV0l5Mm1TamoxNVhFay13S1FrME5wYnM3dUlhQUptWVQ5VTRrZ01GdU1RSFZRZ19jZ3pRelYtUXpNNEZmVGlDUVVmS3AzRDdB?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Windows 11 FastUnlock Zero-Day Lets Attackers Run Code on Locked PCs",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-20T12:31:02Z"
   },
   "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNXhaaXdILUF4cWlzWC0xQmxKZzF4eXNzVnVqZTh2WXFCb2luLVNkYkNTa0ppWHRFTVdsaFk5Ull2d2FXR1BuMUpUb2MwSVh3TXd6UHE0emhraDVtdUtFTlFqSFhRUG92YUQ2ME40djA5MVFlZWZyTW5PQVMwNTZlZnJmcFF2bGlIYWRYWnJ0Tk5wLVZwZlhBY09naU9hbjhIMU5zNzFMcnFGQTBKOUV6V01Ld2ZDWEU?oc=5": {
    "verdict": "rejected",
@@ -8419,6 +8269,44 @@
    "rv": 4,
    "analyzed_at": "2026-12-20T04:51:29Z",
    "date": "2026-12-19T14:10:39Z"
+  },
+  "https://news.google.com/rss/articles/CBMiO0FVX3lxTE04T3M2YWRVaGFjSDNEMEV4aFBLNjBhS1Zkbm5TT1h6QlRCUktGR3VKR3ItWmZydl9NbjZB?oc=5": {
+   "verdict": "rejected",
+   "cves": [
+    "CVE-2026-138442"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "ServiceNow AI Platform Zero-Day Sandbox Escape (CVE-2026-138442) Triggers Urgent Patching Alert + Video",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-20T15:51:40Z",
+   "date": "2026-12-20T15:04:34Z"
+  },
+  "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCOHBUd0Y3SF9nelM0UVpXNEJ6OTVNWmx5eUFRU3RyWXlhX0tuRm1NX2FkZlladGhsaS1NcDAtY3BxSFBfc1BnVVJMeFJhY3dRMWZKT3RKQjFtQQ?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Cisco VPN RCE Flaw CVSS 10.0 Actively Exploited",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-20T15:51:40Z",
+   "date": "2026-12-20T12:01:07Z"
+  },
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WUld5TFhRTXRVSDhyMHhfS3dneXFrWHp4dWNVUk9SMTE5aEU1eHVNWDNIdHFBNUNGN1EtOUM3V0VFVWpYSjRNa2pRUFdYYWRtZEVHYjU2Tjh5RnlwZ1NqZUpuc3lpbFdldlc4Q0VVX20?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Google’s Gemini Titanium Finds 100+ Zero-Days in 48 Hours",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-20T15:51:40Z",
+   "date": "2026-12-20T12:06:04Z"
   }
  }
 }
