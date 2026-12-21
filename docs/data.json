@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T23:11:36Z",
+ "generated_at": "2026-12-21T02:20:07Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
@@ -2303,18 +2303,6 @@
    "analyzed_at": "2026-11-22T08:40:06Z",
    "date": "2026-11-21T17:43:04Z"
   },
-  "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUjQ5c0hsZDBTcWxGNUVxN0phZDdwRGhzTk1nWWEzZTdOSVpVT2h2WlI3OUVfeVZVMWt4eTFTQXFGZ1hoM1dMS2puekZ1YVYzSWV0aHMtYkVkNUpKdEJtaHlTRE9NRE5YZHRWbDk2YVZPVmdrOXN6cmJGbnFlcWxGODhZTVdaRGJ0aF9icTYwamtYakRaTFY0bGo4dHJMY21mRFFGTjNxYWkzN1J2d2tFX1g4Wk5US25oU0ZKTHoxSlU1dW9qODFRNEYyRTlaQm1aWmhIU05rMzJ4bmN5X1E?oc=5": {
-   "verdict": "likely",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Amazon says attackers' AI agents found and exploited a zero-day in 11 minutes, but no patched release is available",
-   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-21T00:51:01Z"
-  },
   "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMzE1c2pOdHRZM2llNzI1UnJtUHVlMmZFQ1FwWXF0bFVud1BVbUpMTmdQVS1tMGlsZVlMeEYxMUQ1WGVtTmgweTJVRlY4RmI0VWltTmVoUXQzSlZDNnJVTGFHem94Wi1lcVQ5TDIzRXBnMERjSUp3NlRMb2xCOXRLOGliVnY0b1JDTTlxeWhnMkVoUWNORV8w?oc=5": {
    "verdict": "rejected",
    "cves": [],
@@ -2413,18 +2401,6 @@
    "analyzed_at": "2026-11-22T08:40:06Z",
    "date": "2026-11-21T09:08:38Z"
   },
-  "https://news.google.com/rss/articles/CBMidkFVX3lxTFBwWk5sU2FMOUFfamRqVldmVlBIM3hCdjluc1BXWHEwZUJLT2diblVOZFdnMlB5dl9pUGhrX21Hd25oSTFHaWZWdnBrNF9oUGZtMnh3b2lCRjdCM09vYmV6UGkzeVJNTm9fcXFfNlpXRWl6dDZfb1E?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Amazon Exposes AI Agents That Found a Zero-Day and Broke Into University Systems",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-21T00:25:00Z"
-  },
   "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9zT0pDQWplbHp0Y1Rnc1dVMlk3TTBiYVhZSVRrakNEcUtzbEFLZnlNSDBBcktUM3VTX0FBU0FXWVFuWjFfaUg1bTNtaXNWY1ZnZTZUT1pFMA?oc=5": {
    "verdict": "rejected",
    "cves": [],
@@ -2436,30 +2412,6 @@
    "rv": 4,
    "analyzed_at": "2026-11-22T08:40:06Z",
    "date": "2026-11-21T08:13:04Z"
-  },
-  "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWnRQMlM1QUExX21WbFZHM29heV81WUJHX0pqMkNHOW5rWG1QV01kNjFjRmlXSy1ZbVE1emNHVVc5SEUzQTdWbUo5Zm5qa2wxYXNlSnNYNlEyZUtRQUk1Njc3c21Va2d6dWt0dVhtNFFINDZNc1Z5c2wzLVRVUFB3WjIybUczeEZMcnlLWVRLams0bFU4VEl3LThyMXZYdjg?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Cairn Agents MONAI Zero-Day: 11 Min to Root (AWS)",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-21T00:00:00Z"
-  },
-  "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeFVaZG5oakdRRzVCc25aY09ONUR4dERGNVVQVEFsMlY5dU1EcGlFbnU5eS1HcDZFU0Y1TXdsTXZkUFFZR0l6SkQtWUxHSk5BaUtuMEdseU1ZRjJEQ3FFcGQzR3BxSEduV3FaekxiNGVxZlJjbFVqRFBCRV9yaHcxQ19sVWVhNUFpVXNaWVAwdDBDYXZ2NHp0MUduUkxaR3ZhQlllb1EzdTVtcWZQSkoxWg?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Hackers use AI tool Cairn for zero-day exploit, server takeover",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-21T01:37:28Z"
   },
   "https://news.google.com/rss/articles/CBMiYkFVX3lxTE16SlJJN3I2d3Q3MWdUWEY4bFl5T3RadEoyUVVPYi1kb2tyX09OV3hEVjNtLXdtSjhMd21Sa3RZSlpGdTZLd2Iwb2w5NFhacnBqcFRLNkFWU3czZzBrTWdObnp3?oc=5": {
    "verdict": "rejected",
@@ -8125,6 +8077,18 @@
    "rv": 4,
    "analyzed_at": "2026-12-20T15:51:40Z",
    "date": "2026-12-20T12:06:04Z"
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RQzM2N21GaWdEcUFBYnlYY3FZSnIxWTg3bEs2bTZzTlBSQzZCZHRnOG04MVVKaWxXSEpWR3pra19uYXliZkZ1aGM4ckc0Y282cGI2MEgtN21INWxpR1F6N1RxRFpJaEQ0dXo4T1dpLTJCeUZwSkE?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Over 1,000 Organizations Hit Within 24 Hours of Microsoft Patch Release as AI Accelerates 'Zero-Day Attacks'",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-21T02:20:07Z",
+   "date": "2026-12-20T18:12:08Z"
   }
  }
 }
