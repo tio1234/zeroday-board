@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T02:20:07Z",
+ "generated_at": "2026-12-21T09:18:32Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
@@ -2351,18 +2351,6 @@
    "analyzed_at": "2026-11-22T21:55:10Z",
    "date": "2026-11-21T16:56:41Z"
   },
-  "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZE9PTnVnT3pTREcyOG1RQi03eERVMXd4S29UT0JPcHZfUl8wa0R3M2dHX2Z2UWxtNEFyb0VheUpzX25nMDg1b0xzMXZQZnVfVmJia19zaTlvdHAzS09vMXFVa0ZocHRNcV9CbGppZkNhYjBZaV9YcjRkRk5RTlBBU1BNU244R1BEZ0lpczl6Si14Y1BE?oc=5": {
-   "verdict": "likely",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Amazon Reports Autonomous AI Agents Exploited MONAI Label Zero-Day on University Server",
-   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-21T06:12:30Z"
-  },
   "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQVE0R3M2MW1MUHk3YmhaSGFISlFCbExNWnRZQ1k3RXdEeXVuMXhNb3Q5aGZZLUR5Smo4bnp6MnZRaE5ZWlllVDB0RGZMT1hNbGQ0NFVXQjY3Vy1nMFpWSmlOd2tnWFNhSUs1aHdJbGZRdlJhMVpfaEpPb3VZZC1MS204UkRKaDBKWklxdGdyeFNfemg5WGN2U09oc3EzM19mdVFublpnLVI3VlAy?oc=5": {
    "verdict": "likely",
    "cves": [
@@ -2376,42 +2364,6 @@
    "rv": 4,
    "analyzed_at": "2026-11-22T08:40:06Z",
    "date": "2026-11-22T05:36:31Z"
-  },
-  "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQzkxR2tfQmFBUDYyaE4tWnRtXzYtaUl5akZDY2dtR1pndHBlOVNPM0tnN2lBYnVwQm9YdEd2amlteV9fMlNVenA4bl9fSGNZOUtlN3ZPTEQ4TEVYU0g0YlVCWXhpck9fRFoyeDdaNHdKa0NWU2lZTkZocWZQMWJUVFIycDZjN2MzQ19BRjlsUXQ3QVozbHdKTGZJX1ZsMklveG16Tnk0YlRlS3pwNlBpUHZRdTlNSTQ2YTNicGpVY2tRR0xuMjFLcTRSTnJvRUxiblBNc2NZb1REUVA3dUthQlBRa05TVkk?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "VMware vCenter: Critical Zero-Day Vulnerability Actively",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-21T05:00:00Z"
-  },
-  "https://news.google.com/rss/articles/CBMibkFVX3lxTE83Y3VXMmh2UkJfLWItSmcxMkNUMW5ZVjJqd01sMzBmUkZadFRtR1VDSVJ3OUFrRENHc2U4YldScEdVVXJCSmI0NXZuNEx1QkhldU5hanlVSmZVNUV6eV9oRGtqM3RWWWtqNWVLWWV3?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Amazon: Cairn AI Agents Found MONAI Label Zero-Day",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-21T09:08:38Z"
-  },
-  "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9zT0pDQWplbHp0Y1Rnc1dVMlk3TTBiYVhZSVRrakNEcUtzbEFLZnlNSDBBcktUM3VTX0FBU0FXWVFuWjFfaUg1bTNtaXNWY1ZnZTZUT1pFMA?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Chinese Hackers Use Cairn AI Agents to Exploit Zero-Day Vulnerability in East Asian Universities",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-21T08:13:04Z"
   },
   "https://news.google.com/rss/articles/CBMiYkFVX3lxTE16SlJJN3I2d3Q3MWdUWEY4bFl5T3RadEoyUVVPYi1kb2tyX09OV3hEVjNtLXdtSjhMd21Sa3RZSlpGdTZLd2Iwb2w5NFhacnBqcFRLNkFWU3czZzBrTWdObnp3?oc=5": {
    "verdict": "rejected",
@@ -8089,6 +8041,18 @@
    "rv": 4,
    "analyzed_at": "2026-12-21T02:20:07Z",
    "date": "2026-12-20T18:12:08Z"
+  },
+  "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNjVzajBGd2F5LTFEQVdyb3dCZmxYb2ZOaVo4cm9hUVJVUy11YkRRanJtdnhwUWRrQnE5TFhBeUZVOW9KTllCS09hT0dzbFhKNFhRWUlXYUZzZkptUlBxczUyWU5MZnc3bUIzTko2dGdERTdPdDVOR2taU3M5RWRWcjVrbw?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Washington Post, Mayo Clinic & PepsiCo Leaks, WinRAR 0-Day",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-21T09:18:32Z",
+   "date": "2026-12-21T08:11:07Z"
   }
  }
 }
