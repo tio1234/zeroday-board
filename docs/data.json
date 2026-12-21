@@ -1,176 +1,15 @@
 {
- "generated_at": "2026-12-21T09:18:32Z",
+ "generated_at": "2026-12-21T19:15:00Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 76,
-  "confirmed": 74,
+  "total": 71,
+  "confirmed": 71,
   "likely": 0,
-  "watch": 2
+  "watch": 0
  },
  "items": [
-  {
-   "id": "ART-a31d665a9f",
-   "cves": [],
-   "title": "2026 Threat Intelligence Alert: AI-Driven Phishing, Zero-Days, and Cloud Exploitation Surge Across Global Networks + Vid",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-19T14:10:39Z",
-   "sources": [
-    {
-     "name": "Howl.link",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE16QWo2Z0JnT0R0TWwzeF9YU3Etd2lQa1o5WkJwNzVWYWxHSzRJZlR3OUFIMThOeFp3MDJB?oc=5",
-     "title": "2026 Threat Intelligence Alert: AI-Driven Phishing, Zero-Days, and Cloud Exploitation Surge Across Global Networks + Video",
-     "date": "2026-12-19T14:10:39Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-19T14:10:39Z"
-  },
-  {
-   "id": "CVE-2026-151754",
-   "cves": [
-    "CVE-2026-151754"
-   ],
-   "title": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
-   "vendor": "Barracuda Networks",
-   "product": "Email Security Gateway (ESG)",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-12-17T00:00:00Z",
-   "sources": [
-    {
-     "name": "Help Net Security",
-     "url": "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/",
-     "title": "Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754)",
-     "date": "2026-12-18T13:02:58Z",
-     "primary": false
-    },
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-     "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-     "date": "2026-12-18T11:24:48Z",
-     "primary": false
-    },
-    {
-     "name": "CISA KEV",
-     "date": "2026-12-17T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-12-17",
-    "due_date": "2026-12-20",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "rules",
-   "description": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
-   "last_update": "2026-12-18T13:02:58Z"
-  },
-  {
-   "id": "CVE-2023-2868",
-   "cves": [
-    "CVE-2023-2868"
-   ],
-   "title": "Barracuda Networks ESG Appliance Improper Input Validation Vulnerability",
-   "vendor": "Barracuda Networks",
-   "product": "Email Security Gateway (ESG) Appliance",
-   "verdict": "confirmed",
-   "reason": "Dilaporkan sebagai zero-day dan tercatat di CISA KEV.",
-   "first_seen": "2026-12-18T11:24:48Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-     "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-     "date": "2026-12-18T11:24:48Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-18T11:24:48Z"
-  },
-  {
-   "id": "CVE-2023-7102",
-   "cves": [
-    "CVE-2023-7102"
-   ],
-   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: baru satu sumber. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-18T11:24:48Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-     "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-     "date": "2026-12-18T11:24:48Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-18T11:24:48Z"
-  },
-  {
-   "id": "CVE-2026-111560",
-   "cves": [
-    "CVE-2026-111560"
-   ],
-   "title": "Barracuda Networks Multiple Products OS Command Injection Vulnerability",
-   "vendor": "Barracuda Networks",
-   "product": "Multiple Products",
-   "verdict": "confirmed",
-   "reason": "Dilaporkan sebagai zero-day dan tercatat di CISA KEV.",
-   "first_seen": "2026-12-18T11:24:48Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-     "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-     "date": "2026-12-18T11:24:48Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-18T11:24:48Z"
-  },
-  {
-   "id": "CVE-2026-116606",
-   "cves": [
-    "CVE-2026-116606"
-   ],
-   "title": "Barracuda Networks Email Security Gateway (ESG) Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-   "vendor": "Barracuda Networks",
-   "product": "Barracuda Email Security Gateway (ESG)",
-   "verdict": "confirmed",
-   "reason": "Dilaporkan sebagai zero-day dan tercatat di CISA KEV.",
-   "first_seen": "2026-12-18T11:24:48Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-     "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-     "date": "2026-12-18T11:24:48Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-18T11:24:48Z"
-  },
   {
    "id": "CVE-2026-152070",
    "cves": [
@@ -496,6 +335,35 @@
    "analysis": "rules",
    "description": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
    "last_update": "2026-12-17T05:16:22Z"
+  },
+  {
+   "id": "CVE-2026-151754",
+   "cves": [
+    "CVE-2026-151754"
+   ],
+   "title": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+   "vendor": "Barracuda Networks",
+   "product": "Email Security Gateway (ESG)",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-17T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-17T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-17",
+    "due_date": "2026-12-20",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "rules",
+   "description": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
+   "last_update": "2026-12-17T00:00:00Z"
   },
   {
    "id": "CVE-2026-154269",
@@ -2217,30 +2085,6 @@
   }
  ],
  "analysis_cache": {
-  "https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Attackers' AI Agents Found a Zero-Day in Medical-Imaging Software and Gained Root Access",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-21T11:03:17Z"
-  },
-  "https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/": {
-   "verdict": "likely",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Amazon: China-Linked Hackers’ AI Agents Exploited Medical Software Zero-Day",
-   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-21T12:08:50Z"
-  },
   "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbGVRdmxYQ01aU2hXZzlmR0tSbGp4M0JMVTVFcWI3ZTc5SUhyYXJrYTc4RW93VmlkTzNVR3pXS2pTa2ZEamxXX0R6VE9NTjBpRlF3X204bm0xcE9UNkV3cElGd2hsVnVzdG1Wa0FGeTctZlRTeEhpN0pLdkN3TjdfcXNDOTlxaUplVFYyWWJNRkQ2SHpreTFCbjJoZFVpekhJVjkxMmRQeE11a205QWc?oc=5": {
    "verdict": "rejected",
    "cves": [],
@@ -2252,30 +2096,6 @@
    "rv": 4,
    "analyzed_at": "2026-11-22T08:40:06Z",
    "date": "2026-11-22T02:23:51Z"
-  },
-  "https://news.google.com/rss/articles/CBMipgFBVV95cUxNS0RzYnRJVzA5MjhlSWJfODFMNDRMdDl3Zk81UkxlbklPbE8tQ2xMYWdzSElBdlF6eTJaeWRSdm9aa3JkYU5xbUZIUjUtc3VxZzlYUXhCOWplcHBDb1AzcEMzWXd1eTdndHdIVWlrUnVSMExWQnZaakd4Y3JYRkFZeE9POGNKTE5tRlhwTTJnWUs4QVBjM1l6OFpaYmVqNVZWa0ZIUU5R?oc=5": {
-   "verdict": "likely",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Amazon: China-Linked Hackers’ AI Agents Exploited Medical Software Zero-Day",
-   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-21T12:08:50Z"
-  },
-  "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVFZmbjVDQTBnN181azlaZXV4R0VMVkxuT0xtN0FnQ3JINzRpTEJwZ2N1TUlvMmVXb3NsVzJrMnJJYm82eEozZmRpYU9tQ1Y2VzJCRVVHUXNHZFN0cFpnTFkwWXJ4WTVyQzVueGNjQ28yN3ZOU0FrRUJFUWZjcVZUdlRR?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Attackers' AI Agents Found a Zero-Day in Medical-Imaging Software and Gained Root Access",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-21T11:03:00Z"
   },
   "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbzFmck1yVzBiakdHZGtBc3NaMmdqUnA5QUR5U0p6NUcxcElLM2Z2MTBqRXdtU2NUMWpOaS1nTi1OcHV5b19hV2F0UHJZNDNORDZDMnVuZkNwWWxYSkJDTmRUb3p6SkpkNjhaRmFORnBXRDZmY0M5R3oxaUlLcmM1WEx2eVBzRC1PNy14bHZ4SXNHNm9WNDJ0TmJtR1RMRmItQTMyei1TeEoycTJmbTFCWQ?oc=5": {
    "verdict": "likely",
@@ -2291,18 +2111,6 @@
    "analyzed_at": "2026-11-22T08:40:06Z",
    "date": "2026-11-22T02:00:00Z"
   },
-  "https://news.google.com/rss/articles/CBMipAFBVV95cUxQU2FxalZIcWszNGNUOFJQLU9qWjlQVVZfRmR2MW9RY0VlNW5RS09PYXAzYlRvNUNfSFhOMUlMZzRRQ1ZHTjVlRmJ4eGdrbjN3dUxGSTVaNTdCWFB3X2taSE5xRTZRdTJfXy1hQkszbzdVbDhLYUNZRTZwdXNDcUR6SGNZd2o5MnB3ZFRrT1BOVnNIYVVteEpuOTJKYUpPbzRtNmhRTtIBqgFBVV95cUxPT1VkdmVCQ0dmTTFsaUpvc2Z6STFwRDRRci1QeWlVbWFONnQwWGpaOVJZMlRCc1Y5c0ZYcTlqb0lNSkxSTHlsdW01WTZ6QWlTOVRlNTU0VUZPWmRaVldkLUthU041dDBrUVJwTlFsdlJRYmpNLWVTVUtIZUFVbDFueFdCeHpVV0NFVFlLQXlZejh0bzVpMFlEUkE5ZlBfd2FtT2pZNXZxSjJzdw?oc=5": {
-   "verdict": "likely",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Cairn AI Framework Used in Autonomous Zero-Day Exploitation",
-   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-21T17:43:04Z"
-  },
   "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMzE1c2pOdHRZM2llNzI1UnJtUHVlMmZFQ1FwWXF0bFVud1BVbUpMTmdQVS1tMGlsZVlMeEYxMUQ1WGVtTmgweTJVRlY4RmI0VWltTmVoUXQzSlZDNnJVTGFHem94Wi1lcVQ5TDIzRXBnMERjSUp3NlRMb2xCOXRLOGliVnY0b1JDTTlxeWhnMkVoUWNORV8w?oc=5": {
    "verdict": "rejected",
    "cves": [],
@@ -2314,42 +2122,6 @@
    "rv": 4,
    "analyzed_at": "2026-11-22T08:40:06Z",
    "date": "2026-11-22T07:34:51Z"
-  },
-  "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOa2pBT0JDZWRGLXdRLWgwSVJuVXRNS19JclhhZDVjNzA0MFUtNFJ0NURjZ1YyS1pCSlM4RElZdFMzQnN0UG16cDZOeWtYVHU3MVB6cThZQ0RXTlEzdnRtOFcyRHFyV1pnWWJqOHpVU2RXY1NtRlR4aE9PTHEzWnhzLWY1aHVob0NpWURsb19JekdRME81aVV0bU1oM2dqWHo4dlNCS2NYU3FHZVVDN3lDN1VYUGtKbjlfdFp6TVA3YlZMMTVqU3hoSm9YR2p6RV9JcHV3WQ?oc=5": {
-   "verdict": "likely",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "How an Open-Source AI Agent Found and Exploited a Zero-Day (And Got Caught by a Missing Password)",
-   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-21T16:33:53Z"
-  },
-  "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSy1NMGx5Sk1ZWnlTQjBZTmZQU05CSzhySmFDVGtPTV8xN1lrQmZXTDQ3TmNoNy1JUDRHTHlub3dwTzhvdDQyTGo0WTBTX0hmU2dMY25fLTl2Zy1nTnAwaE5tRlAtTTlELWs3anZuR0tiWWNQbV9VOVNFQ3dBWEpKSHpqd2tURnItN2h2eFB2UQ?oc=5": {
-   "verdict": "likely",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Broadcom Patches Critical VMware vCenter Zero-Day Exploited By China-Linked Hackers Since September",
-   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-21T13:00:04Z"
-  },
-  "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUGc5dDVkQlhCdVRJcjZyYU5nc1REb2xRNXhpSjYzel9DWkZaR0M2WXdDSnl6b0NRYV9nc2N0T3NBQVN5MUQ5TDZBTW9OU0l0ZWxqemxNNHNvcEJRMHgxS3pidDY0VzUxMEFqX0Jza2JQWVQ4bDJUNW5JanZpN3hQYXo2SFVhTjhyem5CN20weWJqd0VmOUFv?oc=5": {
-   "verdict": "likely",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "VMware vCenter, security 0-day exploited since September",
-   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T21:55:10Z",
-   "date": "2026-11-21T16:56:41Z"
   },
   "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQVE0R3M2MW1MUHk3YmhaSGFISlFCbExNWnRZQ1k3RXdEeXVuMXhNb3Q5aGZZLUR5Smo4bnp6MnZRaE5ZWlllVDB0RGZMT1hNbGQ0NFVXQjY3Vy1nMFpWSmlOd2tnWFNhSUs1aHdJbGZRdlJhMVpfaEpPb3VZZC1MS204UkRKaDBKWklxdGdyeFNfemg5WGN2U09oc3EzM19mdVFublpnLVI3VlAy?oc=5": {
    "verdict": "likely",
@@ -2365,54 +2137,6 @@
    "analyzed_at": "2026-11-22T08:40:06Z",
    "date": "2026-11-22T05:36:31Z"
   },
-  "https://news.google.com/rss/articles/CBMiYkFVX3lxTE16SlJJN3I2d3Q3MWdUWEY4bFl5T3RadEoyUVVPYi1kb2tyX09OV3hEVjNtLXdtSjhMd21Sa3RZSlpGdTZLd2Iwb2w5NFhacnBqcFRLNkFWU3czZzBrTWdObnp3?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "AI Agents Exploit MONAI Label Zero Day to Seize University Server",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-21T09:23:57Z"
-  },
-  "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSSFhUNnVsczFNcWNLZy0zNlFrQ0x5MFR3SW11ZHI3cy11dUJaSk1sT0lzTlBYWTRmTF84ZWM5NlZQaWQweTVtanFxNE1uMHl1ME1KN1c0M1NWUDV3TzQydWdQd0xqclE5Z1hJ?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Broadcom Patches VMware vCenter Zero Day After Chinese Attacks",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-21T10:18:36Z"
-  },
-  "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TS0l3WDI2QXM2QnJaZFhLclRndTlOcFZOc3drbElaWTFrdHhpTVg3LWtnb2lzMkhUcXZncUJtekgwNHg5dE1JMU9IdXVTZG9GeGVHQmpyZVl2MEx3eXctQU1NYzMwbGVJaTBZdQ?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "AI Agents Exploit MONAI Label Zero Day in 11 Minutes",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-21T09:23:57Z"
-  },
-  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tQVNKWnB4NXBMYTdCU0QyZkt1aFMwXzV6WjJpcW9YMVRac1ltQm5uTXNhY2JTZlJxTnR0eHBHTjVfNG1rSmZscjgxWE5xNVl1elBlT0pURlNhMUhiZUNDelIzOEE4RzQ?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Amazon Finds Zero Day in Autonomous AI Hacking Campaign",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-21T10:06:21Z"
-  },
   "https://news.google.com/rss/articles/CBMilwFBVV95cUxPY0xGSjBRTVh2ejhXX2VuQjBjeDN1OWhTTGw0T0lvRnRUdzRXSFV4ZXc1dWRIdTR2a29SWTI5MENuUDFMUml6Z0dMc1dPd1daWU5VTHI5NHRqQTlyZW1Fa08zM210STgtVGg5b1FjZDVIQ09qMjRsQ0EyaWpWcU1TQXctektackFlQ2VFRU5YaXl4V2R6Y3dz?oc=5": {
    "verdict": "likely",
    "cves": [],
@@ -2424,66 +2148,6 @@
    "rv": 4,
    "analyzed_at": "2026-11-22T08:40:06Z",
    "date": "2026-11-22T00:26:21Z"
-  },
-  "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZDE1TEtwejFHTlVGMlY1cXkzZWx0N3I1VGhmWUJsd0JEZ193SFVRc3lTSlZXRU51UzJua242S0s5WDc1U24tdHhkME5uMFRKVzd4djV2bmhFRk5XbmRmc2IyRFhUOFMxT1F5cXN0VGJZQ0hlN3I0XzBJbGxYVUlEandqYkJtSGJNajJyU1JXbGRXWXFvVkFzZg?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "A new Windows zero-day reportedly gets past BitLocker using only the screen reader and a USB stick",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-21T15:23:00Z"
-  },
-  "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTTltYmIza3V0d1JMRjUtUTVNdnNyVWpoeXFab25DekNiOWd5T2haQkF6NFhkaF9GbHl0bGp2RnEyakwzbmtHT2dnTHNDZ3N6WHV3aDhqQnJaTHplM3pqR3AyZGhfdTNXNXNpUDEtbm11Nm1Ma3h4LXlyc0J5MjFMWmdRODZDUmxZWHZQNW1uMlhNYjBkZWZnWVVTdnpKV0dzb2R1N2tyR21iVmxPeUFDWUIxTFo0SnBoRGNPaTQ1RkZVTmF2ZTJ4dVBLbnk?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Amazon: AI Agents Found a Zero-Day and Took Over a Server",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-21T10:05:01Z"
-  },
-  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE84cldONUh1N3N5Rm1aajNKVXk0MG9TMFdwakNwNGpkd3d5ai1hejJIMVpzYzZPZ1ZPcUlhNUM3eFhuem5wMHQ1UVdoWEQ5Ykl0ZGlvX1R3WW1TSkJJZUhrSUpseFEzUQ?oc=5": {
-   "verdict": "likely",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Broadcom Patches VMware Zero Day Exploited by Chinese Hackers",
-   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-21T09:20:30Z"
-  },
-  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wSG1uZW9CN3oxNmNNSmlycHVpYmhFUG1mekRsMFhJOTdudTNySmY2TU1BUlpiQ18zaUtoMHFhX1pManZwQzRrNE5jcTVjdUYyaVl3RkNoaGRFaE5WOV9ROFV3cTNfWlR2?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "AI Agents Exploit MONAI Label Zero Day in 11 Minutes",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-21T09:24:04Z"
-  },
-  "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNXhaaXdILUF4cWlzWC0xQmxKZzF4eXNzVnVqZTh2WXFCb2luLVNkYkNTa0ppWHRFTVdsaFk5Ull2d2FXR1BuMUpUb2MwSVh3TXd6UHE0emhraDVtdUtFTlFqSFhRUG92YUQ2ME40djA5MVFlZWZyTW5PQVMwNTZlZnJmcFF2bGlIYWRYWnJ0Tk5wLVZwZlhBY09naU9hbjhIMU5zNzFMcnFGQTBKOUV6V01Ld2ZDWEU?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "AI Agents Zero-Day: Attackers’ Bots Found a Flaw Alone, and Failed Most of the Time",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-21T11:47:00Z"
   },
   "https://news.google.com/rss/articles/CBMirgFBVV95cUxOanJqUGM2NlRETmhyaGdSWC02Njk2a21qbHJNckcxTmR2Qkd6b3NZRUQ5UTN5eVM0VlZMYTZ2YlRVR0hCcXNpLTlTMk9ULUZVdjZkYUE3MERhc1UyRVVheGtQQjFJZFhoYW5HdXlJdDhMVXNZME5hTko3MmU4YTktLXdoWFQ5NlNTR2JCZktvNnVSUDZvaTJESGFjNTM3Q1VwUE1hLWx3NlJJbzdFUGc?oc=5": {
    "verdict": "rejected",
@@ -8053,6 +7717,54 @@
    "rv": 4,
    "analyzed_at": "2026-12-21T09:18:32Z",
    "date": "2026-12-21T08:11:07Z"
+  },
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX2doWElSTTRxNmVsd1dXX2VZR0dISExGU3RBZVA2aXV1Q0tGWl85UzVualp5a1ozVDVtQ0c1NklFNVQ3SjlNX2RPeUdZTXBQS1k1LWFJcmI3Ty1ic045MTRocUxJTmZCU2I0dUxYd0IxRkhZNkNIc016czhiVHhVdUxOTUhZb0dqR3ljcw?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Google Unveils Gemini Titanium Cybersecurity AI Model That Helped Researchers Discover 100+ Zero-Day Vulnerabilities Wit",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-21T19:15:00Z",
+   "date": "2026-12-21T18:00:13Z"
+  },
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTE1feHNDMWNDZE9ORlJJR2Y0R1BuSldLejZRU2ZTUVc4ekpIaWFiempZU0xDd3JQX0U4N2J5VnhLMXRCbnQ1RElBZUJnWVo5QzV3UUNxeDJZUUVubnYza1liV0NSV01pdE1mZXZ2cmRYTF_SAXZBVV95cUxNOTlSQmQxTG5laGJEczA2TUFNMEhLTW92Z1NKaTZvaUN2X3ZiZ0hsMldoLS1fV29SVkl6eHhfc0ZFMjZ3UVNDMDJwOFFDRG9JbHBIMmoySVpHd3E1ZWluUXE2RnRVSXZDOE8teWFWRzR3akpieDRB?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Hackers Exploit Quantum CatDV Zero-Day to Create Secret Administrator Accounts",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-21T19:15:00Z",
+   "date": "2026-12-21T11:29:48Z"
+  },
+  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc3ZfdFVreEFCRTItbDcwbVlFSmpjSTBkLWtUOEhjckFoQjJXVmc2MW1wVjc0ZDBSeWVZSEllcTdWcHMtMW9DbG1iUTFfZ3hNcm4tT0xVdnZ3T1NTRm9uU1hSNFRETnlIR0o1MmxPdHZKS2dwdy1hdnEzSWZsRUFJSmVrZ1RCVm41RHRVVmhjLWx4ZWZvUWFCM1FNVkEwRFNSd3hWWnMtS1hOT0l4UF9rMHlibDV1QThIWjFV?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Hunted Labs finds zero-day flaw in Alibaba-linked open-source code inside U.S. military supply chain",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-21T19:15:00Z",
+   "date": "2026-12-21T16:35:11Z"
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4ZmdKQ2pPQ3ZIZTZIeTlxYnNZRFgwXzViR2Z1anMzWDUwZGI1bkpESU82Qy1BUkp2SUppdzlZb09OdnRoR3hXSFktSFNFSVZUM1l0ODNqYmx2Z0xmeFhnSTBkQngydHhvOGlPYjFiUDFhdlVwT0E?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Microsoft Security Fix Becomes Attack Path as 'SignDrop' Zero-Day Grants SYSTEM Access",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-21T19:15:00Z",
+   "date": "2026-12-20T02:48:31Z"
   }
  }
 }
