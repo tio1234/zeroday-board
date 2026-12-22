@@ -1,15 +1,127 @@
 {
- "generated_at": "2026-12-22T01:37:20Z",
+ "generated_at": "2026-12-22T07:57:29Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 72,
-  "confirmed": 71,
+  "total": 75,
+  "confirmed": 69,
   "likely": 0,
-  "watch": 1
+  "watch": 6
  },
  "items": [
+  {
+   "id": "ART-e78ade8df3",
+   "cves": [],
+   "title": "Apple Warns of iPhone Zero-Day Vulnerability Exploited in Sophisticated Cyberattacks",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-22T05:30:58Z",
+   "sources": [
+    {
+     "name": "GBHackers News",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yNFJGM2pSbWxiS1JvUU5fMjN0TUFCY0Z1MWVqTnpYaGwzRVFVakFXTkJIU2JkRlZEdFU5YnJIU2puMkRxTU1hUnpGU0NZTUN1VTRhbUZtQ2ZXR0E0TmdXS2ZpT0N2RWZ6OHBzUFQzVTdLM1pTUHfSAXtBVV95cUxNcGlpbnptYW5qaXFUUVhVVVJTZ1ZqYkVQN1RzVDd2d0dqbk1rOTBUNmxtNE9iWDB0anlxWXlHcXhNLS1VM3dEN0tLS0w1REFpWmhGdzhUWXJVVllqX2xjdmY0bE0wd2ZIS00wRTBITUU2SFpxeXoxLWVJREE?oc=5",
+     "title": "Apple Warns of iPhone Zero-Day Vulnerability Exploited in Sophisticated Cyberattacks",
+     "date": "2026-12-22T05:30:58Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-22T05:30:58Z"
+  },
+  {
+   "id": "ART-293f404b07",
+   "cves": [],
+   "title": "Apple Confirms iPhone Zero-Day Has Been Exploited in Targeted Spyware Attacks",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-22T04:08:50Z",
+   "sources": [
+    {
+     "name": "CyberSecurityNews",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QQWVwTGZTZmtEM3ZiM0VGQXdKdnQ3M0hkSWE2a3c2bHBLYUF4ZDNLbjQ0aFdCRGwzM3FvT21LenQ2YVpXTGpIRkN0eW9oXzRHd3ktMWloX1BXd9IBX0FVX3lxTE5XQmQ0eXdPU0pNSnhNSG1QdjhoSUxmdUxWZFpmUHBaLUI3MDVabldhc2YtY2dEU1UwS0ZUWVpDa1pSTzI1cmU2eDJKbHVBaXNIR1dZcVpLWUhhZExicjZF?oc=5",
+     "title": "Apple Confirms iPhone Zero-Day Has Been Exploited in Targeted Spyware Attacks",
+     "date": "2026-12-22T04:08:50Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-22T04:08:50Z"
+  },
+  {
+   "id": "CVE-2026-145459",
+   "cves": [
+    "CVE-2026-145459"
+   ],
+   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: baru satu sumber. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-22T02:39:40Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+     "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+     "date": "2026-12-22T02:39:40Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-22T02:39:40Z"
+  },
+  {
+   "id": "ART-492c425db1",
+   "cves": [],
+   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-22T02:39:00Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1FLW5KQWhmdVAtMW92MXAyUFJyYmxrR25janVacVR1QUJMcG84WEthekxMQ0FpOWRldTN1cmtIM3FiQW13SXN3VHNCT3Rod0JXak9jeTB2N1ppVDhvVlhkVml1OXJqRUNJS0I5a1NOaHJleGYxRk0w?oc=5",
+     "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+     "date": "2026-12-22T02:39:00Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-22T02:39:00Z"
+  },
+  {
+   "id": "ART-de200a21e4",
+   "cves": [],
+   "title": "Apple Releases 16 Security Updates, Fixing Zero-Day Exploited in Targeted Attacks",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-22T01:50:00Z",
+   "sources": [
+    {
+     "name": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQLXV4ZURaZlF5SEM1NENBb29DTmxOdHNFQkwzc2daUklQTWpsRG9hcFpodTZXYkZCZWo3OTN0NXUyUWR4LWlQUHBfVEVCdUNOb0dYT1EwZ2FRMjhKY0Rmd1lOdktieUFfLUE4dFhLeVZFMjdOdW9jZWEwdG9Va25nTHpzNG1qMjR0QVVFenNNSUJOZUFvXzRNUExob1RIb0JQTjR6ZDZPVXAtU3dnTEZxSFZBaldtR2p4VXA0WlI3a3diRGtjZmlROVdoN3J2aGlVdFY5RE1GcFNRa00?oc=5",
+     "title": "Apple Releases 16 Security Updates, Fixing Zero-Day Exploited in Targeted Attacks",
+     "date": "2026-12-22T01:50:00Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-22T01:50:00Z"
+  },
   {
    "id": "ART-022a5bd65e",
    "cves": [],
@@ -1990,35 +2102,6 @@
    "last_update": "2026-11-24T00:00:00Z"
   },
   {
-   "id": "CVE-2026-131914",
-   "cves": [
-    "CVE-2026-131914"
-   ],
-   "title": "Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability",
-   "vendor": "Idunno",
-   "product": "AntiCsrf",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-11-22T05:36:31Z",
-   "sources": [
-    {
-     "name": "CISA KEV",
-     "date": "2026-11-24T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131914",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-11-24",
-    "due_date": "2026-11-27",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "rules",
-   "description": "Idunno AntiCsrf contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via object injection. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users are advised to discontinue use and/or transition to a supported version.",
-   "last_update": "2026-11-24T00:00:00Z"
-  },
-  {
    "id": "CVE-2026-132165",
    "cves": [
     "CVE-2026-132165"
@@ -2046,35 +2129,6 @@
    "analysis": "rules",
    "description": "Drupal Core contains a not failing securely vulnerability that could allow an unauthenticated attacker to take over an existing site or execute arbitrary code via the Drupal installer. Under specific conditions, the attacker can use install.php to attempt to reinstall Drupal on the site.",
    "last_update": "2026-11-24T00:00:00Z"
-  },
-  {
-   "id": "CVE-2026-133968",
-   "cves": [
-    "CVE-2026-133968"
-   ],
-   "title": "Project MONAI MONAI Label Path Traversal Vulnerability",
-   "vendor": "Project MONAI",
-   "product": "MONAI Label",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-11-22T02:00:00Z",
-   "sources": [
-    {
-     "name": "CISA KEV",
-     "date": "2026-11-23T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133968",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-11-23",
-    "due_date": "2026-11-26",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "rules",
-   "description": "Project MONAI MONAI Label contains a path traversal vulnerability that allows an unauthenticated remote attacker to write arbitrary files outside the intended datastore directory, potentially resulting in remote code execution.",
-   "last_update": "2026-11-23T00:00:00Z"
   },
   {
    "id": "CVE-2026-134624",
@@ -2107,58 +2161,6 @@
   }
  ],
  "analysis_cache": {
-  "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbGVRdmxYQ01aU2hXZzlmR0tSbGp4M0JMVTVFcWI3ZTc5SUhyYXJrYTc4RW93VmlkTzNVR3pXS2pTa2ZEamxXX0R6VE9NTjBpRlF3X204bm0xcE9UNkV3cElGd2hsVnVzdG1Wa0FGeTctZlRTeEhpN0pLdkN3TjdfcXNDOTlxaUplVFYyWWJNRkQ2SHpreTFCbjJoZFVpekhJVjkxMmRQeE11a205QWc?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "MONAI Label Zero-Day: AI Agents Exploit Medical Imaging Research Servers",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-22T02:23:51Z"
-  },
-  "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbzFmck1yVzBiakdHZGtBc3NaMmdqUnA5QUR5U0p6NUcxcElLM2Z2MTBqRXdtU2NUMWpOaS1nTi1OcHV5b19hV2F0UHJZNDNORDZDMnVuZkNwWWxYSkJDTmRUb3p6SkpkNjhaRmFORnBXRDZmY0M5R3oxaUlLcmM1WEx2eVBzRC1PNy14bHZ4SXNHNm9WNDJ0TmJtR1RMRmItQTMyei1TeEoycTJmbTFCWQ?oc=5": {
-   "verdict": "likely",
-   "cves": [
-    "CVE-2026-133968"
-   ],
-   "vendor": "",
-   "product": "",
-   "title": "MONAI Label CVE-2026-133968 Path Traversal Exploited in the Wild: No Fixed Release, Mitigate Now",
-   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-22T02:00:00Z"
-  },
-  "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMzE1c2pOdHRZM2llNzI1UnJtUHVlMmZFQ1FwWXF0bFVud1BVbUpMTmdQVS1tMGlsZVlMeEYxMUQ1WGVtTmgweTJVRlY4RmI0VWltTmVoUXQzSlZDNnJVTGFHem94Wi1lcVQ5TDIzRXBnMERjSUp3NlRMb2xCOXRLOGliVnY0b1JDTTlxeWhnMkVoUWNORV8w?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "AI agents find a MONAI Label zero-day on their own and hack a server",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-22T07:34:51Z"
-  },
-  "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQVE0R3M2MW1MUHk3YmhaSGFISlFCbExNWnRZQ1k3RXdEeXVuMXhNb3Q5aGZZLUR5Smo4bnp6MnZRaE5ZWlllVDB0RGZMT1hNbGQ0NFVXQjY3Vy1nMFpWSmlOd2tnWFNhSUs1aHdJbGZRdlJhMVpfaEpPb3VZZC1MS204UkRKaDBKWklxdGdyeFNfemg5WGN2U09oc3EzM19mdVFublpnLVI3VlAy?oc=5": {
-   "verdict": "likely",
-   "cves": [
-    "CVE-2026-131914"
-   ],
-   "vendor": "",
-   "product": "",
-   "title": "Idunno.AntiCsrf CVE-2026-131914 Deserialization RCE Exploited in the Wild: No Fix, Remove the Module Now",
-   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-22T05:36:31Z"
-  },
   "https://news.google.com/rss/articles/CBMirgFBVV95cUxOanJqUGM2NlRETmhyaGdSWC02Njk2a21qbHJNckcxTmR2Qkd6b3NZRUQ5UTN5eVM0VlZMYTZ2YlRVR0hCcXNpLTlTMk9ULUZVdjZkYUE3MERhc1UyRVVheGtQQjFJZFhoYW5HdXlJdDhMVXNZME5hTko3MmU4YTktLXdoWFQ5NlNTR2JCZktvNnVSUDZvaTJESGFjNTM3Q1VwUE1hLWx3NlJJbzdFUGc?oc=5": {
    "verdict": "rejected",
    "cves": [],
@@ -7811,6 +7813,168 @@
    "rv": 4,
    "analyzed_at": "2026-12-22T01:37:20Z",
    "date": "2026-12-21T15:29:38Z"
+  },
+  "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html": {
+   "verdict": "likely",
+   "cves": [
+    "CVE-2026-145459"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-22T07:57:29Z",
+   "date": "2026-12-22T02:39:40Z"
+  },
+  "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/": {
+   "verdict": "rejected",
+   "cves": [
+    "CVE-2026-145459"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-22T07:57:29Z",
+   "date": "2026-12-22T07:06:58Z"
+  },
+  "https://news.google.com/rss/articles/CBMid0FVX3lxTE1FLW5KQWhmdVAtMW92MXAyUFJyYmxrR25janVacVR1QUJMcG84WEthekxMQ0FpOWRldTN1cmtIM3FiQW13SXN3VHNCT3Rod0JXak9jeTB2N1ppVDhvVlhkVml1OXJqRUNJS0I5a1NOaHJleGYxRk0w?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-22T07:57:29Z",
+   "date": "2026-12-22T02:39:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMilAFBVV95cUxNb2hwZHVDTFVkQk1paU1RSkZjUHNiTkNPNllLMV9jWjA5NXdUTGl4NDN2cmhCVVJNR09RSnpvdHB5c04ySW81Rl9pYUlqM3NQM0FCTzJnVXdGRzBMU1ptQXFLV3Y4RXRsOGdtT2x1akhOc2FzYU1MTlVNcG9fRGViaW94WFlrcnp4S0h6cEJrWWVyalhk0gGaAUFVX3lxTE8yMU9rNkpiWlk0WVY3d3VaUENlTnB2bWUwN0xWWVFicG1XRHNOUHJjQ1VTdXA1NElNdDZhZkMtX242QmRxdmtWeks5M0ZZZHJ3TkJQcjhtamk1Mkp1TEprMkQxTjZZeTlkLVRia1dieFhkaEZRMHM1RTJUU2lwQzhsYlYyWkpjUkk1cjZtOWtvelNFUnJva0FxY3c?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-22T07:57:29Z",
+   "date": "2026-12-22T07:06:58Z"
+  },
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTVBfcFhRUHpuR0tjZDJPR1F1YU85a2NJWjJfWVBUTmxQNm1VdDdmMHBlX3NCTDNieG5yRVZhMzZWS20tUlUtVmJfbTF4MkZONE1ILW1UaEs3WUpuU1FKV3QxSGprMDE5OVVSS2llMmZWcU5OaEg3RmJEOHNDRDQxYzNrdGo2eFJ1dWhNVHRkcHlJQ0JEWVdFS2xsZVY4YzE1SHNR?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Apple iOS and iPadOS 27.3.1 Fix MobileBackup SQLite Zero-Day Reported in Targeted Attacks: Update Now",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-22T07:57:29Z",
+   "date": "2026-12-22T05:31:04Z"
+  },
+  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QQWVwTGZTZmtEM3ZiM0VGQXdKdnQ3M0hkSWE2a3c2bHBLYUF4ZDNLbjQ0aFdCRGwzM3FvT21LenQ2YVpXTGpIRkN0eW9oXzRHd3ktMWloX1BXd9IBX0FVX3lxTE5XQmQ0eXdPU0pNSnhNSG1QdjhoSUxmdUxWZFpmUHBaLUI3MDVabldhc2YtY2dEU1UwS0ZUWVpDa1pSTzI1cmU2eDJKbHVBaXNIR1dZcVpLWUhhZExicjZF?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Apple Confirms iPhone Zero-Day Has Been Exploited in Targeted Spyware Attacks",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-22T07:57:29Z",
+   "date": "2026-12-22T04:08:50Z"
+  },
+  "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQLXV4ZURaZlF5SEM1NENBb29DTmxOdHNFQkwzc2daUklQTWpsRG9hcFpodTZXYkZCZWo3OTN0NXUyUWR4LWlQUHBfVEVCdUNOb0dYT1EwZ2FRMjhKY0Rmd1lOdktieUFfLUE4dFhLeVZFMjdOdW9jZWEwdG9Va25nTHpzNG1qMjR0QVVFenNNSUJOZUFvXzRNUExob1RIb0JQTjR6ZDZPVXAtU3dnTEZxSFZBaldtR2p4VXA0WlI3a3diRGtjZmlROVdoN3J2aGlVdFY5RE1GcFNRa00?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Apple Releases 16 Security Updates, Fixing Zero-Day Exploited in Targeted Attacks",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-22T07:57:29Z",
+   "date": "2026-12-22T01:50:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yNFJGM2pSbWxiS1JvUU5fMjN0TUFCY0Z1MWVqTnpYaGwzRVFVakFXTkJIU2JkRlZEdFU5YnJIU2puMkRxTU1hUnpGU0NZTUN1VTRhbUZtQ2ZXR0E0TmdXS2ZpT0N2RWZ6OHBzUFQzVTdLM1pTUHfSAXtBVV95cUxNcGlpbnptYW5qaXFUUVhVVVJTZ1ZqYkVQN1RzVDd2d0dqbk1rOTBUNmxtNE9iWDB0anlxWXlHcXhNLS1VM3dEN0tLS0w1REFpWmhGdzhUWXJVVllqX2xjdmY0bE0wd2ZIS00wRTBITUU2SFpxeXoxLWVJREE?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Apple Warns of iPhone Zero-Day Vulnerability Exploited in Sophisticated Cyberattacks",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-22T07:57:29Z",
+   "date": "2026-12-22T05:30:58Z"
+  },
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeFM5MUZ0dW5Qb21YRnhDY195LWkxM21zVTdoMmtPX1E2TVhQb3J3UjNmVEVKTFVpVGJUVV90RDBTRjRmell0aF93ZlZWelJLR3pKNW02RUNTeUJiQUY2OFJpakQ1TTdibGttT2Q3M0pVVEM2MVNsc055OUR1ZW1iWE9JbXVmVHNlcWM2R28xZ2l4dw?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "iOS Hotd0g Zero-Day: What Security Teams Should Check",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-22T07:57:29Z",
+   "date": "2026-12-22T01:51:18Z"
+  },
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUG9ERWpPM19jcVRPNnFhYUlxd0J2elFyNUVTZUZfVVdIR1lEYW1BTFFiY3l1eTZFZ0FUejRSUVFXZWhwSmxKUlFCS0ZTaTdSbk9HeGlNM0ZXOXZhSmdMLUpmSTNDb1h0MEkya2pyOEJBOTVnSk5wMzBtb1Y4UGYyX1hRTEt3WmlVcWJBc3hvdlkxQ1ptT042TFlmS2tVRVlt?oc=5": {
+   "verdict": "rejected",
+   "cves": [
+    "CVE-2026-145459"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "Apple Patches iPhone Zero-Day CVE-2026-145459 Used in Targeted Attacks",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-22T07:57:29Z",
+   "date": "2026-12-22T04:01:22Z"
+  },
+  "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Rb1c2ei1MOW1WMmNmTjJqUG9QNWNQc3ZNMGlvYTF4WFN0NjhsWWQ1ck1yanpkZmJqbEYxMDVFa1A4d0ljVXdvVF9jOWRZcWIxVEFpZWVieXZJNXNNbTF4eHVR0gFnQVVfeXFMT0tyZGtTUU50TXFYUlNBV1BNdEsxZF92Tm42eUVZbDZLYXR1ZktJeFFueTBQeGZBcTZuYkxLS29xb29KYlhaNXpMaExGczVtZHlsd1FSV29qcHV5cEFqbHJscUV2bnFqSQ?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "OpenAI Launches GPT-6.2 Cyber to Autonomously Discover and Patch Zero-Day Vulnerabilities",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-22T07:57:29Z",
+   "date": "2026-12-22T05:30:58Z"
+  },
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZHljcjM4c1kxREZ6RzVWLTBVWlBJZWJKVV92NHowTkxydzZPelNQM2pUdk9DZDBBZzhlTlBQUXBCMzM2RFlMaEo3MzAtdUVKZlZOa2FjWEN2ZXFNMFhwTEt2YzYxQWFVc2lFMTUtcEt4SXk4TXlrb3dkcGFSanlqLS1XTEp4SW9sd2tTU1VDRml2YW5mX3U5ZXhiLW1BZ2t0VlhDY0wtM2FTMy1DZDJLQTdiRVBzT3c?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "iOS 27.3.1 patches zero-day vulnerabilities and iCloud Private Relay bugs: why you should update your iPhone now.",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-22T07:57:29Z",
+   "date": "2026-12-22T01:43:52Z"
+  },
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZUVo5Q2tDSXFoZWRWbU5xSFpkUk9qdkxRN19GdmhTRWl2R2ZFZ2lzbFpTXzdULXJYZTk3bE5GaTFPcGRkNFZvZ2ptc0t0YzZLVXk4Q0pOVEdBOVk?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Apple Patches MobileBackup Zero-Day in iOS and iPadOS 27.3.1",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-22T07:57:29Z",
+   "date": "2026-12-22T02:24:00Z"
   }
  }
 }
