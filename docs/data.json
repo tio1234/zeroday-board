@@ -1,15 +1,37 @@
 {
- "generated_at": "2026-12-22T15:45:02Z",
+ "generated_at": "2026-12-22T21:05:25Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 88,
-  "confirmed": 73,
-  "likely": 1,
-  "watch": 14
+  "total": 90,
+  "confirmed": 75,
+  "likely": 0,
+  "watch": 15
  },
  "items": [
+  {
+   "id": "ART-ade8d01ab5",
+   "cves": [],
+   "title": "Apple Releases Emergency iPhone Security Update After Zero-Day Exploited In Attacks",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-22T18:00:03Z",
+   "sources": [
+    {
+     "name": "LinkedIn",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNGh1T3JTWnVLQm8zVkdpWUJKQXR1M01LTktXV2RfanI5YkN1RUdWLVBGSWt5SkxRS1dNc0J2OE01eEkyXzgxdVZQU2FHZWk4azdTcEVtcktpQ29nSklzSWhyVm5WQV9BTE9QY0VXbERtWlJnTUVnMGtBZnNEUjVpRGF4eW5zTlRlemJtSA?oc=5",
+     "title": "Apple Releases Emergency iPhone Security Update After Zero-Day Exploited In Attacks",
+     "date": "2026-12-22T18:00:03Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-22T18:00:03Z"
+  },
   {
    "id": "ART-69981c2294",
    "cves": [],
@@ -186,6 +208,49 @@
    "last_update": "2026-12-22T10:17:39Z"
   },
   {
+   "id": "CVE-2026-145459",
+   "cves": [
+    "CVE-2026-145459"
+   ],
+   "title": "Apple iOS and iPadOS SQL Injection Vulnerability",
+   "vendor": "Apple",
+   "product": "iOS and iPadOS",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-22T00:00:00Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+     "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+     "date": "2026-12-22T10:05:05Z",
+     "primary": false
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+     "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+     "date": "2026-12-22T02:39:40Z",
+     "primary": false
+    },
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-22T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-22",
+    "due_date": "2026-12-25",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "rules",
+   "description": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
+   "last_update": "2026-12-22T10:05:05Z"
+  },
+  {
    "id": "CVE-2025-20701",
    "cves": [
     "CVE-2025-20701"
@@ -202,37 +267,6 @@
      "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
      "date": "2026-12-22T10:05:05Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-22T10:05:05Z"
-  },
-  {
-   "id": "CVE-2026-145459",
-   "cves": [
-    "CVE-2026-145459"
-   ],
-   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-   "vendor": "",
-   "product": "",
-   "verdict": "likely",
-   "reason": "CVE dilaporkan oleh 2 sumber berbeda.",
-   "first_seen": "2026-12-22T02:39:40Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-     "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-     "date": "2026-12-22T10:05:05Z",
-     "primary": false
-    },
-    {
-     "name": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-     "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-     "date": "2026-12-22T02:39:40Z",
      "primary": false
     }
    ],
@@ -419,6 +453,35 @@
    "kev": null,
    "analysis": "rules",
    "last_update": "2026-12-22T01:50:00Z"
+  },
+  {
+   "id": "CVE-2026-138442",
+   "cves": [
+    "CVE-2026-138442"
+   ],
+   "title": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+   "vendor": "ServiceNow",
+   "product": "ServiceNow AI Platform",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-22T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-22T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-22",
+    "due_date": "2026-12-25",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "",
+   "description": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
+   "last_update": "2026-12-22T00:00:00Z"
   },
   {
    "id": "ART-022a5bd65e",
@@ -818,42 +881,6 @@
    "analysis": "",
    "description": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
    "last_update": "2026-12-17T00:00:00Z"
-  },
-  {
-   "id": "CVE-2026-131524",
-   "cves": [
-    "CVE-2026-131524"
-   ],
-   "title": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
-   "vendor": "Cisco",
-   "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-12-16T00:00:00Z",
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-     "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-     "date": "2026-12-16T18:49:03Z",
-     "primary": false
-    },
-    {
-     "name": "CISA KEV",
-     "date": "2026-12-16T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-12-16",
-    "due_date": "2026-12-19",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "rules",
-   "description": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
-   "last_update": "2026-12-16T18:49:03Z"
   },
   {
    "id": "CVE-2022-32793",
@@ -1404,6 +1431,35 @@
    },
    "analysis": "",
    "description": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administrative access to an affected device.",
+   "last_update": "2026-12-16T00:00:00Z"
+  },
+  {
+   "id": "CVE-2026-131524",
+   "cves": [
+    "CVE-2026-131524"
+   ],
+   "title": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+   "vendor": "Cisco",
+   "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-16T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-16T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-16",
+    "due_date": "2026-12-19",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "rules",
+   "description": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
    "last_update": "2026-12-16T00:00:00Z"
   },
   {
@@ -8532,6 +8588,60 @@
    "rv": 4,
    "analyzed_at": "2026-12-22T15:45:02Z",
    "date": "2026-12-22T09:58:18Z"
+  },
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNGh1T3JTWnVLQm8zVkdpWUJKQXR1M01LTktXV2RfanI5YkN1RUdWLVBGSWt5SkxRS1dNc0J2OE01eEkyXzgxdVZQU2FHZWk4azdTcEVtcktpQ29nSklzSWhyVm5WQV9BTE9QY0VXbERtWlJnTUVnMGtBZnNEUjVpRGF4eW5zTlRlemJtSA?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Apple Releases Emergency iPhone Security Update After Zero-Day Exploited In Attacks",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-22T21:05:25Z",
+   "date": "2026-12-22T18:00:03Z"
+  },
+  "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQk56amJlbW9ydTJYclptaFJrRlZPLUtUUndUdXBpV2ZubW93eGpVYVVUR0dKYUY5djRlOWUxT0luRl94YUMyc1lSQ09OU0t1dFFGZ2F4dmxEU1N5cFBLQU5vRlI3cFJQSVNRZTMtVHlXV3hUS19uR21TbVRTMmlTakJKTzV3SXJNb19KS0lKN3BmNmpRUDd3MlhDQ3J6YWtGajhXcXRIRDFnZ1AyUThlSEU0OWlzZlFkYUlBZFpiOU5Xa2d3M01sNGt4dGc?oc=5": {
+   "verdict": "rejected",
+   "cves": [
+    "CVE-2026-145459"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "Apple fixes iPhone zero-day vulnerability CVE-2026-145459 following reports of targeted attacks",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-22T21:05:25Z",
+   "date": "2026-12-22T15:49:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMiO0FVX3lxTE03emgxcFJqc0VSOWlfbDFzT2lGd1FPU2JFdjVRR29IaUZUNmVDTnJGVXRLY09QVmVqMlJn?oc=5": {
+   "verdict": "rejected",
+   "cves": [
+    "CVE-2026-145459"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "iOS 27.3.1 Fixes MobileBackup Zero-Day CVE-2026-145459",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-22T21:05:25Z",
+   "date": "2026-12-22T13:10:26Z"
+  },
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWjRjNE5GSkl6aVBuSTBnenpSSGJGeGJMQ3BHemVTY1JHSU50QnAycWlmV3A3X3B5MDJyZEJLODhFZGJOWC1kamFZZ3V3Xy1VSlNFZmZZMllqTFp0RlVIS1ZGbkhCRkEtaGdja2VzbWl3UVdZQm1UMHlaeV9sQzlYTVg5eHUyQQ?oc=5": {
+   "verdict": "rejected",
+   "cves": [
+    "CVE-2026-145459"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "iOS 27.3.1 update fixes zero-day CVE-2026-145459 on iPhone",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-22T21:05:25Z",
+   "date": "2026-12-21T08:00:00Z"
   }
  }
 }
