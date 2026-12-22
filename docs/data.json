@@ -1,15 +1,37 @@
 {
- "generated_at": "2026-12-21T19:15:00Z",
+ "generated_at": "2026-12-22T01:37:20Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 71,
+  "total": 72,
   "confirmed": 71,
   "likely": 0,
-  "watch": 0
+  "watch": 1
  },
  "items": [
+  {
+   "id": "ART-022a5bd65e",
+   "cves": [],
+   "title": "Apple patches exploited iOS zero-day reported by OpenAI and Citizen Lab",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-21T20:28:56Z",
+   "sources": [
+    {
+     "name": "MLQ.ai",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUmoxdnNfWVEtLWJIcTFUZTRjSWV1UHZPRnNOR1VGelVQdFJ1RjlablpnakR3a1ZvZUd1T0Z2YkQ5MzRpMU55TFpnZlhPdjV1UElsOHEwWmhxUmF1T04yUWRIeVEyWDVOWmx3aEdrRGQtVEd5TFRVcVdtQ1hfY1ctNjR2RnBzc1BILW5GT0hqbUs1Yy1LczFyVFlCdkl4ZTJXSWFKN1J1ZUxkWXJEaC1uSVY1STZMeVVFQ29JbnNMRmdVVXhwN29WZg?oc=5",
+     "title": "Apple patches exploited iOS zero-day reported by OpenAI and Citizen Lab",
+     "date": "2026-12-21T20:28:56Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-21T20:28:56Z"
+  },
   {
    "id": "CVE-2026-152070",
    "cves": [
@@ -2136,18 +2158,6 @@
    "rv": 4,
    "analyzed_at": "2026-11-22T08:40:06Z",
    "date": "2026-11-22T05:36:31Z"
-  },
-  "https://news.google.com/rss/articles/CBMilwFBVV95cUxPY0xGSjBRTVh2ejhXX2VuQjBjeDN1OWhTTGw0T0lvRnRUdzRXSFV4ZXc1dWRIdTR2a29SWTI5MENuUDFMUml6Z0dMc1dPd1daWU5VTHI5NHRqQTlyZW1Fa08zM210STgtVGg5b1FjZDVIQ09qMjRsQ0EyaWpWcU1TQXctektackFlQ2VFRU5YaXl4V2R6Y3dz?oc=5": {
-   "verdict": "likely",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Amazon Says AI Agents Exploited Medical Software Zero-Day",
-   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-22T08:40:06Z",
-   "date": "2026-11-22T00:26:21Z"
   },
   "https://news.google.com/rss/articles/CBMirgFBVV95cUxOanJqUGM2NlRETmhyaGdSWC02Njk2a21qbHJNckcxTmR2Qkd6b3NZRUQ5UTN5eVM0VlZMYTZ2YlRVR0hCcXNpLTlTMk9ULUZVdjZkYUE3MERhc1UyRVVheGtQQjFJZFhoYW5HdXlJdDhMVXNZME5hTko3MmU4YTktLXdoWFQ5NlNTR2JCZktvNnVSUDZvaTJESGFjNTM3Q1VwUE1hLWx3NlJJbzdFUGc?oc=5": {
    "verdict": "rejected",
@@ -7765,6 +7775,42 @@
    "rv": 4,
    "analyzed_at": "2026-12-21T19:15:00Z",
    "date": "2026-12-20T02:48:31Z"
+  },
+  "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUmoxdnNfWVEtLWJIcTFUZTRjSWV1UHZPRnNOR1VGelVQdFJ1RjlablpnakR3a1ZvZUd1T0Z2YkQ5MzRpMU55TFpnZlhPdjV1UElsOHEwWmhxUmF1T04yUWRIeVEyWDVOWmx3aEdrRGQtVEd5TFRVcVdtQ1hfY1ctNjR2RnBzc1BILW5GT0hqbUs1Yy1LczFyVFlCdkl4ZTJXSWFKN1J1ZUxkWXJEaC1uSVY1STZMeVVFQ29JbnNMRmdVVXhwN29WZg?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Apple patches exploited iOS zero-day reported by OpenAI and Citizen Lab",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-22T01:37:20Z",
+   "date": "2026-12-21T20:28:56Z"
+  },
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVUl4YmlTcEh5ZjFlVl9zSjNiSTdPMXA3dEZCY1hyMzhGeXN5Y25YMHFGREJWX24wdU10MGxpSzJXZWxiRUhSX0ZPc3FnX25fQ3QxeHZTVXdPU29QdlJFSUJRSHFmM08ycndzcVBzZmhzNzllb1ZOTlNSS3I3R0stOGNtaWE0d1J6ckQ4T0dVNllfbFowdG1oZ0drZ2luQjlTM1NHTmhkWQ?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "What the Pixel Zero-Day Reveals",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-22T01:37:20Z",
+   "date": "2026-12-20T04:26:19Z"
+  },
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxQODdwOUhnT0lfSUg0TUY4T20xNDJlcW5OdC03akV6ZVlQNzhTV2dOMjhmamtnRHVfZGc3dmtRNkhnbXBXXy1SM015SV83YW50aGdVOWpkTUM1NTlsMUY5Ri1UdjBfaVRPMzdYQmMxWEFOUlpRak01dS1kOW1LcWY2MTIwajZ5djBIbnBrai1hMWJPQTQ?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Day 548: Rate Hike + Trump 2.0 Day 699",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-22T01:37:20Z",
+   "date": "2026-12-21T15:29:38Z"
   }
  }
 }
