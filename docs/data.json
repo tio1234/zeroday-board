@@ -1,15 +1,109 @@
 {
- "generated_at": "2026-12-23T01:19:20Z",
+ "generated_at": "2026-12-23T07:27:11Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 89,
+  "total": 94,
   "confirmed": 73,
   "likely": 0,
-  "watch": 16
+  "watch": 21
  },
  "items": [
+  {
+   "id": "ART-b078ae4822",
+   "cves": [],
+   "title": "Trellix HX: Zero-day exploited – 3 critical bugs",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-23T06:53:59Z",
+   "sources": [
+    {
+     "name": "SecNews.gr",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sR3dZZlVzaGNPMGdSandSbmsza2lEQWtYRTlvZjctZHBVQlE0bi1mRU5pbFBFejhQQ1lHSVVPTE9oOEJsM0x0bGpiOWZ5a2lqdlJnem50bnpPcFJEYzJ1eUV5YVpFdVJucnVfaVlOWjk?oc=5",
+     "title": "Trellix HX: Zero-day exploited – 3 critical bugs",
+     "date": "2026-12-23T06:53:59Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-23T06:53:59Z"
+  },
+  {
+   "id": "CVE-2026-107101",
+   "cves": [
+    "CVE-2026-107101"
+   ],
+   "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: baru satu sumber. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-23T06:47:22Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+     "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+     "date": "2026-12-23T06:47:22Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-23T06:47:22Z"
+  },
+  {
+   "id": "CVE-2026-107105",
+   "cves": [
+    "CVE-2026-107105"
+   ],
+   "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: baru satu sumber. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-23T06:47:22Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+     "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+     "date": "2026-12-23T06:47:22Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-23T06:47:22Z"
+  },
+  {
+   "id": "CVE-2026-13403",
+   "cves": [
+    "CVE-2026-13403"
+   ],
+   "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: baru satu sumber. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-23T06:47:22Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+     "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+     "date": "2026-12-23T06:47:22Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-23T06:47:22Z"
+  },
   {
    "id": "ART-151774db02",
    "cves": [],
@@ -97,6 +191,28 @@
    "kev": null,
    "analysis": "rules",
    "last_update": "2026-12-22T12:50:25Z"
+  },
+  {
+   "id": "ART-6b70ba6c67",
+   "cves": [],
+   "title": "Apple Fixes Exploited iPhone Zero-Day and Serious TLS Security Flaw",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-22T12:19:02Z",
+   "sources": [
+    {
+     "name": "Security Affairs",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWGtITm5vUUFLWHJKdEVqTUQ0MHFfR0JJNm9ZR25uWjdoMEo3UUQzZzBZbEp3NmFmdlYyaUpEN19yeWI1Tk9vR1ZSMzlBY0FhUlBjVmgtQ2dHa0l6YXZYSG1TQmZWT3FFUlAyRHVQb2MxMG1PejN2YWJPQlJsR2htV0ZycFlsbFNuelB1SEpUVW1CZlE3YmIyclVRWEU5RHRLLVBKaUZmaXpLdmg3c3hCbXVDbTV6UdIBuwFBVV95cUxQV3lWMnEtRmF2OWJ4XzltWVNfUDRIeXB5UjBoNXRRSTJlS2h5QWs0aS1ESFBQd3JwUGxWU25JNGt5X1ZaUWZyUXJfLTJKR1BmcWZhRnVNQ2FaS19YSHYyZ2VPZ2g2NWhCaWEySlVRTEZVZFdrdFFObzhMR0ZtWnF5OE91a3ZsMU9Kd0JWS2QyMmszcVJiZDF1MkRJdldFYTNpaHR6Q3ZNZE93ejN2bVZZa181NDBRcTNKeEVn?oc=5",
+     "title": "Apple Fixes Exploited iPhone Zero-Day and Serious TLS Security Flaw",
+     "date": "2026-12-22T12:19:02Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-22T12:19:02Z"
   },
   {
    "id": "ART-b5c1cf3aec",
@@ -2555,30 +2671,6 @@
    "analyzed_at": "2026-11-23T11:05:21Z",
    "date": "2026-11-23T09:02:00Z"
   },
-  "https://news.google.com/rss/articles/CBMiO0FVX3lxTE43Nnc3RTZGYXppZE8wbGw3R1luN2dfanZVMHNfeVRIWXI3c0NDeC1ib1FxWFZjZlBDZWw0?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "GPT-62 Astra Discovers Zero-Day Flaws in Controlled Evaluations as AI Vulnerability Research Enters a New Phase + Video",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-23T11:05:21Z",
-   "date": "2026-11-23T06:53:40Z"
-  },
-  "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWEhGbUd1T1cyZHdCWjdRMi13bmxPWE1WZHd3UElHeURvU09TaEhNTFJGNnlGcUFITUlTOWxubk9lVXB4TFZtX0RHY0pfbzNZNGpwczlldE8tNF8teDlILWVObDcxS1pTc2ZsYVV5UTMwWFlNdGJiS0RQTUVlckEtV3h2SkFQLVVRSkFlR0tnQXpZaDlXR0VQMnJYRQ?oc=5": {
-   "verdict": "likely",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "vCenter Zero-Day: CVSS 9.8, Exploited Since September",
-   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-23T11:05:21Z",
-   "date": "2026-11-23T04:39:26Z"
-  },
   "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WTTVJbVdXWVFTTjdQRU0wNnRweFFvZk1CbkxJaXF4RkdqOUtZVUptZjlwM1dkbl83LUJJc1NLTWE1am5WSml3THh3emtySTdVS0hldktGUmlJOHpRUVZ0SW1oUlczLUFlNzc3b3F6T24?oc=5": {
    "verdict": "rejected",
    "cves": [],
@@ -2591,18 +2683,6 @@
    "analyzed_at": "2026-11-23T11:05:21Z",
    "date": "2026-11-23T10:03:04Z"
   },
-  "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZzQya2ZQM1lHYUs0T2loZ3I3enAtTG1vT05LeHotTTJkbzl6eG1sOTVyc1pXeDRBaVNCS0RrUU1jZ0FqWnprUG5KQ1pseWJ3MlNJVUdLb2w1cHAxY2o4emVpQmp1SEhxYlRRd3hnN1JwOExFYzQwTTZpQ3BSU3Z3Mg?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "AI agents exploit zero-day vulnerability in university cyberattack",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-23T11:05:21Z",
-   "date": "2026-11-23T04:09:31Z"
-  },
   "https://news.google.com/rss/articles/CBMiO0FVX3lxTFByZ3IyRkFYem5kRFR5RjB1c1NNUTFlQk8wd3E2T3Y4RVkxcmhXWlZnMUE3dzV0aEE5R1Vn?oc=5": {
    "verdict": "rejected",
    "cves": [],
@@ -2614,66 +2694,6 @@
    "rv": 4,
    "analyzed_at": "2026-11-23T11:05:21Z",
    "date": "2026-11-23T07:55:44Z"
-  },
-  "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUUwweFgyNV9UQlV5OXJDaWo4WklTaXBySXczQl9zM3dYWFE2ZlJKTlFTYnBrRUNyZ0pDNzJSVXNQUWcydGpwYkdoTXJyWGRHa3pkSzhOUi1CTGdacFhVdkZ2OEs3WnkxMjVMSERJNWxnNV9TMVQ4TlJIQWppUVVOc05wTFhCQ1F2UG9MalhCTHZzYU1OcHhPNVlLakdtVFJpR2lBaDNlLVZRT2ZaeUFiNlZHZi00Zw?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Cybercriminals abuse AI-powered pentesting tool to discover zero-day, infiltrate server",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-23T11:05:21Z",
-   "date": "2026-11-23T04:52:00Z"
-  },
-  "https://news.google.com/rss/articles/CBMidkFVX3lxTE01MlV2bWowVTdSSFZhSURqb0RGR2dGS3JORW93Q2xTMzVlSDFGSm9sS2U3RWJ1ZE8td2tDOXMyNTdXRXlROFhuSTdJVmRRTGNpUU1GZEM1eFN3bTdGYldKdkhSeVFjaks1b0FtSU1uS01ScUN4ZlHSAXZBVV95cUxNNTJVdm1qMFU3UkhWYUlEam9ERkdnRktyTkVvd0NsUzM1ZUgxRkpvbEtlN0VidWRPLXdrQzlzMjU3V0V5UThYbkk3SVZkUUxjaVFNRmRDNXhTd203RmJXSnZIUnlRY2pLNW9BbUlNbktNUnFDeGZR?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "China-Linked Hackers Use AI-Discovered Zero-Day to Take Full Control of University Server",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-23T11:05:21Z",
-   "date": "2026-11-23T07:13:51Z"
-  },
-  "https://news.google.com/rss/articles/CBMifkFVX3lxTFBCNDE0bUM5eEJDOTlITE15MVE3aW4zWWd2ZEZtLWViRW83TGxJcTVYb2w4emdKWmdSU3RiTE5rZEpKYlNrVFIzZXZNRkpVSXJrc3VELWZFRDB0NkRGOUQ1b2twc0c4RTg4U2Nmb0g5QU84Y25RaFJTS28xbVF2QdIBgwFBVV95cUxQSW90TUpRa2t2ZklRNVpoQ1YtbWNoZmxEUU9YZVUzM2ZtN05vRDBOcXdua2hSd3c5Nk5yS2tFd1ZLeWlqTWZhamt0dTRnTHI5RmU1aHgyZGk2VzFvalVxcE85cG96bzVwZnFmNk4wYzhzUGZSZUt5MmVCTWRNQl9qUG4zRQ?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "OpenAI's GPT-6.2 Astra Discovers 0-Day Vulnerabilities Enabling Mobile OS Security Bypass and RCE",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-23T11:05:21Z",
-   "date": "2026-11-23T03:08:32Z"
-  },
-  "https://news.google.com/rss/articles/CBMidkFVX3lxTFBySFJkQ3ZfSGpMWlZDbkFSbzBUMVE0QjhyZmVTUVhhWm5wdGNRUjFYbWlWaEQ1bFNhVm8xSE1pOHg1Wmp5VWxpUFZiSHphQmVzakUzcnJmRDdNdlZWN1hGWUhtZEI0TGhfbjQ0eHp3d2MxaGhfaXfSAXtBVV95cUxPb0trb3dQQk1JZ3VpV2Vocm45Q1N3c2dYRTBQV0hOeERXakN6UDJnUEJmd2xyVkNiVF82Y1pkNDdzOFZHVHozdGFFVGx5ZlhtRXBlcTkwbVdzLTM0T0hJbldSeTYzNGk5eDhjbWxGNG84VkZXaUZqWUxjMjQ?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Hackers Allegedly Claiming Exploit for VMware vCenter 0-day Vulnerability",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-23T11:05:21Z",
-   "date": "2026-11-23T06:10:04Z"
-  },
-  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPXzlnYnJ6WDVib01JSVV4bElPQnJCc3NIU3lZV1J2VF92UDllYWJOaG15LU96UnM3cEpxU1Q5UzJubWliSkZqSjFTRGFpcVN1UnB5c3lqcDRrTE02MkFEc3VRYk9Jc1BoclVnZEpPVmpXNWVST3ltX2RhLTJQbW5CRmVacTQ0WlA1b0l3RmFRZEtrdXFaUTJSdWV4QmdHdEE2NnJlMWh6VXEtcmJ2NndtM3k4SjBmVzlIeXFR?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Amazon Exposes Chinese-Nexus Hackers Using AI Agents to Exploit Zero-Day Flaw in Just 11 Minutes - International Busines",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-23T11:05:21Z",
-   "date": "2026-11-23T06:16:01Z"
   },
   "https://thehackernews.com/2026/11/weekly-recap-vmware-0-day-java4shell.html": {
    "verdict": "rejected",
@@ -2786,18 +2806,6 @@
    "analyzed_at": "2026-11-23T22:36:45Z",
    "date": "2026-11-23T10:55:57Z"
   },
-  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FUlM1bU1BR21KdUVpNzNuZ2VMQjd6dDlUcGlMa0t5WDc1WnRHck5DMXhYek5CMGJkcjh3N0k4Rkk5S0Vfcnh4T19rUDl6WGNEOTlGRzZkajdKSWU4NEp5bWtXUlVsTTDSAWxBVV95cUxNSUtXdnhTSmw5eC1RQUlpU25GcE5ma0Vfak1uY3F5R2dlclh2Qk1qV2dKZDJNajBnYnBoOEpibTltV1gxLXM5RXJHcEZIc2RPQ3ZVcXd1YXZERjN1NGxCSzdabVVXd0xuZGRyVHg?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Hackers Direct AI Agents to Break Into University Networks, Discovering Zero-Day Along the Way",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-23T22:36:45Z",
-   "date": "2026-11-23T06:31:32Z"
-  },
   "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZVFlTVRQN0JTcXA2ZUdNVnlCY2hSazZ2VW1ldEJjMVJKUk5QU2pjSmxNSjlLWDF0bXpCRHhHMkpDbVJNVW5nVzF0UlQzaGRBelRJa2lRZjRYRlVhMDFUVUFHZmFOTlJ1YkdSVUVFZ2ZPNndWUTRRWVU1UFhKWkRrN3BlNm8zdnlnM1JKMFVEZFh1T1RnSWpSQkZCeHk1d0ZIUE1oTTB2YTdjUUNPVG5lRTVsZDE?oc=5": {
    "verdict": "likely",
    "cves": [],
@@ -2885,18 +2893,6 @@
    "rv": 4,
    "analyzed_at": "2026-11-23T22:36:45Z",
    "date": "2026-11-23T17:54:41Z"
-  },
-  "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fUkpvaHpNckJtOGFyb2xnSjBuN21zcFlmekVFZm1XRUZfcTNLVHdhMUlyRmxLNWRJMTExaU12WmhwUEczQUNSTUJlX3RrREpIdXJYeWYxcC1yUzVJNGVHNF9UWmxjYzltbU5OWmFfclpTM0NsY0HSAXtBVV95cUxQcVgxb1cyQjB3VVdsTVhaeW1YR1ZOTWJUZnlPb2ZDN0ZJeHdzUTg4M0VOV3ZoUndNeTFOcXVQQzRZQU5QT2VmaGhCN2JqWlQ5anpyRURXa1lzMjlvdlFvRVNYOTkxZnh0ZFJiMEpyd1ZWQVBKM29kSnByVFU?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Autonomous AI Agents Found a Zero-Day, Amazon Warns",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-23T22:36:45Z",
-   "date": "2026-11-23T06:00:00Z"
   },
   "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html": {
    "verdict": "likely",
@@ -8666,6 +8662,94 @@
    "rv": 4,
    "analyzed_at": "2026-12-23T01:19:20Z",
    "date": "2026-12-22T21:00:00Z"
+  },
+  "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/": {
+   "verdict": "likely",
+   "cves": [
+    "CVE-2026-107101",
+    "CVE-2026-107105",
+    "CVE-2026-13403"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-23T07:27:11Z",
+   "date": "2026-12-23T06:47:22Z"
+  },
+  "https://www.helpnetsecurity.com/2026/12/23/securing-enterprise-ai-video/": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "A 90-day plan for securing enterprise AI",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-23T07:27:11Z",
+   "date": "2026-12-23T06:00:30Z"
+  },
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYS1rSFNCaEgzRWx6S1A1d1pkb2o1RFltbzlRNzFuOVZoWEJCWHdic3hESEJ2VGJqRVRnUHhYMGI5MFV1aFlKaXVnMkZQUUE2OUswWXBqN3lrQ2I1RDFqd2ZNU0dBQ2Y2VWJ5MG9zWVZUVTdLU1FoUGhCUm5GSE9ZcW43TXBZQ3hXZXhGcGtUcUpFWlHSAZgBQVVfeXFMUE85aU0zUUdFbWUtOG1vbmsyeVRJM2NZR3hNZFM4THg1dVM2Y1lMVER3aXdFRG9nVHBxQlpUXzN5UUd5TndNbEU5Q0RXSWR4RzZmTEo0a0J3eEFHVjg1VTVLcjhiajdvRmpVQkx0YlVBdTROSTBLeDJuSmh3RFFmOEV5SWdnTkhhV0ZUbmZTSWNvWWZnS1l4Wkk?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-23T07:27:11Z",
+   "date": "2026-12-23T06:47:22Z"
+  },
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWGtITm5vUUFLWHJKdEVqTUQ0MHFfR0JJNm9ZR25uWjdoMEo3UUQzZzBZbEp3NmFmdlYyaUpEN19yeWI1Tk9vR1ZSMzlBY0FhUlBjVmgtQ2dHa0l6YXZYSG1TQmZWT3FFUlAyRHVQb2MxMG1PejN2YWJPQlJsR2htV0ZycFlsbFNuelB1SEpUVW1CZlE3YmIyclVRWEU5RHRLLVBKaUZmaXpLdmg3c3hCbXVDbTV6UdIBuwFBVV95cUxQV3lWMnEtRmF2OWJ4XzltWVNfUDRIeXB5UjBoNXRRSTJlS2h5QWs0aS1ESFBQd3JwUGxWU25JNGt5X1ZaUWZyUXJfLTJKR1BmcWZhRnVNQ2FaS19YSHYyZ2VPZ2g2NWhCaWEySlVRTEZVZFdrdFFObzhMR0ZtWnF5OE91a3ZsMU9Kd0JWS2QyMmszcVJiZDF1MkRJdldFYTNpaHR6Q3ZNZE93ejN2bVZZa181NDBRcTNKeEVn?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Apple Fixes Exploited iPhone Zero-Day and Serious TLS Security Flaw",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-23T07:27:11Z",
+   "date": "2026-12-22T12:19:02Z"
+  },
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sR3dZZlVzaGNPMGdSandSbmsza2lEQWtYRTlvZjctZHBVQlE0bi1mRU5pbFBFejhQQ1lHSVVPTE9oOEJsM0x0bGpiOWZ5a2lqdlJnem50bnpPcFJEYzJ1eUV5YVpFdVJucnVfaVlOWjk?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Trellix HX: Zero-day exploited – 3 critical bugs",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-23T07:27:11Z",
+   "date": "2026-12-23T06:53:59Z"
+  },
+  "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sRURJbS01NXUwR19TdkV3al9RTHk5TDA3eEVJYlZXTml6OFNxT2NYd0h4X3E1akNRNHVaNUxhQzdMUnZ0QVJkOXllQ2lYUFVDY09wLW9lc1Z5MkJWeXpzMEtTdm8tR01ZY0E?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Apple Patches iPhone Zero Day Flaw Linked to Targeted Attacks",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-23T07:27:11Z",
+   "date": "2026-12-23T06:39:31Z"
+  },
+  "https://news.google.com/rss/articles/CBMilAFBVV95cUxNN3EwckRUWGxjTEVzZ2xleTh5TVQ4V1N3TUFrNTNycWlYc3dKcGVqVEdpd0UtejZ1UDFhbGVYTGRBZ3p5Wm8wck8xLVFuVjJxWE9sMnZxQ1BBYVRkeXMwRHBMQkRhSExkWW1SQlBndGktZEJvajh3cHpySEJWbnNSdFBTbk9sTndZUGd3LVdlQkJKOHhy?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Apple Issues Security Update for iPhones After Zero-Day Exploits",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-23T07:27:11Z",
+   "date": "2026-12-23T03:35:15Z"
   }
  }
 }
