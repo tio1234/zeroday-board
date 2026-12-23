@@ -1,15 +1,37 @@
 {
- "generated_at": "2026-12-22T21:05:25Z",
+ "generated_at": "2026-12-23T01:19:20Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 90,
-  "confirmed": 75,
+  "total": 89,
+  "confirmed": 73,
   "likely": 0,
-  "watch": 15
+  "watch": 16
  },
  "items": [
+  {
+   "id": "ART-151774db02",
+   "cves": [],
+   "title": "Apple patches iPhone zero-day reportedly exploited in targeted spyware-style attacks on civil society",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-22T21:13:23Z",
+   "sources": [
+    {
+     "name": "CEO Economy",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOamtnMkt0MGwyTUdVRDhwMU4xa2lNR2VFMkVCcFJKaTBITVBnRFhacUxCRWZ0QkdveUNES3ZaMGFtTGlLSWJkMjZiWWxXS1BTdzJZenRJYnlXZUlqOGFIMXVud1EyUW1qeDJKZllfZjZRX1k2enpfQ3RUVXVPX212UWxWN05rV3dXdm5GNmhVaFY4cFdUT3VudFJGeWtaaXBMcUhr?oc=5",
+     "title": "Apple patches iPhone zero-day reportedly exploited in targeted spyware-style attacks on civil society",
+     "date": "2026-12-22T21:13:23Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-22T21:13:23Z"
+  },
   {
    "id": "ART-ade8d01ab5",
    "cves": [],
@@ -2476,64 +2498,6 @@
    "analysis": "rules",
    "description": "Drupal Core contains a not failing securely vulnerability that could allow an unauthenticated attacker to take over an existing site or execute arbitrary code via the Drupal installer. Under specific conditions, the attacker can use install.php to attempt to reinstall Drupal on the site.",
    "last_update": "2026-11-24T00:00:00Z"
-  },
-  {
-   "id": "CVE-2026-133968",
-   "cves": [
-    "CVE-2026-133968"
-   ],
-   "title": "Project MONAI MONAI Label Path Traversal Vulnerability",
-   "vendor": "Project MONAI",
-   "product": "MONAI Label",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-11-23T00:00:00Z",
-   "sources": [
-    {
-     "name": "CISA KEV",
-     "date": "2026-11-23T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133968",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-11-23",
-    "due_date": "2026-11-26",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "",
-   "description": "Project MONAI MONAI Label contains a path traversal vulnerability that allows an unauthenticated remote attacker to write arbitrary files outside the intended datastore directory, potentially resulting in remote code execution.",
-   "last_update": "2026-11-23T00:00:00Z"
-  },
-  {
-   "id": "CVE-2026-134624",
-   "cves": [
-    "CVE-2026-134624"
-   ],
-   "title": "N-able MailAssure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability",
-   "vendor": "N-able",
-   "product": "MailAssure",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-11-23T00:00:00Z",
-   "sources": [
-    {
-     "name": "CISA KEV",
-     "date": "2026-11-23T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134624",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-11-23",
-    "due_date": "2026-11-26",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "rules",
-   "description": "N-able MailAssure (SpamExperts) contains a server-side request forgery vulnerability in the LDAP synchronization connection check that allows an authenticated API user to connect to arbitrary internal hosts and ports, determine which are reachable, and send crafted data to internal services.",
-   "last_update": "2026-11-23T00:00:00Z"
   }
  ],
  "analysis_cache": {
@@ -8642,6 +8606,66 @@
    "rv": 4,
    "analyzed_at": "2026-12-22T21:05:25Z",
    "date": "2026-12-21T08:00:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxOamtnMkt0MGwyTUdVRDhwMU4xa2lNR2VFMkVCcFJKaTBITVBnRFhacUxCRWZ0QkdveUNES3ZaMGFtTGlLSWJkMjZiWWxXS1BTdzJZenRJYnlXZUlqOGFIMXVud1EyUW1qeDJKZllfZjZRX1k2enpfQ3RUVXVPX212UWxWN05rV3dXdm5GNmhVaFY4cFdUT3VudFJGeWtaaXBMcUhr?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Apple patches iPhone zero-day reportedly exploited in targeted spyware-style attacks on civil society",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-23T01:19:20Z",
+   "date": "2026-12-22T21:13:23Z"
+  },
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxQR0J2SHVWUjN0MF9nZFl3X1BjM1NUTFZTNDBsS18wZUNkeEdFY3hzclp4WnNDcksxU2JhRUJNdEF0eENQRTF0SG95YWtHdWFKSlljSHBsUmYxU01MU3NtRTcwSGt4VGNtZUVwUEJkMHpxcExsZS1Pb2lnamhFYjAzTVVlSDFIZW84eWRqblB2UmxlQ0pHRGk0Q0h1VUtsZ1M5SFRMSXAyU2NFZWQ2WjkzWlVlVW7SAbABQVVfeXFMTUh6X3R6YUtkN3dGWlVmb3FCQm9JQkRNLUxWU3VLRUQxR3BxU3ZTZkVLTGg1VkVqRk9WWnZuZllTaVE1MjAwZHZSZTlfSmtJb2dzaUVCRW9qNTdtdHpRZ1dSMVpHX25kQXNMYVFZM29CU1BUbmJQSFdSMllfY3ZXRV9ZaW9xRUZNdGIzbUUwYklWcVh2TkNSQW45eEJRMlozckRxVmZ1c3lnaUZZQWVmYUg?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Apple warns of 'extremely sophisticated attack' as it patches iOS zero-day",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-23T01:19:20Z",
+   "date": "2026-12-22T21:54:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlVnF5aldnZ3VPQ0lLb09Ud0xkZDZtXzVjYkFuMjVLT3JGVVZjVFpzZ3lreUJ2V2VrT2JSc1ZodE1YcFlwVkhfNGVBRlF1cFNRYTlWektVUFZlV3VjTTlyLQ?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Hotd0g iPhone Zero-Day Disclosed After 140 Days",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-23T01:19:20Z",
+   "date": "2026-12-22T18:43:52Z"
+  },
+  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd296cFlxaFNkb1NHZWgwSlEtMHZVTDNvN3o3UTRVeFNHTlBsSTRScTR0ZkZLUll6am1KT2M0cDJMb3l2VnRWa1h5THYwWm5LRWUzbzgxSmQ0SXJSRFpvQWlleVRUQmxHZFpxNFFCVk53SXdjOHBYUjE3aVh0R2R2MEhZWE1fcHBHWVFpMkpRd0pvYVpxb19zakgxYWNwbERDcVFyX3hhX3lrRlI0dlF1SEZDVkRSeE5rR0Rr?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "75 Days: COMEX Silver Drain Accelerates As ZERO Day Approaches",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-23T01:19:20Z",
+   "date": "2026-12-22T21:31:56Z"
+  },
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQnFfaU5kX2xCWWJ5NWd5LWtRMWdrLVJhWVFBSkpDaERBUkRhdFpLb2hzakhiNmNENWtrQncydTNrRU92QnpwQnFTZnNxeGsyS29GV2dtNkpKYjRVdGwyNGxQdHlCZ043MEZiNTVSeUt5MnNidWJGZ0lRV2t0cF9QNzNKUkZ1eWlaTTFoa0tuRTJzcDJLa0ZOYnhiV3NNcm1sNHZqbGtCTzE?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Apple Fixes iPhone Zero-Day Flaw Amid Targeted Cyber Attacks",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-23T01:19:20Z",
+   "date": "2026-12-22T21:00:00Z"
   }
  }
 }
