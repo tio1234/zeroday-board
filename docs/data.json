@@ -1,15 +1,59 @@
 {
- "generated_at": "2026-12-23T15:07:35Z",
+ "generated_at": "2026-12-23T20:40:04Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 107,
-  "confirmed": 75,
+  "total": 110,
+  "confirmed": 77,
   "likely": 0,
-  "watch": 32
+  "watch": 33
  },
  "items": [
+  {
+   "id": "ART-064b76b95f",
+   "cves": [],
+   "title": "Trellix HX zero-day exploitation",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-23T16:12:08Z",
+   "sources": [
+    {
+     "name": "Field Effect",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fVWYyQjJ6LVdaSzhNY3pYS3FudUFzVXl1WDlLZk1hNWpMQ1ZjckVYX3JMaVRqS2gyenJFaENxNmM3UUVxb1NGY3lYU1J2ODlrSzB3c3FlZWE1c0hBY3pqWE5UcVc3VjBaeXJJcGdn?oc=5",
+     "title": "Trellix HX zero-day exploitation",
+     "date": "2026-12-23T16:12:08Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-23T16:12:08Z"
+  },
+  {
+   "id": "ART-94012436eb",
+   "cves": [],
+   "title": "CISA orders urgent fix for exploited ServiceNow AI zero-day before Christmas deadline",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-23T15:35:40Z",
+   "sources": [
+    {
+     "name": "CEO Economy",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQT2s1R3cySU5hUW5GVXJGWVdSdVFWNkZWVm9XYWotN2lVVlNUNU9XTldiZUdEYTIwbWRIY2daUHZ5Y0RqODJqamlQd29YdDJOVGs3NUZIeHBUSEpzUnNnS2ZBazR3QWN0OUt0Z010aHh2VENMRGE2M09SNzlnV3NIcXkwZzE4d0RwNjBNOXJTZlNSamNCeWtlZDBjQW01Y3BCa0JZ?oc=5",
+     "title": "CISA orders urgent fix for exploited ServiceNow AI zero-day before Christmas deadline",
+     "date": "2026-12-23T15:35:40Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-23T15:35:40Z"
+  },
   {
    "id": "ART-6a3a49059a",
    "cves": [],
@@ -49,13 +93,6 @@
      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0wZzNZWFlNWDZGbnpVUHRyTDdtLUc0RTNEckpRZDBtc3JjX0c5bm1uSkI2SDNhcWxPVFRqLVA0S1BIZU96VmxSLWZ5MkNpUFpZdGNVamYwMmEyQlAteGhYMGtDWFo1S1BXdjAzLWpreVlTQ1BEeFJpbw?oc=5",
      "title": "CVE-2026-145459: Apple MobileBackup Zero-Day Exploited",
      "date": "2026-12-23T12:23:01Z",
-     "primary": false
-    },
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-     "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-     "date": "2026-12-22T10:05:05Z",
      "primary": false
     },
     {
@@ -474,6 +511,122 @@
    "last_update": "2026-12-23T06:47:22Z"
   },
   {
+   "id": "CVE-2026-156442",
+   "cves": [
+    "CVE-2026-156442"
+   ],
+   "title": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+   "vendor": "Quantum",
+   "product": "CatDV",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-23T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-23T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-23",
+    "due_date": "2026-12-26",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "",
+   "description": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
+   "last_update": "2026-12-23T00:00:00Z"
+  },
+  {
+   "id": "CVE-2026-156441",
+   "cves": [
+    "CVE-2026-156441"
+   ],
+   "title": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+   "vendor": "Quantum",
+   "product": "CatDV",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-23T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-23T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-23",
+    "due_date": "2026-12-26",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "",
+   "description": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
+   "last_update": "2026-12-23T00:00:00Z"
+  },
+  {
+   "id": "CVE-2026-125615",
+   "cves": [
+    "CVE-2026-125615"
+   ],
+   "title": "Six Apart Movable Type OS Command Injection Vulnerability",
+   "vendor": "Six Apart",
+   "product": "Movable Type",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-23T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-23T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-23",
+    "due_date": "2026-12-26",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "",
+   "description": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+   "last_update": "2026-12-23T00:00:00Z"
+  },
+  {
+   "id": "CVE-2026-144980",
+   "cves": [
+    "CVE-2026-144980"
+   ],
+   "title": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+   "vendor": "Six Apart",
+   "product": "Movable Type",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-23T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-23T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-23",
+    "due_date": "2026-12-26",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "",
+   "description": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
+   "last_update": "2026-12-23T00:00:00Z"
+  },
+  {
    "id": "ART-151774db02",
    "cves": [],
    "title": "Apple patches iPhone zero-day reportedly exploited in targeted spyware-style attacks on civil society",
@@ -730,78 +883,6 @@
    "last_update": "2026-12-22T10:17:39Z"
   },
   {
-   "id": "CVE-2025-20701",
-   "cves": [
-    "CVE-2025-20701"
-   ],
-   "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: baru satu sumber. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-22T10:05:05Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-     "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-     "date": "2026-12-22T10:05:05Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-22T10:05:05Z"
-  },
-  {
-   "id": "CVE-2026-20700",
-   "cves": [
-    "CVE-2026-20700"
-   ],
-   "title": "Apple Multiple Buffer Overflow Vulnerability",
-   "vendor": "Apple",
-   "product": "Multiple Products",
-   "verdict": "confirmed",
-   "reason": "Dilaporkan sebagai zero-day dan tercatat di CISA KEV.",
-   "first_seen": "2026-12-22T10:05:05Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-     "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-     "date": "2026-12-22T10:05:05Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-22T10:05:05Z"
-  },
-  {
-   "id": "CVE-2026-86950",
-   "cves": [
-    "CVE-2026-86950"
-   ],
-   "title": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-   "vendor": "Apple",
-   "product": "Multiple Products",
-   "verdict": "confirmed",
-   "reason": "Dilaporkan sebagai zero-day dan tercatat di CISA KEV.",
-   "first_seen": "2026-12-22T10:05:05Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-     "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-     "date": "2026-12-22T10:05:05Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-22T10:05:05Z"
-  },
-  {
    "id": "ART-9447e2e793",
    "cves": [],
    "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
@@ -844,6 +925,28 @@
    "kev": null,
    "analysis": "rules",
    "last_update": "2026-12-22T08:19:29Z"
+  },
+  {
+   "id": "ART-a9f6bed6d4",
+   "cves": [],
+   "title": "Apple Patches iPhone Zero-Day as CISA Confirms Exploitation",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-22T08:00:00Z",
+   "sources": [
+    {
+     "name": "eSecurity Planet",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTE83UGtmU0Nnenp0a0YwVGdib0lUOGdQOVFwNE5VWDBXRFZRbFk4emVSODQzMjlJVmw5TlJtU2VMaW1VVWxRY1NFeVZfUGdXSENFVkVmYmhHc2RBb250bm56RXZ4azItY2x6X0Uyem1rYURtYUZ1UmtTWjh6czdybGZkVk54enM1WHVxRzktSzNZelk?oc=5",
+     "title": "Apple Patches iPhone Zero-Day as CISA Confirms Exploitation",
+     "date": "2026-12-22T08:00:00Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-22T08:00:00Z"
   },
   {
    "id": "ART-e78ade8df3",
@@ -932,28 +1035,6 @@
    "kev": null,
    "analysis": "rules",
    "last_update": "2026-12-22T01:50:00Z"
-  },
-  {
-   "id": "ART-022a5bd65e",
-   "cves": [],
-   "title": "Apple patches exploited iOS zero-day reported by OpenAI and Citizen Lab",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-21T20:28:56Z",
-   "sources": [
-    {
-     "name": "MLQ.ai",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUmoxdnNfWVEtLWJIcTFUZTRjSWV1UHZPRnNOR1VGelVQdFJ1RjlablpnakR3a1ZvZUd1T0Z2YkQ5MzRpMU55TFpnZlhPdjV1UElsOHEwWmhxUmF1T04yUWRIeVEyWDVOWmx3aEdrRGQtVEd5TFRVcVdtQ1hfY1ctNjR2RnBzc1BILW5GT0hqbUs1Yy1LczFyVFlCdkl4ZTJXSWFKN1J1ZUxkWXJEaC1uSVY1STZMeVVFQ29JbnNMRmdVVXhwN29WZg?oc=5",
-     "title": "Apple patches exploited iOS zero-day reported by OpenAI and Citizen Lab",
-     "date": "2026-12-21T20:28:56Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-21T20:28:56Z"
   },
   {
    "id": "CVE-2026-152070",
@@ -2929,104 +3010,6 @@
   }
  ],
  "analysis_cache": {
-  "https://thehackernews.com/2026/11/weekly-recap-vmware-0-day-java4shell.html": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "⚡ Weekly Recap: VMware 0-Day, Java4Shell, NGINX2Root, Ruby2Shell, and a Whole Lot of Shell Trouble",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-23T22:36:45Z",
-   "date": "2026-11-23T15:10:48Z"
-  },
-  "https://news.google.com/rss/articles/CBMigAFBVV95cUxPT0E2TUFpX0VzcmVZaHd5dF9ydmpGTWtZeVlsamZmQmlXdHRMVXhMMjJXVk4wVVZVVERKdHdEdUdJcUszaE85RVFfZ2dtSFExUHJCRTZ2YVdaZXM3U2NiTVpMYVJOT1hPLUFJZFhXUDk4bUhGVmZmZ3hyR2g5QUVqUA?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "⚡ Weekly Recap: VMware 0-Day, Java4Shell, NGINX2Root, Ruby2Shell, and a Whole Lot of Shell Trouble",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-23T22:36:45Z",
-   "date": "2026-11-23T15:10:00Z"
-  },
-  "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tbmJ6UUVOZFVNMGpVcHhzUGZPcnVoU1lNdzBXVVVxLTlVUXZERWJVV3NWUW9YdUFqUWFJUmJjZEQ4Qlk2TVMxOVNUaXl6UnpRaVRKUmxkWDkxSGFsVm9rUzhUb2F0cUJ0N0Q0SUhJUUNmMDFYWFE?oc=5": {
-   "verdict": "likely",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Cisco Expressway Zero-Day Exploited in the Wild as CISA Sets Monday Patch Deadline",
-   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-23T22:36:45Z",
-   "date": "2026-11-23T18:25:00Z"
-  },
-  "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYnhXMW82WjlSMVZKa3J3b3JnV1dPQmFjRUY5MTVpa1NJUnZLLUlwenVNMl9mcmFtOU9sYWVKYmhDeTEyV2tXbUNuY2NSOFFPMnhibWE4cndCNjJqNlFtUzJjbmFCMjJ1M1V0cWZaVGVISFRpaE01WmlEQ3VMbERFVFBJS3c2TUFzT1hYZUFqYXpoeXNo?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Amazon Says Chinese Hackers Used AI Agents To Find Zero-day Flaw",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-23T22:36:45Z",
-   "date": "2026-11-23T18:52:59Z"
-  },
-  "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZVFlTVRQN0JTcXA2ZUdNVnlCY2hSazZ2VW1ldEJjMVJKUk5QU2pjSmxNSjlLWDF0bXpCRHhHMkpDbVJNVW5nVzF0UlQzaGRBelRJa2lRZjRYRlVhMDFUVUFHZmFOTlJ1YkdSVUVFZ2ZPNndWUTRRWVU1UFhKWkRrN3BlNm8zdnlnM1JKMFVEZFh1T1RnSWpSQkZCeHk1d0ZIUE1oTTB2YTdjUUNPVG5lRTVsZDE?oc=5": {
-   "verdict": "likely",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Amazon: China-linked AI agents exploited medical software zero-day",
-   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-23T22:36:45Z",
-   "date": "2026-11-23T15:44:27Z"
-  },
-  "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTEMyQmdTaHNwaXJCQjA5cmRWNzlhSDdTUFQzLWVrLWNrWGlaSXlhUWhmdkVheXNIVEZFUFpIQ2tvMDZaMjBDb0U4TWJHWDJucW9IY2JtVkQzY1pOYTZwSmtac0RLa294bTBGVFVaV3ZtTnk2Njl5cnYxeUxyMGFLTFFabndLaERKYlFEZ3RIa3JuMk9TcmdNZWpDdXNIcVNjRHliN1VUdndTUzU0?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Weekly Recap: VMware Zero-Day, Java4Shell, NGINX2Root and a Wave of Shell Exploits",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-23T22:36:45Z",
-   "date": "2026-11-23T20:00:01Z"
-  },
-  "https://news.google.com/rss/articles/CBMiO0FVX3lxTFAwM0IxeENnS05IYzZWN2tBRmNvX2JjRGVyNXBlbHFibUtYa2l3Tl8tNi10Wmx3VmtEZ2ZN?oc=5": {
-   "verdict": "rejected",
-   "cves": [
-    "CVE-2026-123890"
-   ],
-   "vendor": "",
-   "product": "",
-   "title": "ARMORY CASTLE Exploits BeyondTrust Zero-Day and BONESAW Tool to Target VMware vCenter (CVE-2026-123890) + Video",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-23T22:36:45Z",
-   "date": "2026-11-23T18:08:36Z"
-  },
-  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPd1Q3MzZhQmd3TFdtcXNTUW1OUmxEcEcwbHJ1ZjVCY05RZ1FScjR6elBON1E1RWdtbDluQkFvUEVDLVU2V1VsRlNZaFRpSmh2bXZmd3gyQjV2Z2tlYTU1RFdKd0d1M1JUOVdTcHh3dE5UTkpWSUdia2VvY3pzMjk4M1l0QjVrNU9xM1djckw2N09hRFh5ODNxYWVibFJteXRmdWRYX2dJMkNXdzTSAasBQVVfeXFMT3dUNzM2YUJnd0xXbXFzU1FtTlJsRHBHMGxydWY1QmNOUWdRUnI0enpQTjdRNUVnbWw5bkJBb1BFQy1VNldVbEZTWWhUaUpodm12Znd4MkI1dmdrZWE1NURXSndHdTNSVDlXU3B4d3ROVE5KVklHYmtlb2N6czI5ODNZdEI1azVPcTNXY3JMNjdPYURYeTgzcWFlYmxSbXl0ZnVkWF9nSTJDV3c0?oc=5": {
-   "verdict": "likely",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "AI agents linked to China exploited Medical Software Zero-Day: Amazon",
-   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-23T22:36:45Z",
-   "date": "2026-11-23T17:54:41Z"
-  },
   "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html": {
    "verdict": "likely",
    "cves": [
@@ -9121,6 +9104,90 @@
    "rv": 4,
    "analyzed_at": "2026-12-23T15:07:35Z",
    "date": "2026-12-23T11:53:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fVWYyQjJ6LVdaSzhNY3pYS3FudUFzVXl1WDlLZk1hNWpMQ1ZjckVYX3JMaVRqS2gyenJFaENxNmM3UUVxb1NGY3lYU1J2ODlrSzB3c3FlZWE1c0hBY3pqWE5UcVc3VjBaeXJJcGdn?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Trellix HX zero-day exploitation",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-23T20:40:04Z",
+   "date": "2026-12-23T16:12:08Z"
+  },
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxQT2s1R3cySU5hUW5GVXJGWVdSdVFWNkZWVm9XYWotN2lVVlNUNU9XTldiZUdEYTIwbWRIY2daUHZ5Y0RqODJqamlQd29YdDJOVGs3NUZIeHBUSEpzUnNnS2ZBazR3QWN0OUt0Z010aHh2VENMRGE2M09SNzlnV3NIcXkwZzE4d0RwNjBNOXJTZlNSamNCeWtlZDBjQW01Y3BCa0JZ?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "CISA orders urgent fix for exploited ServiceNow AI zero-day before Christmas deadline",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-23T20:40:04Z",
+   "date": "2026-12-23T15:35:40Z"
+  },
+  "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVnFJVE1KM0RpRkdWWkhVcUNTUDk0VC14Y0VrN1BsOUJqM3N3RFcxMnc3UE5jYUtjem5hb1BPZF95ZDdNbk5lN0V4NFhrdi1jaWhDWUEwWU1NRllES3RWSDl0ZzlaMjA5dUNmSElhY2JpdUNScGs1dzlmWGdER2VCRlptMlJCSU1pY3d1RU4yc2VPQ1lKdV9WWDZsZE9TZFU?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Apple Releases iOS 27.3.1 to Patch iPhone Zero-Day Vulnerability",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-23T20:40:04Z",
+   "date": "2026-12-23T19:07:29Z"
+  },
+  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kc3VyOXh0ZF9UUGJjV3NpcWRQTXA5STlfbDFCUUpNV2dlRjVvUl9FOUNmTGlrZzdqYnpodm8yRU9Qem4xWUZIZVFKZGY4S2VIOFJnaUlLOXl3RUhYU2N1X09OS0otTzQ?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Trellix HX Zero-Day Attacks Prompt Urgent HX-DMZ Fix",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-23T20:40:04Z",
+   "date": "2026-12-23T19:02:27Z"
+  },
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTE83UGtmU0Nnenp0a0YwVGdib0lUOGdQOVFwNE5VWDBXRFZRbFk4emVSODQzMjlJVmw5TlJtU2VMaW1VVWxRY1NFeVZfUGdXSENFVkVmYmhHc2RBb250bm56RXZ4azItY2x6X0Uyem1rYURtYUZ1UmtTWjh6czdybGZkVk54enM1WHVxRzktSzNZelk?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Apple Patches iPhone Zero-Day as CISA Confirms Exploitation",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-23T20:40:04Z",
+   "date": "2026-12-22T08:00:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRF9ocExvak40N28wWUZ2UGxlbjMyYTJqVmd6UUdRVHowdmZ4LUxxUmlacHRvdEZRX0pQMjg4RVRObWVNN2FtZ3NycXFYQ2k0cjlRejVKcDR2UFJ6Vkg1ZWx3LVAtNHlkaWhHOEdjS2k3d3haWmQ5a0tzTGZ2cUNvT3pycVJ0QnJpQk1tWE44bFA?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "CISA Orders Urgent ServiceNow Zero-Day Patching by December 25",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-23T20:40:04Z",
+   "date": "2026-12-23T18:09:54Z"
+  },
+  "https://news.google.com/rss/articles/CBMid0FVX3lxTFBGM3VQLXlXLTJvUlZxWFE2YXhvMkhDRENPYm1JaGFzcGxsaFBkci1RdnpsSG96OVJfS1NGcll1VGNuaWVsX0prS0N2ODdUT09XWkJuQnl4X3hpQl9mSVNWY3luN3hsRHJxV0NYTS1tSzRrdFpPMmcw?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Scylla Cloud Zero-Day Attack Exposes Data of 11 Customers",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-23T20:40:04Z",
+   "date": "2026-12-23T18:13:36Z"
   }
  }
 }
