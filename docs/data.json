@@ -1,15 +1,59 @@
 {
- "generated_at": "2026-12-24T14:55:53Z",
+ "generated_at": "2026-12-24T20:31:05Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 96,
+  "total": 97,
   "confirmed": 74,
   "likely": 1,
-  "watch": 21
+  "watch": 22
  },
  "items": [
+  {
+   "id": "ART-b570c3e7cd",
+   "cves": [],
+   "title": "Active exploitation of zero-day vulnerabilities in NG/MF servers",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-24T16:42:08Z",
+   "sources": [
+    {
+     "name": "Field Effect",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdTZTbmtWeG05QTBWdGg3U1lnZG92Ykg4a3RRbkJtZE5vdXJhbzRNaW5OWFg0YUdwYnpWUFh2Q0JaNFgxaFZGcVRYNE82dFFfZHoyb19KTnJSOGhEaU5mZWJGQzNrLS1PQmxnUTFhSUpCT2E1UnJmaDN6SWRpa002M1o1Z3Jqb1hYa3dZZVZaenN2Q3hIdE1n?oc=5",
+     "title": "Active exploitation of zero-day vulnerabilities in NG/MF servers",
+     "date": "2026-12-24T16:42:08Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-24T16:42:08Z"
+  },
+  {
+   "id": "ART-0ddcdaf036",
+   "cves": [],
+   "title": "PaperCut Zero-day: no fix until 12/29, what to do",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-24T15:57:32Z",
+   "sources": [
+    {
+     "name": "SecNews.gr",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxRDVQclg5VUVuQUNDREMyQjVLUEt2c1BfT2EtZGE3c0RvRUFFTVJqUlBBNXQzeTdRYUJEQzk0UmJWREZLOEhUT21VRlIwOXlNTXBSdl9uaFJvdDRLQ2p5eFUwV1VaUlJnVEsyN0JlYkt2Nnp6?oc=5",
+     "title": "PaperCut Zero-day: no fix until 12/29, what to do",
+     "date": "2026-12-24T15:57:32Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-24T15:57:32Z"
+  },
   {
    "id": "ART-a6c398fd22",
    "cves": [],
@@ -763,28 +807,6 @@
    "kev": null,
    "analysis": "rules",
    "last_update": "2026-12-22T21:13:23Z"
-  },
-  {
-   "id": "ART-ade8d01ab5",
-   "cves": [],
-   "title": "Apple Releases Emergency iPhone Security Update After Zero-Day Exploited In Attacks",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-22T18:00:03Z",
-   "sources": [
-    {
-     "name": "LinkedIn",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNGh1T3JTWnVLQm8zVkdpWUJKQXR1M01LTktXV2RfanI5YkN1RUdWLVBGSWt5SkxRS1dNc0J2OE01eEkyXzgxdVZQU2FHZWk4azdTcEVtcktpQ29nSklzSWhyVm5WQV9BTE9QY0VXbERtWlJnTUVnMGtBZnNEUjVpRGF4eW5zTlRlemJtSA?oc=5",
-     "title": "Apple Releases Emergency iPhone Security Update After Zero-Day Exploited In Attacks",
-     "date": "2026-12-22T18:00:03Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-22T18:00:03Z"
   },
   {
    "id": "CVE-2026-152070",
@@ -2702,30 +2724,6 @@
   }
  ],
  "analysis_cache": {
-  "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQUhPV21LT2IxSUczWVZaY3hVcjRzdGlObWVTNzZIQmdpbHVPY3V6dlIzQjBtWnZNTmotT2NGWWVrYzNtOVROandVcTJHd2xxaFEzVnZTaXpUMjBPRUVFNzdEck9pWE56ZWU2VUZ2MWg0STV1UHFnSDh5RnFmbDBfODltSFR5eFVwaU83VjRVX2NadmxoRGFKWXQ0LUoxQ1NMWFRvc0ZMbzhIdEFXOGV5ZDNTSUg2ZG56Yjd1Q0ZRb3JjRzhGUUxCRHJNLU9Zdw?oc=5": {
-   "verdict": "likely",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Cairn AI Agents Needed 11 Minutes to Find a MONAI Label Zero-Day, and CISA Has Now Flagged It as Exploited",
-   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-24T18:08:49Z",
-   "date": "2026-11-24T16:10:47Z"
-  },
-  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNHpSQWpzQTR1TlFaaHpYcWlaTkVYeU1yWHBkblBncDdSNG1BaDV5dFZJOXAyZWprcE96SzBLV2U5TEN0bE80dGFyZW45VzhPU3R3dV9Jd0k5bGR0ZS0xalJBMDM4cTJFSERFLW1zMzlES1pJUFBab3ZYeFJ4eDhqeDVFbWNfWWJFOUsw?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Amazon: Hackers’ AI Agents Found a Zero-Day in 11 Minutes",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-24T18:08:49Z",
-   "date": "2026-11-24T17:25:55Z"
-  },
   "https://news.google.com/rss/articles/CBMilgFBVV95cUxPV0NMenkxV0syODJnaXkyVko2VkdEaG9hbDVjZURJUmJaVmppQldxal9xN0hmZHpaRkJtaUVSNk9mU3FyRkhGWloweUVWaXFxemVVSVFMVlZleTJFbDB2Q1Z1TDlMeHBhZ0xFdF9DNi12c3BGX3ZsUkVyTEJNMExQLU53QjVkMEJXcm1TdkdUeTdRTV8yRkE?oc=5": {
    "verdict": "rejected",
    "cves": [],
@@ -8941,6 +8939,90 @@
    "rv": 4,
    "analyzed_at": "2026-12-24T14:55:53Z",
    "date": "2026-12-24T06:32:37Z"
+  },
+  "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-24T20:31:05Z",
+   "date": "2026-12-24T16:02:30Z"
+  },
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdTZTbmtWeG05QTBWdGg3U1lnZG92Ykg4a3RRbkJtZE5vdXJhbzRNaW5OWFg0YUdwYnpWUFh2Q0JaNFgxaFZGcVRYNE82dFFfZHoyb19KTnJSOGhEaU5mZWJGQzNrLS1PQmxnUTFhSUpCT2E1UnJmaDN6SWRpa002M1o1Z3Jqb1hYa3dZZVZaenN2Q3hIdE1n?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Active exploitation of zero-day vulnerabilities in NG/MF servers",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-24T20:31:05Z",
+   "date": "2026-12-24T16:42:08Z"
+  },
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOckt3UFFnd0dQMGpHRktvbEZYczBETE05eHFndXFyMlA3TnFQZ0FIc3FyY2c4QXBxWl9iTzNxX2JVYlEwSzFIRnk4QkhoTDVtM2F0WHdva3dkQVZ0WXN1YmRHRlpzU2VubUowVWVRNHBfNFlPbXFVbTgzRkdpd0tvUkNybkFXcjFncU95NVN6YXR1UHJtMXVBb0FNR0E5ZmRGNlQwenpGR0E?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "PaperCut NG and MF AI-Assisted Zero-Day Exploit Chains Under Targeted Attack: Block Internet Access Now",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-24T20:31:05Z",
+   "date": "2026-12-24T15:03:54Z"
+  },
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVmlaaVZEUUtnQi1ITTlTdFNYNzVBQVVEc2Job0VCVEJObEpVNjNjZDQydHdQTGNKaFFKTWlIZGdNQjd6TUlLRElaWjlubUVtUlozSzBsc19JVENtV2x2WlluNTFlTW5TLVVPQS1TcW1nd2FOZGJXWEo3RW9nMVY5TTJ1R0dRclgwcV82WkNwM093T2ZGaUVHbXJ6MHNQRERkSmZN?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Trellix confirms zero-day attack on HX security appliances, urges immediate patching",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-24T20:31:05Z",
+   "date": "2026-12-24T03:25:40Z"
+  },
+  "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxRDVQclg5VUVuQUNDREMyQjVLUEt2c1BfT2EtZGE3c0RvRUFFTVJqUlBBNXQzeTdRYUJEQzk0UmJWREZLOEhUT21VRlIwOXlNTXBSdl9uaFJvdDRLQ2p5eFUwV1VaUlJnVEsyN0JlYkt2Nnp6?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "PaperCut Zero-day: no fix until 12/29, what to do",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-24T20:31:05Z",
+   "date": "2026-12-24T15:57:32Z"
+  },
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93elp1aHNBZEsybFN4ajY5aF9nNk1Zc1dJWkRSNjdWYXFzOXEwaHBzVVJLNzVFdXhrTV9lZDhEaEYxLWY1Mk1FWG5GVW9MemNTQUppd1ZvSWFERlU?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "North Korea's $6.3 Billion Binance Heist: How One Fake Job Offer, a Zero-Day and Binance's Own AI Emptied the World's La",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-24T20:31:05Z",
+   "date": "2026-12-24T11:08:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaVFzcklwVWhJWmtOT1FURXJDXzFmVWNId08zd21BT3FPM0NkN0NaRG5FaTNZTGJOM3NGclNJaW12ZV92ZjFEanBhcmwwbXlsSTE5ZXRPaDZlTTU4LW1oRlMwNzVhODVSVDNnTms5MzBOWWx0NnJGSFdveGlzVkFHNENsdXlpSzhST0E?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "iOS 27.3.1 security update: reported zero-day fix",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-24T20:31:05Z",
+   "date": "2026-12-24T16:31:34Z"
   }
  }
 }
