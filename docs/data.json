@@ -1,15 +1,37 @@
 {
- "generated_at": "2026-12-23T20:40:04Z",
+ "generated_at": "2026-12-24T00:53:47Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 110,
-  "confirmed": 77,
+  "total": 108,
+  "confirmed": 74,
   "likely": 0,
-  "watch": 33
+  "watch": 34
  },
  "items": [
+  {
+   "id": "ART-89ccbe47a3",
+   "cves": [],
+   "title": "ServiceNow warns of critical AI Platform zero-day exploited in cyberattacks",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-23T21:22:10Z",
+   "sources": [
+    {
+     "name": "Beinsure",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUXBqZ1JORjFlOURGcWhmNTdLc1dabEtVY1lrMHBIVnh3a0NUd3hvczNEeG5WbDhKZjFPZlowbG9HWEsteVRfZGNwUGk3YmhqcThRM3Fndm9LbF9pMFRxVXo0N0k4dC1HZkNaWWVOSFUwY29aVEpmbmVlUmd5SWhpR1A1SzIxZVlGaWxhR3BJSW5oZE85WkJjc2NMUkotUGVJUDluRA?oc=5",
+     "title": "ServiceNow warns of critical AI Platform zero-day exploited in cyberattacks",
+     "date": "2026-12-23T21:22:10Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-23T21:22:10Z"
+  },
   {
    "id": "ART-064b76b95f",
    "cves": [],
@@ -395,7 +417,7 @@
    "last_update": "2026-12-23T09:22:29Z"
   },
   {
-   "id": "ART-fa814b648c",
+   "id": "ART-aef2e8e7ca",
    "cves": [],
    "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
    "vendor": "",
@@ -406,7 +428,7 @@
    "sources": [
     {
      "name": "SecurityWeek",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZlFQTnNQYndMeC02YWdYN3lIMVIwOG8xRFhhbHBPMU1sVW9fdzhGWnVvdVdwTWFFZkhrX0dJS3VJYy1EOWVNYVF0dl9LWHFhNWF2d2ZuV01sYlVtdGZWRy1ra0F1VXhQSnRHVjBmOHRmMlJlcHJKZ2p5Uy1NM2hzNXNvV3BDdTBOVVhVRGNiTkFySWhWem9hTlVEckVuanJxbVdr0gGoAUFVX3lxTE9kWmlRckt2UVNyOV96SHVsUmRUYmcxd3ljODVOb0h5U3pfUElSR1FIQkt2VUNUcTN1Qi1ZczdfRUZIX1FZcU5nUU40b0pHTmlmTVc0REJBMHJtV2IyYlBKN21ZYTJ6Q2ViTXdCWVV2YjREOXROT3BVX2NhcThIUjRwc3RQUkZFQnplOXNRQ1Q1QmxPVDlxVS1YVjdaNnctMHRWOTlRcUVlTw?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZlFQTnNQYndMeC02YWdYN3lIMVIwOG8xRFhhbHBPMU1sVW9fdzhGWnVvdVdwTWFFZkhrX0dJS3VJYy1EOWVNYVF0dl9LWHFhNWF2d2ZuV01sYlVtdGZWRy1ra0F1VXhQSnRHVjBmOHRmMlJlcHJKZ2p5Uy1NM2hzNXNvV3BDdTBOVVhVRGNiTkFySWhWem9hTlVEckVuanJxbVdr?oc=5",
      "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
      "date": "2026-12-23T09:22:29Z",
      "primary": false
@@ -2920,93 +2942,6 @@
    "analysis": "rules",
    "description": "Mitel MiCollab contains an improper neutralization of special elements used in an OS command (OS command injection) vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary system commands.",
    "last_update": "2026-11-25T00:00:00Z"
-  },
-  {
-   "id": "CVE-2026-132224",
-   "cves": [
-    "CVE-2026-132224"
-   ],
-   "title": "Optimizely Web Experimentation External Control of Critical State Data Vulnerability",
-   "vendor": "Optimizely",
-   "product": "Web Experimentation",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-11-24T00:00:00Z",
-   "sources": [
-    {
-     "name": "CISA KEV",
-     "date": "2026-11-24T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132224",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-11-24",
-    "due_date": "2026-11-27",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "",
-   "description": "Optimizely Web Experimentation contains an external control of critical state data vulnerability in its account signup flow that could allow an attacker to impersonate existing customer users and modify Project JavaScript. Successful exploitation can result in attacker-controlled JavaScript being distributed through Optimizely-hosted assets and executed in browsers visiting affected customer websites.",
-   "last_update": "2026-11-24T00:00:00Z"
-  },
-  {
-   "id": "CVE-2026-131914",
-   "cves": [
-    "CVE-2026-131914"
-   ],
-   "title": "Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability",
-   "vendor": "Idunno",
-   "product": "AntiCsrf",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-11-24T00:00:00Z",
-   "sources": [
-    {
-     "name": "CISA KEV",
-     "date": "2026-11-24T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131914",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-11-24",
-    "due_date": "2026-11-27",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "",
-   "description": "Idunno AntiCsrf contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via object injection. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users are advised to discontinue use and/or transition to a supported version.",
-   "last_update": "2026-11-24T00:00:00Z"
-  },
-  {
-   "id": "CVE-2026-132165",
-   "cves": [
-    "CVE-2026-132165"
-   ],
-   "title": "Drupal Core Remote Code Execution Vulnerability",
-   "vendor": "Drupal",
-   "product": "Core",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-11-24T00:00:00Z",
-   "sources": [
-    {
-     "name": "CISA KEV",
-     "date": "2026-11-24T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-11-24",
-    "due_date": "2026-11-27",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "rules",
-   "description": "Drupal Core contains a not failing securely vulnerability that could allow an unauthenticated attacker to take over an existing site or execute arbitrary code via the Drupal installer. Under specific conditions, the attacker can use install.php to attempt to reinstall Drupal on the site.",
-   "last_update": "2026-11-24T00:00:00Z"
   }
  ],
  "analysis_cache": {
@@ -9188,6 +9123,42 @@
    "rv": 4,
    "analyzed_at": "2026-12-23T20:40:04Z",
    "date": "2026-12-23T18:13:36Z"
+  },
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUXBqZ1JORjFlOURGcWhmNTdLc1dabEtVY1lrMHBIVnh3a0NUd3hvczNEeG5WbDhKZjFPZlowbG9HWEsteVRfZGNwUGk3YmhqcThRM3Fndm9LbF9pMFRxVXo0N0k4dC1HZkNaWWVOSFUwY29aVEpmbmVlUmd5SWhpR1A1SzIxZVlGaWxhR3BJSW5oZE85WkJjc2NMUkotUGVJUDluRA?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "ServiceNow warns of critical AI Platform zero-day exploited in cyberattacks",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-24T00:53:47Z",
+   "date": "2026-12-23T21:22:10Z"
+  },
+  "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVHNlQk9VWG5ZTFNEY0lab2RLcnVTSmNNdmMwLVEyRWVCUEN1TzF5X2ZfUmZjUXI5TmlqaXZ0aXQ2OTFFVmJ3MFRJZFdLbEFhcnh1VWhDWnF2OVBGeEtQcnpBVXFNQXBkVmY2THR1WEllT1djTm9FZXRGUml1bkszMW5nNVo0VzUyVU90V21ESFJMdkFzTjF4bUpMZmoxQ3JyZ1NwcmJnM2lVaGZtYnhXMTYxYlZVTDJKYkhsXzVJZDZwaktucmRqMVYzRGNhOUVtQlpGNzdOcWNzYlJRcmtES9IBsAFBVV95cUxQdE5rUE95dHdyQ2dzVWd4Zmp4SUkxQTV3cC14ZG5fTTJZNVVkb3RLWlRjTjNickUtMUF2enpGMkYwR0ZSV1NQSDRZRzgzbVJTSUV5N3NpTGRCSGVjNUctdkxqSy1zaDV0bTFxWVpVV2VqVG9vSjltaWlEcEc2Y2tyN29LcHBjc1lzWUJZZjlBWG43R0dZR0RIRFhlb0dobXVyNTlXalE2enY0TFJyY0Zhdw?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "ServiceNow warns of active zero-day exploit in AI Platform",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-24T00:53:47Z",
+   "date": "2026-12-23T23:39:42Z"
+  },
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZlFQTnNQYndMeC02YWdYN3lIMVIwOG8xRFhhbHBPMU1sVW9fdzhGWnVvdVdwTWFFZkhrX0dJS3VJYy1EOWVNYVF0dl9LWHFhNWF2d2ZuV01sYlVtdGZWRy1ra0F1VXhQSnRHVjBmOHRmMlJlcHJKZ2p5Uy1NM2hzNXNvV3BDdTBOVVhVRGNiTkFySWhWem9hTlVEckVuanJxbVdr?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-24T00:53:47Z",
+   "date": "2026-12-23T09:22:29Z"
   }
  }
 }
