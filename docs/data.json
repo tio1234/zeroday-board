@@ -1,15 +1,51 @@
 {
- "generated_at": "2026-12-24T00:53:47Z",
+ "generated_at": "2026-12-24T07:10:39Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 108,
+  "total": 105,
   "confirmed": 74,
   "likely": 0,
-  "watch": 34
+  "watch": 31
  },
  "items": [
+  {
+   "id": "CVE-2026-156441",
+   "cves": [
+    "CVE-2026-156441"
+   ],
+   "title": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+   "vendor": "Quantum",
+   "product": "CatDV",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-23T00:00:00Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+     "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+     "date": "2026-12-24T05:48:28Z",
+     "primary": false
+    },
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-23T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-23",
+    "due_date": "2026-12-26",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "rules",
+   "description": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
+   "last_update": "2026-12-24T05:48:28Z"
+  },
   {
    "id": "ART-89ccbe47a3",
    "cves": [],
@@ -31,6 +67,28 @@
    "kev": null,
    "analysis": "rules",
    "last_update": "2026-12-23T21:22:10Z"
+  },
+  {
+   "id": "ART-e78ade8df3",
+   "cves": [],
+   "title": "Apple Warns of iPhone Zero-Day Vulnerability Exploited in Sophisticated Cyberattacks",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-22T05:30:58Z",
+   "sources": [
+    {
+     "name": "GBHackers News",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yNFJGM2pSbWxiS1JvUU5fMjN0TUFCY0Z1MWVqTnpYaGwzRVFVakFXTkJIU2JkRlZEdFU5YnJIU2puMkRxTU1hUnpGU0NZTUN1VTRhbUZtQ2ZXR0E0TmdXS2ZpT0N2RWZ6OHBzUFQzVTdLM1pTUHfSAXtBVV95cUxNcGlpbnptYW5qaXFUUVhVVVJTZ1ZqYkVQN1RzVDd2d0dqbk1rOTBUNmxtNE9iWDB0anlxWXlHcXhNLS1VM3dEN0tLS0w1REFpWmhGdzhUWXJVVllqX2xjdmY0bE0wd2ZIS00wRTBITUU2SFpxeXoxLWVJREE?oc=5",
+     "title": "Apple Warns of iPhone Zero-Day Vulnerability Exploited in Sophisticated Cyberattacks",
+     "date": "2026-12-23T16:31:34Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-23T16:31:34Z"
   },
   {
    "id": "ART-064b76b95f",
@@ -417,7 +475,7 @@
    "last_update": "2026-12-23T09:22:29Z"
   },
   {
-   "id": "ART-aef2e8e7ca",
+   "id": "ART-fa814b648c",
    "cves": [],
    "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
    "vendor": "",
@@ -428,7 +486,7 @@
    "sources": [
     {
      "name": "SecurityWeek",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZlFQTnNQYndMeC02YWdYN3lIMVIwOG8xRFhhbHBPMU1sVW9fdzhGWnVvdVdwTWFFZkhrX0dJS3VJYy1EOWVNYVF0dl9LWHFhNWF2d2ZuV01sYlVtdGZWRy1ra0F1VXhQSnRHVjBmOHRmMlJlcHJKZ2p5Uy1NM2hzNXNvV3BDdTBOVVhVRGNiTkFySWhWem9hTlVEckVuanJxbVdr?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZlFQTnNQYndMeC02YWdYN3lIMVIwOG8xRFhhbHBPMU1sVW9fdzhGWnVvdVdwTWFFZkhrX0dJS3VJYy1EOWVNYVF0dl9LWHFhNWF2d2ZuV01sYlVtdGZWRy1ra0F1VXhQSnRHVjBmOHRmMlJlcHJKZ2p5Uy1NM2hzNXNvV3BDdTBOVVhVRGNiTkFySWhWem9hTlVEckVuanJxbVdr0gGoAUFVX3lxTE9kWmlRckt2UVNyOV96SHVsUmRUYmcxd3ljODVOb0h5U3pfUElSR1FIQkt2VUNUcTN1Qi1ZczdfRUZIX1FZcU5nUU40b0pHTmlmTVc0REJBMHJtV2IyYlBKN21ZYTJ6Q2ViTXdCWVV2YjREOXROT3BVX2NhcThIUjRwc3RQUkZFQnplOXNRQ1Q1QmxPVDlxVS1YVjdaNnctMHRWOTlRcUVlTw?oc=5",
      "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
      "date": "2026-12-23T09:22:29Z",
      "primary": false
@@ -559,35 +617,6 @@
    },
    "analysis": "",
    "description": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
-   "last_update": "2026-12-23T00:00:00Z"
-  },
-  {
-   "id": "CVE-2026-156441",
-   "cves": [
-    "CVE-2026-156441"
-   ],
-   "title": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
-   "vendor": "Quantum",
-   "product": "CatDV",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-12-23T00:00:00Z",
-   "sources": [
-    {
-     "name": "CISA KEV",
-     "date": "2026-12-23T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-12-23",
-    "due_date": "2026-12-26",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "",
-   "description": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
    "last_update": "2026-12-23T00:00:00Z"
   },
   {
@@ -969,94 +998,6 @@
    "kev": null,
    "analysis": "rules",
    "last_update": "2026-12-22T08:00:00Z"
-  },
-  {
-   "id": "ART-e78ade8df3",
-   "cves": [],
-   "title": "Apple Warns of iPhone Zero-Day Vulnerability Exploited in Sophisticated Cyberattacks",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-22T05:30:58Z",
-   "sources": [
-    {
-     "name": "GBHackers News",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yNFJGM2pSbWxiS1JvUU5fMjN0TUFCY0Z1MWVqTnpYaGwzRVFVakFXTkJIU2JkRlZEdFU5YnJIU2puMkRxTU1hUnpGU0NZTUN1VTRhbUZtQ2ZXR0E0TmdXS2ZpT0N2RWZ6OHBzUFQzVTdLM1pTUHfSAXtBVV95cUxNcGlpbnptYW5qaXFUUVhVVVJTZ1ZqYkVQN1RzVDd2d0dqbk1rOTBUNmxtNE9iWDB0anlxWXlHcXhNLS1VM3dEN0tLS0w1REFpWmhGdzhUWXJVVllqX2xjdmY0bE0wd2ZIS00wRTBITUU2SFpxeXoxLWVJREE?oc=5",
-     "title": "Apple Warns of iPhone Zero-Day Vulnerability Exploited in Sophisticated Cyberattacks",
-     "date": "2026-12-22T05:30:58Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-22T05:30:58Z"
-  },
-  {
-   "id": "ART-293f404b07",
-   "cves": [],
-   "title": "Apple Confirms iPhone Zero-Day Has Been Exploited in Targeted Spyware Attacks",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-22T04:08:50Z",
-   "sources": [
-    {
-     "name": "CyberSecurityNews",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QQWVwTGZTZmtEM3ZiM0VGQXdKdnQ3M0hkSWE2a3c2bHBLYUF4ZDNLbjQ0aFdCRGwzM3FvT21LenQ2YVpXTGpIRkN0eW9oXzRHd3ktMWloX1BXd9IBX0FVX3lxTE5XQmQ0eXdPU0pNSnhNSG1QdjhoSUxmdUxWZFpmUHBaLUI3MDVabldhc2YtY2dEU1UwS0ZUWVpDa1pSTzI1cmU2eDJKbHVBaXNIR1dZcVpLWUhhZExicjZF?oc=5",
-     "title": "Apple Confirms iPhone Zero-Day Has Been Exploited in Targeted Spyware Attacks",
-     "date": "2026-12-22T04:08:50Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-22T04:08:50Z"
-  },
-  {
-   "id": "ART-492c425db1",
-   "cves": [],
-   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-22T02:39:00Z",
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1FLW5KQWhmdVAtMW92MXAyUFJyYmxrR25janVacVR1QUJMcG84WEthekxMQ0FpOWRldTN1cmtIM3FiQW13SXN3VHNCT3Rod0JXak9jeTB2N1ppVDhvVlhkVml1OXJqRUNJS0I5a1NOaHJleGYxRk0w?oc=5",
-     "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-     "date": "2026-12-22T02:39:00Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-22T02:39:00Z"
-  },
-  {
-   "id": "ART-de200a21e4",
-   "cves": [],
-   "title": "Apple Releases 16 Security Updates, Fixing Zero-Day Exploited in Targeted Attacks",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-22T01:50:00Z",
-   "sources": [
-    {
-     "name": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQLXV4ZURaZlF5SEM1NENBb29DTmxOdHNFQkwzc2daUklQTWpsRG9hcFpodTZXYkZCZWo3OTN0NXUyUWR4LWlQUHBfVEVCdUNOb0dYT1EwZ2FRMjhKY0Rmd1lOdktieUFfLUE4dFhLeVZFMjdOdW9jZWEwdG9Va25nTHpzNG1qMjR0QVVFenNNSUJOZUFvXzRNUExob1RIb0JQTjR6ZDZPVXAtU3dnTEZxSFZBaldtR2p4VXA0WlI3a3diRGtjZmlROVdoN3J2aGlVdFY5RE1GcFNRa00?oc=5",
-     "title": "Apple Releases 16 Security Updates, Fixing Zero-Day Exploited in Targeted Attacks",
-     "date": "2026-12-22T01:50:00Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-22T01:50:00Z"
   },
   {
    "id": "CVE-2026-152070",
@@ -2959,20 +2900,6 @@
    "analyzed_at": "2026-11-24T18:08:49Z",
    "date": "2026-11-24T13:28:26Z"
   },
-  "https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html": {
-   "verdict": "likely",
-   "cves": [
-    "CVE-2026-134624"
-   ],
-   "vendor": "",
-   "product": "",
-   "title": "Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day",
-   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-24T18:08:49Z",
-   "date": "2026-11-24T06:02:45Z"
-  },
   "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbEl5b3ZJMXBEYm5sS0J6cWR4WUhtUnYzaXV1emJQSFFDdERIVTMyVmdPVnpHaV9ubVJDUTVBa3NQOVFlcXBDQjJiWkQyVmJ0X3hxamd1MEFfWC1sZHE4RmVIRy1tUnBMMHBrdXpOMnVoX1JEXzRrVGthRkQtRlI0dFh0VHBSX0t3STlmRFRGbGd2azlMSjlxbnA3Y3lhbWNBWFRwSHN0NjVfbHBPSEVsdWRtNUR5Y1ZtcGJkRHF3?oc=5": {
    "verdict": "likely",
    "cves": [],
@@ -2984,18 +2911,6 @@
    "rv": 4,
    "analyzed_at": "2026-11-24T18:08:49Z",
    "date": "2026-11-24T12:30:05Z"
-  },
-  "https://news.google.com/rss/articles/CBMigwFBVV95cUxPd2x5SEZWQ2k3aWFJaDJYc3NuMDJJWWNXN05fYldzVUpoYWZ4NmZIeWZwVGxKemJZWE9QbTZZdzM1SzU1WVp5OG5xLVhsTWJqRlIwcDdtalJoOG1Ma3NLTWZXU0xsUHVjUjhNSXQ0MFc3TG96V2RRbmJQQzhzOEN3NERJMA?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-24T18:08:49Z",
-   "date": "2026-11-24T06:02:00Z"
   },
   "https://news.google.com/rss/articles/CBMibkFVX3lxTE5BeTE3d2t0S1VHV1lxZ2NoQmw3M0JtUlJoMUo2OTlLVW5kb1ktWVliMGcyZXVLM2ZYQXNXeWpfZ0dfWXlSQmd2YzdwUm1Bd3c1Y2xaMGFBWWMzVmxncVZ5bUV0YzJSeC12S3lvNEV3?oc=5": {
    "verdict": "likely",
@@ -3044,30 +2959,6 @@
    "rv": 4,
    "analyzed_at": "2026-11-24T18:08:49Z",
    "date": "2026-11-24T13:28:00Z"
-  },
-  "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYzVWMWlCQTQ5dnRWUGFVWEI3X2wzTGQ0RHdMMmVPQXlFY1JUQ1pfek11TU5tSEJrQXRwYkpCOHppYzVoX3hscVlxTWlaOWpDTUk2LXBQWWF3akZFVnh5SnA3Yzd3LWl5dTNVUG9acktzR1VBVTJuV3Iwa3U2VVNiYldOcjB1eEJ6THFQSGxRSkFySGNzZmFuS1NXdklpZUc3TW9TWHVneWp4ajQ1TUNDS2pkdktLaWRQaUJpdy05dzM1ZV9laGFN?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Basketball: Broncos' buzzer-beater highlights 4-0 day for locals at Forsyth Central",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-24T18:08:49Z",
-   "date": "2026-11-24T05:49:57Z"
-  },
-  "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Obl9meEFrRHdvTWxqWFVyS3piTVFybVRmU01qOVhvbHBMZk5QUTEzaXNheUtSajFvN040R0FzX2hJV0ZMTDROTGRiRU9EcFp5NHk5UFdubFZfSnBoQ3lkUm5SNnFacTFXT3BLWnhFdmJ4c0lI0gF6QVVfeXFMTkdFTUZjbXpQQ1JYcGU5THZQQ0JJVTBoWWx1OUdIRFFnajBDc2ZDUUhnVVlNd192NE1QWktPYzBxbTlzUnNBTzZCRFFnc1l2WlBOc0loZ3U1S3hfd3RqYUgyblhsQUpKRjF3blNMWFJ5aFNDUHY1SzRFMkE?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Critical Cisco Expressway RCE Vulnerability Exploited in the Wild to Execute Commands as Root",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-24T18:08:49Z",
-   "date": "2026-11-24T06:39:34Z"
   },
   "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZ0cwTmFBazBrU2VjX0lDdTcyUFRYUTNtZU1lZ250bnQ1aXdUYWMxbnF6bnBtN2k0bFl4eXBuOWtTTGhuMnJjSnRSYlRyRnZGcEkwTEpzcjJTUDVReDFZem9Ca3BBcTU0ZVd1eUkyR1ZjWjhhcF95NU52UkFJZWp0T3NXTWV1X0R5NjBISTV5dGt5QUxhZHhDQXEwWVRjNkpyeDUzcmtpa0VkYm9NaW1lU0dLaHJtZ1JSQXhpMnRVa21MbkNw?oc=5": {
    "verdict": "rejected",
@@ -9159,6 +9050,44 @@
    "rv": 4,
    "analyzed_at": "2026-12-24T00:53:47Z",
    "date": "2026-12-23T09:22:29Z"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html": {
+   "verdict": "likely",
+   "cves": [
+    "CVE-2026-156441"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-24T07:10:39Z",
+   "date": "2026-12-24T05:48:28Z"
+  },
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSDk5TG5mZlNmMVpDQ3UzcFp3b3JlakpzZXVFYTdIRkJKcW5JaTVYblBPa1h6R2twM3JkZW9UMlRqVWZiOU9oUTJvd2lQbndHSWhMQTFZYl9GdmVHT1BvRnZkeUxqU3BpbDN4TC1OUDVyMjlBWEpQVFNyRW9PcTMwVENTU2tsY1RlbXYwQjcyUk1uWUZnZ3hZTm9lRWFJTmhUemR4LVBOSdIBrAFBVV95cUxPa2JpMENseXQtSkpiOHRwYjdGdlBDRllzWTZxY3VDcUhSbFhlS01zNTNfaVBzSDJBTnZ4RVZQX29aQVBhYkt1Q05PSVVqTXJXVHpKOFYyTzktTjA5NlhMYmRDMzBxdjZKLWUxZDdsejJHaTF1YjJtWUs1Z3VXcTVhRF9qUWNxbDlqdy1TdXUzcVI3ZW1SYTV3OEllbVBocTduZVl2czBxZGRmQ20z?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Apple patches zero-day flaw in iOS versions before 27.3",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-24T07:10:39Z",
+   "date": "2026-12-24T04:31:22Z"
+  },
+  "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQk4tNk1oNUtVaE4wSWdFdmZKYzJmYl9KZFlYVHJLUWltM0lCNzNqOWNic2Q1cWtLeldyTEZBRjhaU1J5LURaNGxXOE5CSFR6a1dHX1JjYWpsc0pTdGFnT1B6RFliUkl5aDNORUducC0xVXMxbUZLQU1vU2pWZjJ0b2k5UTJBNlJzaFVocXFPejBLbUhtVk1ZaUxpWTJBQk91SGR1RmoxLUx5NFFvQnBJWXFuMVF5cDA3SXhteGhqMWFWU2l3VlplQkcxV0NIbWVwUDJZ?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "King Final Advance Booking Report Worldwide Daywise Box Office Collection Prediction (0 Day to Go)",
+   "reason": "Judul menandakan iklan/panduan, bukan temuan baru.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-24T07:10:39Z",
+   "date": "2026-12-24T01:14:02Z"
   }
  }
 }
