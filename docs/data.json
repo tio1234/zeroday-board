@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-25T00:44:43Z",
+ "generated_at": "2026-12-25T07:05:54Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 88,
+  "total": 87,
   "confirmed": 64,
   "likely": 1,
-  "watch": 23
+  "watch": 22
  },
  "items": [
   {
@@ -253,6 +253,28 @@
    "last_update": "2026-12-24T08:26:39Z"
   },
   {
+   "id": "ART-1e4adce89a",
+   "cves": [],
+   "title": "CISA flags active exploitation of Quantum CatDV zero-days",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-24T06:59:40Z",
+   "sources": [
+    {
+     "name": "Daily Beirut",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSHFFdHd4aWwtRGVleVU1VHZYdzAzNkJhUDhvaVRRcXFibjE4UmJ0ek5XZ1BlaTFhUXoteWYwdFNEaDNDX1l5Uzl5U3o5VXQ1RDRCM3JldnZpNTV5eUFOckJCenlkZlloNnFHUzQwZXhXcFFEMXN1dXg3SXE0ZzVtcFFaZkdTaHhFUi05ZDhrS2ItWnZ5SGtHMUxiWkl5U1ZMMi1aaHJLNVE?oc=5",
+     "title": "CISA flags active exploitation of Quantum CatDV zero-days",
+     "date": "2026-12-24T06:59:40Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-24T06:59:40Z"
+  },
+  {
    "id": "ART-89ccbe47a3",
    "cves": [],
    "title": "ServiceNow warns of critical AI Platform zero-day exploited in cyberattacks",
@@ -273,28 +295,6 @@
    "kev": null,
    "analysis": "rules",
    "last_update": "2026-12-23T21:22:10Z"
-  },
-  {
-   "id": "ART-e78ade8df3",
-   "cves": [],
-   "title": "Apple Warns of iPhone Zero-Day Vulnerability Exploited in Sophisticated Cyberattacks",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-22T05:30:58Z",
-   "sources": [
-    {
-     "name": "GBHackers News",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yNFJGM2pSbWxiS1JvUU5fMjN0TUFCY0Z1MWVqTnpYaGwzRVFVakFXTkJIU2JkRlZEdFU5YnJIU2puMkRxTU1hUnpGU0NZTUN1VTRhbUZtQ2ZXR0E0TmdXS2ZpT0N2RWZ6OHBzUFQzVTdLM1pTUHfSAXtBVV95cUxNcGlpbnptYW5qaXFUUVhVVVJTZ1ZqYkVQN1RzVDd2d0dqbk1rOTBUNmxtNE9iWDB0anlxWXlHcXhNLS1VM3dEN0tLS0w1REFpWmhGdzhUWXJVVllqX2xjdmY0bE0wd2ZIS00wRTBITUU2SFpxeXoxLWVJREE?oc=5",
-     "title": "Apple Warns of iPhone Zero-Day Vulnerability Exploited in Sophisticated Cyberattacks",
-     "date": "2026-12-23T16:31:34Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-23T16:31:34Z"
   },
   {
    "id": "ART-064b76b95f",
@@ -701,28 +701,6 @@
    "kev": null,
    "analysis": "rules",
    "last_update": "2026-12-23T09:22:29Z"
-  },
-  {
-   "id": "ART-b078ae4822",
-   "cves": [],
-   "title": "Trellix HX: Zero-day exploited – 3 critical bugs",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-23T06:53:59Z",
-   "sources": [
-    {
-     "name": "SecNews.gr",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sR3dZZlVzaGNPMGdSandSbmsza2lEQWtYRTlvZjctZHBVQlE0bi1mRU5pbFBFejhQQ1lHSVVPTE9oOEJsM0x0bGpiOWZ5a2lqdlJnem50bnpPcFJEYzJ1eUV5YVpFdVJucnVfaVlOWjk?oc=5",
-     "title": "Trellix HX: Zero-day exploited – 3 critical bugs",
-     "date": "2026-12-23T06:53:59Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-23T06:53:59Z"
   },
   {
    "id": "CVE-2026-107105",
@@ -2470,18 +2448,6 @@
    "analyzed_at": "2026-11-25T11:39:39Z",
    "date": "2026-11-25T10:10:20Z"
   },
-  "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVU5BcHpLd1dlVjB0cS1lMHBPMkJOQXNiYVpHMS1MTjl5LVRoQWcwTEVHWjJ6akFic2JpaWMwTllOUkF1Zk05Y1JPT1JBaG9HeVI5MmJaaFVhS0ZDQTNqSkRDeDIwRDdTZGJMdjhqZ2tVWndiSmJISjBwOFQwbm1tSHA5a09VNldibmlXaXVBUnFYc3Y1bF9pNThQSGc4T0wtSHFZaU01SDBqbmVFVUxKTUl3?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "FastUnlock: the zero day that unlocks BitLocker on Windows 11 with physical access",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-25T11:39:39Z",
-   "date": "2026-11-25T02:02:28Z"
-  },
   "https://news.google.com/rss/articles/CBMib0FVX3lxTE52Y2tIdnh4Q1JIdWZZREh6Wi1KY0J3RVVsN2xWdU5OOVV5c1VFUTV2SWpwLWlKZ1M4Sjcwd2dfNHZteDhXSGRkWWhQYzlxNl9vWkRKYk5tMmVBajFCR3A4TUxnRmljd3ZnR3FiSk5uUdIBdEFVX3lxTE4xeEhjUmxjS2hDcl92a3dweUl1RVNzQWJMS1ozYlcxaGt0NmxyNlRsUTJQejBCTWRPWjk5WEc1MDhvd2owQ2ZWeHBMTjJ5TFEyc1FycHA5OEltSy1qdFNwR1NBRHZudWt6MVBkZnBoN1hvT2tV?oc=5": {
    "verdict": "rejected",
    "cves": [],
@@ -2505,18 +2471,6 @@
    "rv": 4,
    "analyzed_at": "2026-11-25T20:40:34Z",
    "date": "2026-11-25T13:03:03Z"
-  },
-  "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQW5veDhpTkFncHBkd1VBdHdEZWw1UnIzTDZvSlFDaTBzX3E1ZXdEUk1mdkNSWW1DcVE5T0pmSkNackxfUzREY1dpUC1CQVlwTWFieHViRmx5TEZWU09vOU16RkJBelFpZ2FDN0VnSERScFlTR2hrS3dsMEJWNHFQZllRcUNoS05OYzZzVk9TTGY3TURpd2dyNXN6RWRJYThvejdJY1VnQVNXbWNhQ0l0T2pXMTlxSEptd1lqYkoxOWNxN0tU0gHAAUFVX3lxTFBYUHFXellMYmMtS1FXbS1XazYyLVJ1SFF6SklGRUk3elNaU09EQ0RBaTJfc2FYaTFCNFctd1dXQjlCc2lTZDNXbVVHajdPcGZzZjhQWWJkUW5FT2VuOVdYTDBzVk10MkV2LWQ4OExJcGc2SllFRy1lSGhxd3BRb3N6X1dBZkJJaVhOVlJrR2lPT1Y1TGtVVmx6cHdVWDZHR0MwNkhaWXdTLXJWX3V0aDRHZXh0dUF6azZvMC1fZWNkOQ?oc=5": {
-   "verdict": "likely",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Amazon reports AI agents exploited zero-day vulnerability autonomously",
-   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-25T20:40:34Z",
-   "date": "2026-11-25T00:45:58Z"
   },
   "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aSWlJZjN4NXhpN3NlaVVNZnBwSFYtRnh0bUptSmVKcnBGV2ZlMVYwZFVIZzZwdHdMR1UwdUF2U2NfOGY3SWE5Zi1ibjJFLXlTMEtZWnRiOGs1R3Yya2RFejZYV0RndnN6ZkZLU0ZFSUw0bnVXQmQ3bW5hY3o0UzDSAYQBQVVfeXFMTWREQ3h0d0hDM21Sc1RPOHJ2ODY1dlpqV0pYbXd4eUc3RXZQdkxpdHVzUGRURHpFVXdUQzZEUF9PM0NLbnFjR3lYVThGczhXUU9UVjBZRUs4R0JxMkpIb0dUY3ljOWNqcTZlMjROWnFoek41ejM1OVI5OUJVSGUyWldqdU1U?oc=5": {
    "verdict": "rejected",
@@ -8767,6 +8721,66 @@
    "rv": 4,
    "analyzed_at": "2026-12-25T00:44:43Z",
    "date": "2026-12-24T20:44:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVE5fSkdGYk5hdngxbm1DeDFjZmdfbjY4cXN1dldFVU5ncG1kcFRKZUJjbjZ4azFlWXFrbG5qOXNCQU1wQmhPRkhXUGR4WVNkaGdacHg1VjhmeVdyMi1VVzVIeFN5d0xkN0M3eFdLMGkzSUM1cTAtNDRHa3I4VG0tU2tjdXdOZW40WTdMZVFpcU9PX2JqSG9TQzVXanJGS2p3dS15MzZNTUJnaTBRNG9qVg?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-25T07:05:54Z",
+   "date": "2026-12-25T06:08:10Z"
+  },
+  "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb0owODMzZ056d041N0NRdXB3TDRqWFpvbFFBcDV3cHJhLVM3YjI2V05nZ085cTA2V2hhdWptTkJXU1djUGFfYlRwbHlOR240WlhDSU9GTXRubWxuUFE3TnpWRFJhWEFCTi1WNW5xR1ZoVF95MFcxVWpnNmVSSV9KWnNyLV9pUDFOeThhZGxzdzdJZW93cFhDc3h4Y0lsVDVKQVZiSGtiWjNGZUVsZUc3U29oeFd4VUowQ3Jud19WRHJydEnSAcMBQVVfeXFMT29KMDgzM2dOendONTdDUXVwd0w0alhab2xRQXA1d3ByYS1TN2IyNldOZ2dPOXEwNldoYXVqbU5CV1NXY1BhX2JUcGx5TkduNFpYQ0lPRk10bm1sblBRN056VkRSYVhBQk4tVjVucUdWaFRfeTBXMVVqZzZlUklfSlpzci1faVAxTnk4YWRsc3c3SWVvd3BYQ3N4eGNJbFQ1SkFWYkhrYlozRmVFbGVHN1NvaHhXeFVKMENybndfVkRycnRJ?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "PaperCut warns of AI-driven zero-day attacks targeting NG and MF servers",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-25T07:05:54Z",
+   "date": "2026-12-25T01:20:21Z"
+  },
+  "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSGZ5ZEdnRlhNVS1pbldKV3RMQjBNTEJOYTk0dk55UUNKZEZyekdrSHFEaWl3YUdyN01qOUoxXy01NWVMT1hJTkFCRkx2T1hhaUY3eG14dmw1UWtNN1hvNGlMTTZnV0tzQkV6RjNGM2pSRVBWbXRyZ0VtZ19Rdm1xRA?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "ServiceNow Sandbox Exit Zero-Day",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-25T07:05:54Z",
+   "date": "2026-12-23T22:53:52Z"
+  },
+  "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTzlpTTNRR0VtZS04bW9uazJ5VEkzY1lHeE1kUzhMeDV1UzZjWUxURHdpd0VEb2dUcHFCWlRfM3lRR3lOd01sRTlDRFdJZHhHNmZMSjRrQnd4QUdWODVVNUtyOGJqN29GalVCTHRiVUF1NE5JMEt4Mm5KaHdEUWY4RXlJZ2dOSGFXRlRuZlNJY29ZZmdLWXhaSdIBmAFBVV95cUxQTzlpTTNRR0VtZS04bW9uazJ5VEkzY1lHeE1kUzhMeDV1UzZjWUxURHdpd0VEb2dUcHFCWlRfM3lRR3lOd01sRTlDRFdJZHhHNmZMSjRrQnd4QUdWODVVNUtyOGJqN29GalVCTHRiVUF1NE5JMEt4Mm5KaHdEUWY4RXlJZ2dOSGFXRlRuZlNJY29ZZmdLWXhaSQ?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-25T07:05:54Z",
+   "date": "2026-12-23T07:08:18Z"
+  },
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSHFFdHd4aWwtRGVleVU1VHZYdzAzNkJhUDhvaVRRcXFibjE4UmJ0ek5XZ1BlaTFhUXoteWYwdFNEaDNDX1l5Uzl5U3o5VXQ1RDRCM3JldnZpNTV5eUFOckJCenlkZlloNnFHUzQwZXhXcFFEMXN1dXg3SXE0ZzVtcFFaZkdTaHhFUi05ZDhrS2ItWnZ5SGtHMUxiWkl5U1ZMMi1aaHJLNVE?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "CISA flags active exploitation of Quantum CatDV zero-days",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-25T07:05:54Z",
+   "date": "2026-12-24T06:59:40Z"
   }
  }
 }
