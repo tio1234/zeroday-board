@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-25T14:44:11Z",
+ "generated_at": "2026-12-25T20:16:10Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 79,
+  "total": 77,
   "confirmed": 64,
   "likely": 0,
-  "watch": 15
+  "watch": 13
  },
  "items": [
   {
@@ -288,50 +288,6 @@
    "kev": null,
    "analysis": "rules",
    "last_update": "2026-12-23T21:22:10Z"
-  },
-  {
-   "id": "ART-064b76b95f",
-   "cves": [],
-   "title": "Trellix HX zero-day exploitation",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-23T16:12:08Z",
-   "sources": [
-    {
-     "name": "Field Effect",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fVWYyQjJ6LVdaSzhNY3pYS3FudUFzVXl1WDlLZk1hNWpMQ1ZjckVYX3JMaVRqS2gyenJFaENxNmM3UUVxb1NGY3lYU1J2ODlrSzB3c3FlZWE1c0hBY3pqWE5UcVc3VjBaeXJJcGdn?oc=5",
-     "title": "Trellix HX zero-day exploitation",
-     "date": "2026-12-23T16:12:08Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-23T16:12:08Z"
-  },
-  {
-   "id": "ART-94012436eb",
-   "cves": [],
-   "title": "CISA orders urgent fix for exploited ServiceNow AI zero-day before Christmas deadline",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-23T15:35:40Z",
-   "sources": [
-    {
-     "name": "CEO Economy",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQT2s1R3cySU5hUW5GVXJGWVdSdVFWNkZWVm9XYWotN2lVVlNUNU9XTldiZUdEYTIwbWRIY2daUHZ5Y0RqODJqamlQd29YdDJOVGs3NUZIeHBUSEpzUnNnS2ZBazR3QWN0OUt0Z010aHh2VENMRGE2M09SNzlnV3NIcXkwZzE4d0RwNjBNOXJTZlNSamNCeWtlZDBjQW01Y3BCa0JZ?oc=5",
-     "title": "CISA orders urgent fix for exploited ServiceNow AI zero-day before Christmas deadline",
-     "date": "2026-12-23T15:35:40Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-23T15:35:40Z"
   },
   {
    "id": "CVE-2026-138442",
@@ -2240,18 +2196,6 @@
   }
  ],
  "analysis_cache": {
-  "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOG9ldXVaZE5FX1VEZG1Kakg1eVViTGI0dUlaSmZYTnZ3VWZVWUhPaGdJbHhSTUhkbzlWMmZCWjE5dmZxeFdsYW5Qai1leUphb2lXV3RTZGRud1YxcDdJU1ExZ0hvNFV2aEZUdVhaZHVLamJwenQ3WTRRZ01heVJtNVloMWg5dzN5ZDdqZHVBdHdrV3NDcVpzMnhLYVJSVUZrNms3UEY0ZWRiNjFPT0pGWkVzLWZGcENYdEROMmM2NHh2aU43UEFOb3dIanNjWWFx?oc=5": {
-   "verdict": "likely",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Root Access in 11 Minutes: Amazon Says Chinese AI Hackers Exploited Zero-Day Flaw to Attack University Servers",
-   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-25T20:40:34Z",
-   "date": "2026-11-25T16:26:03Z"
-  },
   "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html": {
    "verdict": "likely",
    "cves": [
@@ -2308,18 +2252,6 @@
    "rv": 4,
    "analyzed_at": "2026-11-26T12:52:06Z",
    "date": "2026-11-26T10:07:11Z"
-  },
-  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMnNLSUNoaGY3aV9BWE1MdEVLZzFCVlBrLXdjNkU1b1FQcF82VnZtQXBaUnpvMkdPYk5lMjFXajV3WktNeUtJakt3VHRFRDFXbnZYMzQ0QXVhZDBncE11NG04WlVXM25UODZrd0lmZnBJWHVWcGpEbWFObTFkX3FzTzRrSW1QUjRiVWQzZS01ekRaa0JzMGZwa3k3SWVQRTFQc2JFeEQ1Wm4xYUlVaEV4ZDVMaEZBbmprM1pF0gHAAUFVX3lxTFBYUHFXellMYmMtS1FXbS1XazYyLVJ1SFF6SklGRUk3elNaU09EQ0RBaTJfc2FYaTFCNFctd1dXQjlCc2lTZDNXbVVHajdPcGZzZjhQWWJkUW5FT2VuOVdYTDBzVk10MkV2LWQ4OExJcGc2SllFRy1lSGhxd3BRb3N6X1dBZkJJaVhOVlJrR2lPT1Y1TGtVVmx6cHdVWDZHR0MwNkhaWXdTLXJWX3V0aDRHZXh0dUF6azZvMC1fZWNkOQ?oc=5": {
-   "verdict": "likely",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Amazon reports AI agents exploited zero-day vulnerability autonomously",
-   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-26T12:52:06Z",
-   "date": "2026-11-25T16:33:18Z"
   },
   "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/": {
    "verdict": "rejected",
@@ -8633,6 +8565,20 @@
    "rv": 4,
    "analyzed_at": "2026-12-25T14:44:11Z",
    "date": "2026-12-25T12:22:12Z"
+  },
+  "https://news.google.com/rss/articles/CBMifEFVX3lxTE9TbFg5aUs3MGdBa3pnZ1QwbTVSbUpwODdFazVYSU9NaEo5aEFqaFJYV2ljT3AyZWJyTVFEUE5sYi0wY1o4YlJWZHpqSHZVekxVQVV2SGZ6enl6SEw4Sl9sdHFPaUljcmUwUFlsMkxMTWE3U0NLRkwwb3RzWjnSAXxBVV95cUxPU2xYOWlLNzBnQWt6Z2dUMG01Um1KcDg3RWs1WElPTWhKOWhBamhSWFdpY09wMmVick1RRFBObGItMGNaOGJSVmR6akh2VXpMVUFVdkhmenp5ekhMOEpfbHRxT2lJY3JlMFBZbDJMTE1hN1NDS0ZMMG90c1o5?oc=5": {
+   "verdict": "rejected",
+   "cves": [
+    "CVE-2026-50656"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "CVE-2026-50656 RoguePlanet Zero-Day Hits Windows Defender",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-25T20:16:10Z",
+   "date": "2026-12-24T06:46:52Z"
   }
  }
 }
