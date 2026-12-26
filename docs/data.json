@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-25T20:16:10Z",
+ "generated_at": "2026-12-26T00:16:20Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 77,
+  "total": 76,
   "confirmed": 64,
   "likely": 0,
-  "watch": 13
+  "watch": 12
  },
  "items": [
   {
@@ -266,28 +266,6 @@
    "kev": null,
    "analysis": "rules",
    "last_update": "2026-12-24T06:59:40Z"
-  },
-  {
-   "id": "ART-89ccbe47a3",
-   "cves": [],
-   "title": "ServiceNow warns of critical AI Platform zero-day exploited in cyberattacks",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-23T21:22:10Z",
-   "sources": [
-    {
-     "name": "Beinsure",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUXBqZ1JORjFlOURGcWhmNTdLc1dabEtVY1lrMHBIVnh3a0NUd3hvczNEeG5WbDhKZjFPZlowbG9HWEsteVRfZGNwUGk3YmhqcThRM3Fndm9LbF9pMFRxVXo0N0k4dC1HZkNaWWVOSFUwY29aVEpmbmVlUmd5SWhpR1A1SzIxZVlGaWxhR3BJSW5oZE85WkJjc2NMUkotUGVJUDluRA?oc=5",
-     "title": "ServiceNow warns of critical AI Platform zero-day exploited in cyberattacks",
-     "date": "2026-12-23T21:22:10Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-23T21:22:10Z"
   },
   {
    "id": "CVE-2026-138442",
