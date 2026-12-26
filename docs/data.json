@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-26T18:17:35Z",
+ "generated_at": "2026-12-26T22:07:34Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 71,
+  "total": 67,
   "confirmed": 62,
   "likely": 0,
-  "watch": 9
+  "watch": 5
  },
  "items": [
   {
@@ -31,94 +31,6 @@
    "kev": null,
    "analysis": "rules",
    "last_update": "2026-12-26T03:58:39Z"
-  },
-  {
-   "id": "ART-3898d024b9",
-   "cves": [],
-   "title": "Apple Patches Exploited iOS MobileBackup Zero-Day in 27.3.1",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-24T21:26:38Z",
-   "sources": [
-    {
-     "name": "AI Weekly",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdmxTQmdvT1o1alJERlNKWkhYazg5d2FPMDJZYjR2cmMxR2h3ek5CRGstNG96S2RUMXc4ZEdRYUlWVFR3UnJlN2ZXeEFsZ2Q3UFlDZkY2dUQ4R2d4V1MxaDJEWXZZTkNVaVQ5VDNJOFRBWnVWeVZEZWhLVGtfblpOMi1zaFp5S1lIQ19jNw?oc=5",
-     "title": "Apple Patches Exploited iOS MobileBackup Zero-Day in 27.3.1",
-     "date": "2026-12-24T21:26:38Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-24T21:26:38Z"
-  },
-  {
-   "id": "ART-700f8a8f5e",
-   "cves": [],
-   "title": "Apple Fixes Exploited Zero-Day Flaw in iPhone and iPad Backup System",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-24T20:48:32Z",
-   "sources": [
-    {
-     "name": "gadget.qoo10.co.id",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPY1FET1l3NFgxb0JPWXphUU5MV3VBNVhXUjVwTy1fVTh3N21OcXppc3BLZVc0WHE1Zk1ZRXRFRll1Q1VDa1BUeUJfQ0lGSGtjT1ZFS3FQYVRiejRaYlRzd0VDQ1BHLXVQTHJDTWxaMVU5MkpaMzZSMmpaOWFhMDB4MkJPaWx3ZEprVHd5QVR6MW9GOExa?oc=5",
-     "title": "Apple Fixes Exploited Zero-Day Flaw in iPhone and iPad Backup System",
-     "date": "2026-12-24T20:48:32Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-24T20:48:32Z"
-  },
-  {
-   "id": "ART-2a9aa60286",
-   "cves": [],
-   "title": "Apple Releases Fix for iPhone Zero Day Exploited in Targeted Attacks",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-24T20:48:30Z",
-   "sources": [
-    {
-     "name": "gadget.qoo10.co.id",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObkdFYlFRWjlZVjlPcTZFaUpfc211ZWVaN2RSTjZjanhycDcwRk05VzlRcWFnbkVwQWNhV01wbGtuNHZxMl80RV9fRlUtb0NfRVNRdEFVbi1VLXBuaWRtVVdhbWN1UGlTX0ZkNVRNbkEzaVZwa2cwNVU4M3R5bWNOVmF4UGx2dw?oc=5",
-     "title": "Apple Releases Fix for iPhone Zero Day Exploited in Targeted Attacks",
-     "date": "2026-12-24T20:48:30Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-24T20:48:30Z"
-  },
-  {
-   "id": "ART-789328fdf1",
-   "cves": [],
-   "title": "Apple Patches Zero Day Flaw Exploited in Targeted Attacks",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-24T20:44:00Z",
-   "sources": [
-    {
-     "name": "cwibc.co.id",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1VOVdsN014Z3hhRm9CRUluZ09mbTBsSUNtQ1ZMWUQ2VDNoSVRoYWVNY2k0a1Y5Rm5iUnpOQjJZeG5XMDB3bEpLcElPOVk1QzlER1VCbHJCQm02QzNNajdFeTM0STJobS1u?oc=5",
-     "title": "Apple Patches Zero Day Flaw Exploited in Targeted Attacks",
-     "date": "2026-12-24T20:44:00Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-24T20:44:00Z"
   },
   {
    "id": "ART-a6c398fd22",
@@ -2049,30 +1961,6 @@
   }
  ],
  "analysis_cache": {
-  "https://news.google.com/rss/articles/CBMipwFBVV95cUxORUdOYW5QY1ZMdmJoSHBtUDJsYzU1NDVsc1k3amtReWVpQ2k1NmZiU0YybndwT0VETUtvZWZUMFBPM2NoX1B4ZVN2VUcxNmozYTlYSnpOQVk3MXJVQXhydmFWZnZrUDJiUjlRQmxaRTlqU0NadlRCRWtIQXdyZDZBZG9zd0JmRC1ZaVNSR2ZmTXNaeG5mRTFVam1YM2V4b1VwRmt2MEFad9IBrAFBVV95cUxNZ1dnOXBlbXQtYXM1d1RxdmtxZlFDVkRYamN2TEJHR2ota19ZdGJpQTFTY0QtMEMtSlA2Vmp1c2Q0ZEI2ZzAwQ1NpRkljcm0yVlpOZlFXV2F3dVJDY3hVeDN5T1FiNmJvM3dTZExIblhiY2thWTdySjNzTV9VbklBNTNNUHlnLW5nVVl0QVhROGhZRG55S0VjS2ZBa25uc3U4VFZ3cW9mTnBRbFYt?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Drupal Warns of New Critical Flaw Exploited in the Wild",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-26T22:11:03Z",
-   "date": "2026-11-26T20:37:30Z"
-  },
-  "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSEZVVjBLM1VuTGlkM0lTeVBwVFBOdDZmMnE2V1JTVU9oMk83VTlBbHN1YW1KakRfcVRZV3l4Q1pqQzhZNEdrUko3RXViTmc2YkpueHFNUDBHZnM2QV8yQlVrVUZ4TlNaTjRQc1FrWFZLbGZkT1RKMHNSSUtpRGNLbGVPYm9PbnEtNmF0N3h6aWpYcUxrYkE?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Remus 'Gmail zero-day' is a fake Google Sheets extension, researchers say",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-26T22:11:03Z",
-   "date": "2026-11-26T19:09:18Z"
-  },
   "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html": {
    "verdict": "likely",
    "cves": [],
