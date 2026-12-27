@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T01:29:03Z",
+ "generated_at": "2026-12-27T07:43:10Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
@@ -1874,30 +1874,6 @@
   }
  ],
  "analysis_cache": {
-  "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html": {
-   "verdict": "likely",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-27T14:04:19Z",
-   "date": "2026-11-27T05:48:20Z"
-  },
-  "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOS1VUmpJcEM5SHNNX09PYlZaQWstSGNyQnpEbWt5TXlVcVdkakhyS0p1NjQ5em5PRGpTLUVYVzhsZE5xSWRhMHpYUDZ6UDctcUhtaUl4VENGc01jN09sX29Ta05Cdkw3LXJfVlk4MzVkb3RlUTBuNnJBX0tUMHVOMVpxdV8?oc=5": {
-   "verdict": "likely",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-27T14:04:19Z",
-   "date": "2026-11-27T05:48:00Z"
-  },
   "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR0diMEp5cVl4Q0hXUWx5ZW1sYmNTekVaZHdYa21kaW1oT3pFSWlVTkpNS1EzcTlRazF2cVYzZnRhX2NfMjNsQU9NMFB0ZVEwaHJySF9XTng0X2lsb2R5VEM1QjlFWWlLenplOUxDYlFSLTVONlFQSjFZekZyTWNaeHZVQUpvZXowVFdRZ3hZWTI4QQ?oc=5": {
    "verdict": "likely",
    "cves": [
@@ -1923,30 +1899,6 @@
    "rv": 4,
    "analyzed_at": "2026-11-27T14:04:19Z",
    "date": "2026-11-27T10:04:30Z"
-  },
-  "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8yTENKMGdyUGs0RjZ3QkNEaHlXQ0ZBajRlUHRnVjBJRWpyYjYtRkNEY3hWeFVXcXZRN21MSlBSREJmcWtiRjQxZV96bDl0Yld1RndlLVhEcUZKTlI3NkxwUUdLONIBY0FVX3lxTE8yTENKMGdyUGs0RjZ3QkNEaHlXQ0ZBajRlUHRnVjBJRWpyYjYtRkNEY3hWeFVXcXZRN21MSlBSREJmcWtiRjQxZV96bDl0Yld1RndlLVhEcUZKTlI3NkxwUUdLOA?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Critical Cacti Zero-Day Could Let Hackers Take Over Network Monitoring Servers Without Authentication",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-27T14:04:19Z",
-   "date": "2026-11-27T06:18:51Z"
-  },
-  "https://news.google.com/rss/articles/CBMibEFVX3lxTE1id2NEVWxNX3djTlRoaXZNTW9Ja1owOEpfd09leXl2R0dxVkFDeU9BcG5SMk9ySzNaeW9ObmtXaU9vbHFybmR0N3JCQ3VLZFFmSy1hZEkxUHBpdDUwcl9lZU1yR2RvN291ZC1MZdIBbEFVX3lxTE1id2NEVWxNX3djTlRoaXZNTW9Ja1owOEpfd09leXl2R0dxVkFDeU9BcG5SMk9ySzNaeW9ObmtXaU9vbHFybmR0N3JCQ3VLZFFmSy1hZEkxUHBpdDUwcl9lZU1yR2RvN291ZC1MZQ?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Cacti 4HTTP2ROOT Zero-Day Lets Hackers Execute Commands on Network Monitoring Servers Without Login",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-27T14:04:19Z",
-   "date": "2026-11-27T05:50:29Z"
   },
   "https://news.google.com/rss/articles/CBMid0FVX3lxTE1HM1NQZW80dHZXTEp6NkRRUHF4YVNEaGFNekhIZWpsRFdNbjhXMlM2dkVWQ3RWcGRTck5PcUU5Qkk2S204N2ZCNkc4U2NvRW9oT2kyM2tBOV84MEtKNFFTX0xURG81NFdjNWZZZzM1WEZXaWxSWnZV?oc=5": {
    "verdict": "rejected",
@@ -1995,18 +1947,6 @@
    "rv": 4,
    "analyzed_at": "2026-11-27T22:40:28Z",
    "date": "2026-11-27T17:14:03Z"
-  },
-  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTMTJValFVeHI3Z0FwU1pkcDhYSjBGbUVsWTJiWVpTN0prX1RXZzdpdVcxQ3RQMzd4YzVYd3M4WVI0bk1BZEN3NTdOREZRRjlLTjlXdEVJd3dNODQ1bml6bDFueXhmWmPSAWxBVV95cUxNYndjRFVsTV93Y05UaGl2TU1vSWtaMDhKX3dPZXl5dkdHcVZBQ3lPQXBuUjJPckszWnlvTm5rV2lPb2xxcm5kdDdyQkN1S2RRZkstYWRJMVBwaXQ1MHJfZWVNckdkbzdvdWQtTGU?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Cacti 4HTTP2ROOT Zero-Day Lets Hackers Execute Commands on Network Monitoring Servers Without Login",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-27T22:40:28Z",
-   "date": "2026-11-27T05:48:45Z"
   },
   "https://news.google.com/rss/articles/CBMilgFBVV95cUxPek14cFNTTl84R19HSDFZNWxsQV9TT19yTGJDbmQ5bW10S2NuRFNXSHdYRlprSXJyOVZOWGowSGgwVVBfejVSaDZQalJqQmRJVkxIeDZDWW5VMGUwLWJxXzhhZ3paWkJibFQ2ZFNhbnVDYU9aZENjbmZCTG80c2lPeWNkMEZuZ3laZXZrajhhZmdzX0NBVGc?oc=5": {
    "verdict": "rejected",
@@ -8174,6 +8114,18 @@
    "rv": 4,
    "analyzed_at": "2026-12-26T13:28:10Z",
    "date": "2026-12-24T20:48:30Z"
+  },
+  "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSDNyd2E4ZzEtbWNYOXVHQV9GbXA3ajJIZHZYLTlGY3lJQUZBMFNQWVZrWEVRYzB4OFhCMkJDem5DTjdQM0RlWTJmVy1LelRVclA2NzNqR2RYMXByblhuNTdXUkh6cTRfM3lZMHFiN3Zza21FRXFSSFBLd2tqQS1lT1h4ODh4cUhKZmNVbVBPaVEzZUtx?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "ServiceNow Zero-Day Gave Agencies 3 Days to Patch",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-27T07:43:10Z",
+   "date": "2026-12-27T04:08:44Z"
   }
  }
 }
