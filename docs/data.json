@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-27T14:52:04Z",
+ "generated_at": "2026-12-27T19:29:16Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 64,
+  "total": 65,
   "confirmed": 59,
   "likely": 0,
-  "watch": 5
+  "watch": 6
  },
  "items": [
   {
@@ -31,6 +31,28 @@
    "kev": null,
    "analysis": "rules",
    "last_update": "2026-12-26T03:58:39Z"
+  },
+  {
+   "id": "ART-89ccbe47a3",
+   "cves": [],
+   "title": "ServiceNow warns of critical AI Platform zero-day exploited in cyberattacks",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-25T21:22:10Z",
+   "sources": [
+    {
+     "name": "Beinsure",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUXBqZ1JORjFlOURGcWhmNTdLc1dabEtVY1lrMHBIVnh3a0NUd3hvczNEeG5WbDhKZjFPZlowbG9HWEsteVRfZGNwUGk3YmhqcThRM3Fndm9LbF9pMFRxVXo0N0k4dC1HZkNaWWVOSFUwY29aVEpmbmVlUmd5SWhpR1A1SzIxZVlGaWxhR3BJSW5oZE85WkJjc2NMUkotUGVJUDluRA?oc=5",
+     "title": "ServiceNow warns of critical AI Platform zero-day exploited in cyberattacks",
+     "date": "2026-12-25T21:22:10Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-25T21:22:10Z"
   },
   {
    "id": "ART-a6c398fd22",
@@ -1874,54 +1896,6 @@
   }
  ],
  "analysis_cache": {
-  "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/": {
-   "verdict": "likely",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-27T22:40:28Z",
-   "date": "2026-11-27T17:06:13Z"
-  },
-  "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQWtHUjlpZWZwUmRUUkpmTksxbV93bUFhRTdEeHlMSHBMSFBBWDNfVnRRTE5iX1hUam9IbVdqMWhPWXlvMXp6bkpkVDFWbDlCMkhEdTFMY09JRTBWWTJTd0YxaDg1YU5GNVh4a1djWGxvdUV2aERjN1dicU1ZUVpKVnRJTlZWbkJHelZqUWdaSE1hM0ZWQjI2aEJ4R0JvV2pyLTRiRzlNQkxVal9Rb1ZVbDJzYzNLWDg?oc=5": {
-   "verdict": "likely",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-27T22:40:28Z",
-   "date": "2026-11-27T16:35:09Z"
-  },
-  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORG5HZ3hiRm9pOU4yQTUwNUNtOEV6YWp4UERpN1NmRkpSM1N2Uy1ad1U5eklKUm5nMW15T0FfY2VEN0RoNDA0VnJ3NmR5dUVnSjhvZkVHb3d3aDVMSE5IaUUwbXdmQk5Vb0dDLXNBR1dWLXlOOGZ4RlNsWDFGV0cwM3NYRnRrM1FmOVI0?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Cacti zero-day disclosed with public exploit for unauthenticated command execution",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-27T22:40:28Z",
-   "date": "2026-11-27T17:14:03Z"
-  },
-  "https://news.google.com/rss/articles/CBMilgFBVV95cUxPek14cFNTTl84R19HSDFZNWxsQV9TT19yTGJDbmQ5bW10S2NuRFNXSHdYRlprSXJyOVZOWGowSGgwVVBfejVSaDZQalJqQmRJVkxIeDZDWW5VMGUwLWJxXzhhZ3paWkJibFQ2ZFNhbnVDYU9aZENjbmZCTG80c2lPeWNkMEZuZ3laZXZrajhhZmdzX0NBVGc?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Cacti zero-day 4HTTP2SHELL, public exploit and fixes",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-28T04:19:37Z",
-   "date": "2026-11-27T17:14:12Z"
-  },
   "https://news.google.com/rss/articles/CBMimAFBVV95cUxNd09QRDBJcmEyVGg2YWhDY0xfWXVvZFpUb0V6bjRUX3VsblpLQjlnYWRpUTZHNTdhZlFMcUNSSGdPOFUwWkdlUlktMUxyUkltUjQyRmM0WVRVWlRnd1NnVC1RTTY0UEltZVFxMmx1NkRZcktvYmE3T2F6TVc5T3preEdFVFlpUE1acTZIRzZkdS1JcUlJaXZpWQ?oc=5": {
    "verdict": "likely",
    "cves": [],
@@ -1945,18 +1919,6 @@
    "rv": 4,
    "analyzed_at": "2026-11-28T04:19:37Z",
    "date": "2026-11-28T02:06:44Z"
-  },
-  "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaC1zcGZ4emx3TFVLbjhEUlVyZy1rSjloLUVRVk1VRkJOdXpJTms1ZmJ4NDRBcFdOdV9YSl9XUlpCMzdsZUh6X08xQ013M1FfWExjSWhteTd3T2Qzc1lPTEpqd2txUEJUUnY5dm5SY1hzOTRRUWdTQU0yVVNEQTBqaEhMZk5wd0MtUnNyUXJUSjM3VXBHZWc?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Cacti zero-day 4HTTP2SHELL, exploit publik dan solusinya",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-28T04:19:37Z",
-   "date": "2026-11-27T17:14:12Z"
   },
   "https://news.google.com/rss/articles/CBMigAFBVV95cUxPM3pkVXpZbEdSM0FydVRCOUNrY0ZLeUZBeGlVaHA1YTNLOGZNMmRrQjRQU3Rybkw0N0x5UXpoZkM5anBITDFJdThfbmxPWXFiQmQ5aXJScDBER2lZOW9WTk1XQWpvT0F2QndTUHRhSE1WWWw4ZjFacmFkRTFDaEtJVw?oc=5": {
    "verdict": "rejected",
@@ -8100,6 +8062,30 @@
    "rv": 4,
    "analyzed_at": "2026-12-27T14:52:04Z",
    "date": "2026-12-27T14:22:53Z"
+  },
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQXhEMTVUc2dwQy1NTVc4Mm9GN1hBNWJ2SGJvYkRUZ2ZQdklueHVGaENwRHBBWUVPelQ1OXVIVWpaRi0ySFFBMUxwRjdIY3JqcjBiTUpnY3RiMjZJZ1NncVJ3ZDRKZ0oyeVpPeThxbjJ5bThHZ3BRbTlpdmNwd2NZLU5TcG9DcHpxOXcyX0NmYzBabHhtN1NBMnpnMFBPdXBOUFNmaU9SRXFJdw?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "CISA logged 385 actively exploited flaws in 2026, up 57% from 2025",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-27T19:29:16Z",
+   "date": "2026-12-27T08:59:56Z"
+  },
+  "https://news.google.com/rss/articles/CBMiggFBVV95cUxNejRtdzJBWmFMQndKM1ZXdWNVWVVxb21qS2pQMnhkRXN2MEJsZmlwQzhCV0dPVnlaTmpscXlyUnd0RW9CbE1ZQXBsNkRuaHZybU1kUXlCcTVnS0NkSlQ1clpsa1p0TG9lTVdzVVdlZTN1ODNtUzVEWHBDNHdjWkpRcmFR?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Wiz ZeroDay.Cloud 2026 finds 12 cloud zero-days",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-27T19:29:16Z",
+   "date": "2026-12-27T18:30:33Z"
   }
  }
 }
