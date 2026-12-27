@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T07:43:10Z",
+ "generated_at": "2026-12-27T14:52:04Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
@@ -1874,44 +1874,6 @@
   }
  ],
  "analysis_cache": {
-  "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR0diMEp5cVl4Q0hXUWx5ZW1sYmNTekVaZHdYa21kaW1oT3pFSWlVTkpNS1EzcTlRazF2cVYzZnRhX2NfMjNsQU9NMFB0ZVEwaHJySF9XTng0X2lsb2R5VEM1QjlFWWlLenplOUxDYlFSLTVONlFQSjFZekZyTWNaeHZVQUpvZXowVFdRZ3hZWTI4QQ?oc=5": {
-   "verdict": "likely",
-   "cves": [
-    "CVE-2026-132165"
-   ],
-   "vendor": "",
-   "product": "",
-   "title": "CVE-2026-132165: Drupal Fail2Install RCE Exploited in the Wild",
-   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-27T14:04:19Z",
-   "date": "2026-11-27T13:52:19Z"
-  },
-  "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pMEdHaHJoWVl2dTlVWi1MYnFUdV9MU2cweXZrUzFpWlpqTDdYSWhHbjhlaHVkblVCbThrUnNPMGZWanA0TUJQTnM5OVBQdW90ODNFcm9EZWYyQ1p50gFiQVVfeXFMTmlfTTZ5YVBOcmczR2NlbHQzamRCT0VoZDROVmRJd1JlTXpOZmtwNDZKazJ0SFZ4LU9KZEg2ZVNUZEpkeTFpazlXZ2ZIUFlvNFdmTUNEOUZKUE5haFdwVHNnbVE?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Cacti 4HTTP2ROOT Zero-Day Enables Unauthenticated Remote Code Execution",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-27T14:04:19Z",
-   "date": "2026-11-27T10:04:30Z"
-  },
-  "https://news.google.com/rss/articles/CBMid0FVX3lxTE1HM1NQZW80dHZXTEp6NkRRUHF4YVNEaGFNekhIZWpsRFdNbjhXMlM2dkVWQ3RWcGRTck5PcUU5Qkk2S204N2ZCNkc4U2NvRW9oT2kyM2tBOV84MEtKNFFTX0xURG81NFdjNWZZZzM1WEZXaWxSWnZV?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Cacti Zero-Day: RCE with just 4 HTTP Requests without Login",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-27T14:04:19Z",
-   "date": "2026-11-27T09:53:25Z"
-  },
   "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/": {
    "verdict": "likely",
    "cves": [],
@@ -8126,6 +8088,18 @@
    "rv": 4,
    "analyzed_at": "2026-12-27T07:43:10Z",
    "date": "2026-12-27T04:08:44Z"
+  },
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTEtSa3c3X0dMd3BQaWdSU0M4RFo0RGxVWF9UUzNfdnNqQS1YcFNsR3JqRmpacDVqZk5MMU9jWlh3UVNKd2VPNUFpVWRaTVVTSnBjaDlZZVpVNzZ5WEt3ZVZYUU9CYWdMd3QxM00td19qY2ZRcDRGa0VOdVozcU16S3FmQzZRTGRR?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "PaperCut print servers hit by AI-built zero-day attacks",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-27T14:52:04Z",
+   "date": "2026-12-27T14:22:53Z"
   }
  }
 }
