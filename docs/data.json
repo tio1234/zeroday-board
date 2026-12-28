@@ -1,36 +1,58 @@
 {
- "generated_at": "2026-12-28T02:56:55Z",
+ "generated_at": "2026-12-28T11:09:07Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 64,
+  "total": 63,
   "confirmed": 59,
   "likely": 0,
-  "watch": 5
+  "watch": 4
  },
  "items": [
   {
-   "id": "ART-a94946900b",
+   "id": "ART-e8b4068bee",
    "cves": [],
-   "title": "PaperCut Zero-Days Exploited: 2 Fixes Land Dec. 28",
+   "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
    "vendor": "",
    "product": "",
    "verdict": "watch",
    "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-26T03:58:39Z",
+   "first_seen": "2026-12-28T07:27:09Z",
    "sources": [
     {
-     "name": "shattered.io",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZmN4bXBTTEpmNmc3ZkNxTC14NVE2Sk9iVTQzVEhra29UUF9wQnhBNUJOOU4xX1NiZWNFZmktSGFLWnA0Zm5zUmM0dURrbk1DN1h2QU5Tdm1LQ2NRczdRUDQ2WDJCX0xFWmQ2WThQX09qZlk3dUNXa3pZb3ZWYW5OcE9ueE80N25QMzBqbU1qc3c4X0NWcWc?oc=5",
-     "title": "PaperCut Zero-Days Exploited: 2 Fixes Land Dec. 28",
-     "date": "2026-12-26T03:58:39Z",
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+     "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+     "date": "2026-12-28T07:27:09Z",
      "primary": false
     }
    ],
    "kev": null,
    "analysis": "rules",
-   "last_update": "2026-12-26T03:58:39Z"
+   "last_update": "2026-12-28T07:27:09Z"
+  },
+  {
+   "id": "ART-25caa13fdc",
+   "cves": [],
+   "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-28T07:27:09Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQXZrWHU0bmVSME81bVBuTC1MTnpKMHpKaFliSDJuUEJYM2NLam5WLVBRRklVV1F5NHE0RnlKNEMtQjJRTWM1cVY0OHF5bzN6MUxkdlE0eHp0MkhRUzk5VzFGZ0lBb0ZfRkN3cUlNYUVxM3pqOUsxUVNaemM5UUNNamJSWnFlSm9Gdk81VmU0OEnSAZYBQVVfeXFMTXVZQzVlaERIS3A2QVZQWVBud3g0SmZXaW5renR0a1o4U1BBSUNKR04ybWtWQlV0VXpCOTJSX21zb0tGQUZ6Z09zYnJhc1Q0U2RiRm96NFlBY0ZEa05PQzZoLXBFUC1NMjdKZnVMM3ZMX18tYlIxMG94V1dHNk1Nem9Ic28xS3BURThjTXBieUhIVGRfYUhR?oc=5",
+     "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+     "date": "2026-12-28T07:27:09Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-28T07:27:09Z"
   },
   {
    "id": "ART-a6c398fd22",
@@ -158,90 +180,6 @@
    "last_update": "2026-12-24T09:24:16Z"
   },
   {
-   "id": "CVE-2026-138442",
-   "cves": [
-    "CVE-2026-138442"
-   ],
-   "title": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
-   "vendor": "ServiceNow",
-   "product": "ServiceNow AI Platform",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-12-22T00:00:00Z",
-   "sources": [
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
-     "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
-     "date": "2026-12-23T09:22:29Z",
-     "primary": false
-    },
-    {
-     "name": "CISA KEV",
-     "date": "2026-12-22T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-12-22",
-    "due_date": "2026-12-25",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "rules",
-   "description": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
-   "last_update": "2026-12-23T09:22:29Z"
-  },
-  {
-   "id": "CVE-2026-129922",
-   "cves": [
-    "CVE-2026-129922"
-   ],
-   "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: baru satu sumber. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-23T09:22:29Z",
-   "sources": [
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
-     "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
-     "date": "2026-12-23T09:22:29Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-23T09:22:29Z"
-  },
-  {
-   "id": "CVE-2026-133518",
-   "cves": [
-    "CVE-2026-133518"
-   ],
-   "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: baru satu sumber. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-23T09:22:29Z",
-   "sources": [
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
-     "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
-     "date": "2026-12-23T09:22:29Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-23T09:22:29Z"
-  },
-  {
    "id": "CVE-2026-125615",
    "cves": [
     "CVE-2026-125615"
@@ -334,6 +272,35 @@
    "analysis": "rules",
    "description": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
    "last_update": "2026-12-22T02:39:40Z"
+  },
+  {
+   "id": "CVE-2026-138442",
+   "cves": [
+    "CVE-2026-138442"
+   ],
+   "title": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+   "vendor": "ServiceNow",
+   "product": "ServiceNow AI Platform",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-22T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-22T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-22",
+    "due_date": "2026-12-25",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "rules",
+   "description": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
+   "last_update": "2026-12-22T00:00:00Z"
   },
   {
    "id": "CVE-2026-152070",
@@ -1874,18 +1841,6 @@
   }
  ],
  "analysis_cache": {
-  "https://news.google.com/rss/articles/CBMigAFBVV95cUxPM3pkVXpZbEdSM0FydVRCOUNrY0ZLeUZBeGlVaHA1YTNLOGZNMmRrQjRQU3Rybkw0N0x5UXpoZkM5anBITDFJdThfbmxPWXFiQmQ5aXJScDBER2lZOW9WTk1XQWpvT0F2QndTUHRhSE1WWWw4ZjFacmFkRTFDaEtJVw?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Cairn AI agents found a MONAI Label zero-day, Amazon says",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-28T13:22:21Z",
-   "date": "2026-11-28T06:19:16Z"
-  },
   "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLW8wcFNRR0VKclFsNlEweVRZM3pJaFRRb29NY1Jzc0diamhnb3M2bjN5V0RFR3NsVkJiYUlLd1NBczFxNHNZYmotbEExYnAtSWdfOEIyVGwzTGg0RUF3WVcwVldiYVFINTJGZ05TX2s3Sm5xUnNfTEozclhBRkhST2F1UFNKbFE?oc=5": {
    "verdict": "rejected",
    "cves": [],
@@ -8028,6 +7983,90 @@
    "rv": 4,
    "analyzed_at": "2026-12-27T19:29:16Z",
    "date": "2026-12-27T18:30:33Z"
+  },
+  "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-28T11:09:07Z",
+   "date": "2026-12-28T07:27:09Z"
+  },
+  "https://news.google.com/rss/articles/CBMiP0FVX3lxTE00aDRQbTkwRE93NzJuWS1tYURUTm5aN2s4TkZJN2lvdExWam9hSGVSLTZEWFRkaE9GdTJfb1BzRQ?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Zero-day",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-28T11:09:07Z",
+   "date": "2026-12-28T05:31:56Z"
+  },
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQXZrWHU0bmVSME81bVBuTC1MTnpKMHpKaFliSDJuUEJYM2NLam5WLVBRRklVV1F5NHE0RnlKNEMtQjJRTWM1cVY0OHF5bzN6MUxkdlE0eHp0MkhRUzk5VzFGZ0lBb0ZfRkN3cUlNYUVxM3pqOUsxUVNaemM5UUNNamJSWnFlSm9Gdk81VmU0OEnSAZYBQVVfeXFMTXVZQzVlaERIS3A2QVZQWVBud3g0SmZXaW5renR0a1o4U1BBSUNKR04ybWtWQlV0VXpCOTJSX21zb0tGQUZ6Z09zYnJhc1Q0U2RiRm96NFlBY0ZEa05PQzZoLXBFUC1NMjdKZnVMM3ZMX18tYlIxMG94V1dHNk1Nem9Ic28xS3BURThjTXBieUhIVGRfYUhR?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-28T11:09:07Z",
+   "date": "2026-12-28T07:27:09Z"
+  },
+  "https://news.google.com/rss/articles/CBMiakFVX3lxTE01OFZ0VUVUNVFsMHdXZlZPRk8yT3k5eXZrU1I5NW9NZDRTQjgyZXF5elRYNDhYYkQtNHNFbDJFaFdyV05jT0J4R3pmQTZfdENMMEkydFJuVXFPbmV0TWZnTW1Zd1VBQ2JDQ0HSAW9BVV95cUxPVUpabF9ueXdDOGdnR0pzcHBHdFpYamtaY0FBTU9qM19PVERLZnVyenAxOWI3bkw4aUJPU203TnVDUjMwTG81aWxUZ3BKa25mc0ZmSmRaNlZ2cVJpVVdYNG1RUExRSDZaV3NTVU9hRnc?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Halo2Shell Zero-Day Exploit Allows Unauthenticated SYSTEM Access to HaloPSA Servers",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-28T11:09:07Z",
+   "date": "2026-12-28T07:55:44Z"
+  },
+  "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcExkenVPZWl5Y083QThmc1FCX2ViU1UzRjlUeUl0RlVNX2E4S2pNQjFpZ29vcGZDVGhyNXBVVi1pN09zV0FRTnBEbWhBeFdqSHZuY1hjVElLc0xuR0RBM3R0eDNWQnQwR0JEZENlN0JTR1AweF9SNWppSjRnb0tQTzNrSkVWbkJlWHhTYW1Kc3RYbmJqVUR3WWJzX0dPeUF1eDRpbU1sRGtBN1NJX1pGc1BRSGt4WTRVM29lSGRza042SUpDdnZJWnpxdUxMVXRDWE5IdEZGSdIB3AFBVV95cUxPdWxJQnV5ZUN1WC04UW1fYXZhT2FPVVhPOVp5eGhMa1lXSFlET182b2tITmoxSWtQQXQzN0lTNmtYYVRHTEsxcGhYRTlPcEJDTkRNa0ZDcnpHU25TLVVxSV9fSks0MTV2R3l4N3RKd0FmQUdxTEZWRzVWM1pwMXgwaGgtZUxEYWdGRnhTSlp5OERRRG80bXZhVWppMWNqWE1ZZkt3eWhqQ1ZaQ0w4bVhyX2o5cU1YbF9GVXd1UkJfendjSlRfU05WcGtYT3dUYndTVE1VSEV2YW5qblI5?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Apple Flaw Being Actively Exploited, Says CERT-In; Second High-Severity Alert In A Week",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-28T11:09:07Z",
+   "date": "2026-12-28T08:33:28Z"
+  },
+  "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOZGRUZHpRdGxWTXZHaXM0b0kyVTJ2X2Y4c0JTNlVVQzd4dE5IRDMxcGFFQU1WeGJXUlViMGZhNldaVmxXdHZYekY4VFdORTY5RFhzazluTl9XMnV5SEs1WG5CaEFlTVdiUEthTk1uX3JZdTBzOW11UEV5LTVadG5aQ0ZKbmtoXzZNYWdFRWdWdzk3STI5SlB5elBoNDVBLXNuampDbk5wWnRVMWRnbS1VMWhvRVQtdGUyVVgwM1RTS0YtcUU3UWxZcmtwVWZTdXpWX3BfbU9nbzUzd2owTjBleVBKaVNCVmR5MlExSWFTOXdsTnFLSW92TjJlbWN1cnU4OGdMZGk0YnTSAY4CQVVfeXFMTTRPN2tpamtpVlY5R1hGUWw5RXBlSFdDNlcyV21BYU9MU01LZ2h3N1lON2xMVkVZNGhweEFMTE1oaUtibFhFOXBPaTk3M1FIUDBXa2JicF9NMGJScXhfZHhiM1ZOYnQwVlFvS1VkTzYyNU9hRUZfWDB6M1dOQTVvb2d1X01hQUVfclFScWhnMHRGNmpGX2Z4RFJrdW94U29OdDgyNDdVZjRvSVBTcmlHdmJ3cWlGVjhNM0x6THM0MHVNMy0ydzRZOE5sRFRwcGswSGprT1NHS194X3FvQTh5Z3Zmd3h3S2RGai13dllQdjk3aEcxS20wVzRLamxqRnlRVjFWMVhiQkFaQkJKNVZR?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "CERT-In issues second high-severity Apple warning in a week over actively exploited flaw",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-28T11:09:07Z",
+   "date": "2026-12-28T08:44:20Z"
+  },
+  "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNeFVNY1pYM0VuaGlyc1NYYV9lbzExclNYY1paVTdTcjdZa1ZiR2NUOGE4QlNWT0FIb0x6RXlqSWdQamJORWE4V2VtYlhQQnJaeVpjSXZLa1hJMDJENWZDd3R3T3pubGkxdk85VlZVSzkxM2UycTdyeFY4eUFtTkNQcFpCNVdtc0l1VWZ1MmJERnlCd1I1U2pzTUh5MVAxTjlfeVRTeTNnTUpPbTZXOUR1YTIzdTZwbFFjZjZuc0VCeXB1ZGF3UHNETXdab3VnTU9LYmZ6UDNRZ2JhSDRXQVNjTmItckEtTl84Sk9qbEE1RFRVeXluaGpBQdIB_gFBVV95cUxNX2hNS1IwNmJOdUVVSFVCTk9nNW00ZW9iU0RNYlB5ekFJN1BiZ2plLVcxYndMZ3FLTGk4c0x5aUNHQi1hUnUtSExiMF8yWTl0RGFmdzl0cmlGMTNpd2trYkhnazIySU5FUXBqbGlhbDMwUEFyQWdzZ29qRUtoRjRYZlpZTXVBUDltN25BNW9WNG1vb3ZHdVd4cFZsUTVYX3ZpbzlwZzFHaERiX0NreWI0TXBwYVdZaGc0M0ZqcU5jQ2s3MjlESEprQk5SZFJLdkZTT0dPcFljMm9BSzQ4T1gzN1V6S0V2OHF0LWlvdGJYb0htRU15SHM5WnNnU01XUQ?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "iPhone, Mac users beware! Apple vulnerability being 'actively exploited in the wild': CERT-In issues fresh warning",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-28T11:09:07Z",
+   "date": "2026-12-28T09:32:54Z"
   }
  }
 }
