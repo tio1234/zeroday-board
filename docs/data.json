@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-28T21:30:01Z",
+ "generated_at": "2026-12-29T03:57:24Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 68,
+  "total": 67,
   "confirmed": 62,
   "likely": 0,
-  "watch": 6
+  "watch": 5
  },
  "items": [
   {
@@ -184,28 +184,6 @@
    "analysis": "",
    "description": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.",
    "last_update": "2026-12-28T00:00:00Z"
-  },
-  {
-   "id": "ART-a6c398fd22",
-   "cves": [],
-   "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-24T13:02:50Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-     "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-     "date": "2026-12-24T13:02:50Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-24T13:02:50Z"
   },
   {
    "id": "CVE-2026-156442",
@@ -1972,18 +1950,6 @@
   }
  ],
  "analysis_cache": {
-  "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLW8wcFNRR0VKclFsNlEweVRZM3pJaFRRb29NY1Jzc0diamhnb3M2bjN5V0RFR3NsVkJiYUlLd1NBczFxNHNZYmotbEExYnAtSWdfOEIyVGwzTGg0RUF3WVcwVldiYVFINTJGZ05TX2s3Sm5xUnNfTEozclhBRkhST2F1UFNKbFE?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Autonomous AI Agents Exploit Zero-Day Flaw",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-29T02:17:55Z",
-   "date": "2026-11-28T22:43:09Z"
-  },
   "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1OMzBqajRLVy1jazFNUm93VGMtcERGRGJmWktlbmptU25oNEs2MTVicnB5TFJSU3BWYWVZ?oc=5": {
    "verdict": "rejected",
    "cves": [],
@@ -8270,6 +8236,54 @@
    "rv": 4,
    "analyzed_at": "2026-12-28T21:30:01Z",
    "date": "2026-12-28T15:44:36Z"
+  },
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaTlZMWlZWTg4b1A5YzNxVkxjSFB5Nm5paXpUcWFWMUVqWG5NaUhNcjZRRnJWalJBZTJXcnBORnVkSlZSMmI0MnBSa3dSY1c3MDZaaFg0VTlTT0FUVmt5MmpLZ3pRejRHOEM3dzJKY01ORUFCTVJHVTdwemdZVWJrMzJ5NHR2RU5feFFXc19yZmRUcUcwVUpCV1d4WQ?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Ansible Galaxy outage was a security breach via a zero-day, researchers say",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-29T03:57:24Z",
+   "date": "2026-12-28T23:12:35Z"
+  },
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT3EzTlhmSF9nQ1NLaENXS2xuejRHb2c1S1BfNGEyMDJaNlNJNVVmbTNoYURXSkhyM2JnMGVQRVFzZjJPWjExR1BZcEVIVWV4WUVLV2toQ0dFRV9RaEhyVlhDVTNydUY4bG5RQ1M3X3JRNGhlWEhqcWFMczh1ZjlrVmlTVUMxNkZXdnJKZGhxeXV5UlZaUmJ3REFCaVBoeE9sQlJxZ2RfSmdWd3Rlb0sw?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "iPhone Zero-Day, Halo2Shell, and Coinbase Hack Headline a Week of Security Breaches",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-29T03:57:24Z",
+   "date": "2026-12-28T20:03:28Z"
+  },
+  "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNy1uUEZqaGx1aFZwSHA0bE1ueWV6Z0xnRWJMa2duTjJKcDUxNFFyWjlhZVZsX0tJaUt3QVBiNTBnZnIwQ3N6RGl0X241S3lETUZNRzZJcmc5WWtIdldGMXhUdVBmRzBnZkhXNFBtS01fR1dLOU9saU8yTlZITjBpeFJPUUU?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Apple flaw being actively exploited, says CERT-In",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-29T03:57:24Z",
+   "date": "2026-12-28T10:23:45Z"
+  },
+  "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeUNoOWR3RE93dk5WV3NYQ3VsNjFQWDVSZHM2YXpCaWJPeF9uZkZwTkN0VWlvbWJrSk9tUE1GVzBuNjd2TER5RE5JaDhuQzhGbml3OGwyZjI1TDZRQ1FPcDlkTkRxQkdoNUxDcERfQnBjaHh6Z1pfQml4M0IzTHk1b09OQTFlM0tPWTNfVDNreGdlbFhPQXNkUWJsbEs2QTlqQ2puRE5fdXpJMlVEcnV0ZUR6MmstMjBpUnRZN2cyMWJqdTFDaGpwWXp5c1ozY2ZuNm5V?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Zero-Day iPhone, Halo2Shell, dan Peretasan Coinbase Menjadi Berita Utama dalam Sepekan Pelanggaran Keamanan",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-29T03:57:24Z",
+   "date": "2026-12-28T20:03:28Z"
   }
  }
 }
