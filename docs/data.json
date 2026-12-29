@@ -1,15 +1,275 @@
 {
- "generated_at": "2026-12-29T03:57:24Z",
+ "generated_at": "2026-12-29T12:17:33Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 67,
+  "total": 78,
   "confirmed": 62,
   "likely": 0,
-  "watch": 5
+  "watch": 16
  },
  "items": [
+  {
+   "id": "CVE-2026-160777",
+   "cves": [
+    "CVE-2026-160777"
+   ],
+   "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: baru satu sumber. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-29T10:25:43Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+     "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+     "date": "2026-12-29T10:25:43Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-29T10:25:43Z"
+  },
+  {
+   "id": "ART-42429e6d99",
+   "cves": [],
+   "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-29T10:25:43Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaHp3M3Fobi1MY3FzOC04ZTdDNTF3dmQ1UE0xQnpZLTZPTjNLYWVhTkp5cllwRjV3VThqakFnZHhnWjN4M2FZbGExWmJoWFhqOTdnT3U4eHRsOTBzekpjRXN1eDdTR1JheDY3YWpvZnRLMzRWQTFGbmlJMnlNU2pYZlNJU3JEZ2FaNWt6enpLeDd5dFFxalhJ0gGcAUFVX3lxTFBqci1FbE1Fc0FCSGJ0V0tqajMwbUdrQVpYYmw1S3Y4cEJYeFB0bFVMVmk4d2QzT3dneGRQMHBqaEFiY3ZVVGhjYl9ZcXpzUW91NlpTcTNELTU1MnI0WlN0ZjVJQ0pFeWRxY0VtMV9XM1p5UTFhX2loNHJqRWVRSWthT2NPWGdNSTlwcVlydVJWNVIxRDluY295SVM1UQ?oc=5",
+     "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+     "date": "2026-12-29T10:25:43Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-29T10:25:43Z"
+  },
+  {
+   "id": "CVE-2026-150054",
+   "cves": [
+    "CVE-2026-150054"
+   ],
+   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: baru satu sumber. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-29T08:42:00Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+     "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+     "date": "2026-12-29T08:42:00Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-29T08:42:00Z"
+  },
+  {
+   "id": "CVE-2026-160616",
+   "cves": [
+    "CVE-2026-160616"
+   ],
+   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: baru satu sumber. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-29T08:42:00Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+     "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+     "date": "2026-12-29T08:42:00Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-29T08:42:00Z"
+  },
+  {
+   "id": "CVE-2026-160617",
+   "cves": [
+    "CVE-2026-160617"
+   ],
+   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: baru satu sumber. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-29T08:42:00Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+     "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+     "date": "2026-12-29T08:42:00Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-29T08:42:00Z"
+  },
+  {
+   "id": "CVE-2026-160618",
+   "cves": [
+    "CVE-2026-160618"
+   ],
+   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: baru satu sumber. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-29T08:42:00Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+     "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+     "date": "2026-12-29T08:42:00Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-29T08:42:00Z"
+  },
+  {
+   "id": "CVE-2026-160619",
+   "cves": [
+    "CVE-2026-160619"
+   ],
+   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: baru satu sumber. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-29T08:42:00Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+     "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+     "date": "2026-12-29T08:42:00Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-29T08:42:00Z"
+  },
+  {
+   "id": "CVE-2026-160620",
+   "cves": [
+    "CVE-2026-160620"
+   ],
+   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: baru satu sumber. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-29T08:42:00Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+     "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+     "date": "2026-12-29T08:42:00Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-29T08:42:00Z"
+  },
+  {
+   "id": "CVE-2026-160621",
+   "cves": [
+    "CVE-2026-160621"
+   ],
+   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: baru satu sumber. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-29T08:42:00Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+     "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+     "date": "2026-12-29T08:42:00Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-29T08:42:00Z"
+  },
+  {
+   "id": "ART-4d7d6126c9",
+   "cves": [],
+   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-29T08:42:00Z",
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQelJhOGIzSVNtVjhpeGI5bTdiTURlc3RfMHlLWW5ldjdadlg2Y0ZqcUdsQ1JRYXYxdjhJRlNBbVBhYm5EVmxDelp2czkxZW5oVHdfcEtsdTh5SFJvRE9ITHJnZGpKU0JhUG9sUDFpc3EwNW9oenYwNEhLaWprZVJQaldtTm01amfSAYwBQVVfeXFMTXJxNVRaV1I2aFppUzlZVE1fazU3bUNlNTJETGI2SjRDcWJSREZRWWJDN2FTb19hUzV2a2hHUnhIazRYOXBkYWk4MFVUYjg5T1h5cEl6aUVCZ3A1RXNtb0hqUl9YeWNONTNnOFRYYzBxS09OLWVMby1BanJLRXp6cTQ4ZTBqY1dHY0tiOEw?oc=5",
+     "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+     "date": "2026-12-29T08:42:00Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-29T08:42:00Z"
+  },
+  {
+   "id": "CVE-2026-81735",
+   "cves": [
+    "CVE-2026-81735"
+   ],
+   "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: baru satu sumber. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-29T07:50:25Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+     "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+     "date": "2026-12-29T07:50:25Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-29T07:50:25Z"
+  },
   {
    "id": "ART-769f87ec4a",
    "cves": [],
@@ -186,85 +446,6 @@
    "last_update": "2026-12-28T00:00:00Z"
   },
   {
-   "id": "CVE-2026-156442",
-   "cves": [
-    "CVE-2026-156442"
-   ],
-   "title": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
-   "vendor": "Quantum",
-   "product": "CatDV",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-12-23T00:00:00Z",
-   "sources": [
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
-     "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
-     "date": "2026-12-24T12:34:14Z",
-     "primary": false
-    },
-    {
-     "name": "CISA KEV",
-     "date": "2026-12-23T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-12-23",
-    "due_date": "2026-12-26",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "rules",
-   "description": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
-   "last_update": "2026-12-24T12:34:14Z"
-  },
-  {
-   "id": "CVE-2026-156441",
-   "cves": [
-    "CVE-2026-156441"
-   ],
-   "title": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
-   "vendor": "Quantum",
-   "product": "CatDV",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-12-23T00:00:00Z",
-   "sources": [
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
-     "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
-     "date": "2026-12-24T12:34:14Z",
-     "primary": false
-    },
-    {
-     "name": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-     "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-     "date": "2026-12-24T05:48:28Z",
-     "primary": false
-    },
-    {
-     "name": "CISA KEV",
-     "date": "2026-12-23T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-12-23",
-    "due_date": "2026-12-26",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "rules",
-   "description": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
-   "last_update": "2026-12-24T12:34:14Z"
-  },
-  {
    "id": "CVE-2026-107101",
    "cves": [
     "CVE-2026-107101"
@@ -287,6 +468,71 @@
    "kev": null,
    "analysis": "rules",
    "last_update": "2026-12-24T09:24:16Z"
+  },
+  {
+   "id": "CVE-2026-156441",
+   "cves": [
+    "CVE-2026-156441"
+   ],
+   "title": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+   "vendor": "Quantum",
+   "product": "CatDV",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-23T00:00:00Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+     "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+     "date": "2026-12-24T05:48:28Z",
+     "primary": false
+    },
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-23T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-23",
+    "due_date": "2026-12-26",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "rules",
+   "description": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
+   "last_update": "2026-12-24T05:48:28Z"
+  },
+  {
+   "id": "CVE-2026-156442",
+   "cves": [
+    "CVE-2026-156442"
+   ],
+   "title": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+   "vendor": "Quantum",
+   "product": "CatDV",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-23T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-23T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-23",
+    "due_date": "2026-12-26",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "rules",
+   "description": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
+   "last_update": "2026-12-23T00:00:00Z"
   },
   {
    "id": "CVE-2026-125615",
@@ -347,42 +593,6 @@
    "last_update": "2026-12-23T00:00:00Z"
   },
   {
-   "id": "CVE-2026-145459",
-   "cves": [
-    "CVE-2026-145459"
-   ],
-   "title": "Apple iOS and iPadOS SQL Injection Vulnerability",
-   "vendor": "Apple",
-   "product": "iOS and iPadOS",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-12-22T00:00:00Z",
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-     "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-     "date": "2026-12-22T02:39:40Z",
-     "primary": false
-    },
-    {
-     "name": "CISA KEV",
-     "date": "2026-12-22T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-12-22",
-    "due_date": "2026-12-25",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "rules",
-   "description": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
-   "last_update": "2026-12-22T02:39:40Z"
-  },
-  {
    "id": "CVE-2026-138442",
    "cves": [
     "CVE-2026-138442"
@@ -409,6 +619,35 @@
    },
    "analysis": "rules",
    "description": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
+   "last_update": "2026-12-22T00:00:00Z"
+  },
+  {
+   "id": "CVE-2026-145459",
+   "cves": [
+    "CVE-2026-145459"
+   ],
+   "title": "Apple iOS and iPadOS SQL Injection Vulnerability",
+   "vendor": "Apple",
+   "product": "iOS and iPadOS",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-22T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-22T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-22",
+    "due_date": "2026-12-25",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "rules",
+   "description": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
    "last_update": "2026-12-22T00:00:00Z"
   },
   {
@@ -1950,42 +2189,6 @@
   }
  ],
  "analysis_cache": {
-  "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1OMzBqajRLVy1jazFNUm93VGMtcERGRGJmWktlbmptU25oNEs2MTVicnB5TFJSU3BWYWVZ?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Autonomous Agentic AI Exploits MONAI Label Zero-Day and Cloud Supply Chains in Late November 2026 + Video",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-29T10:41:39Z",
-   "date": "2026-11-29T07:32:36Z"
-  },
-  "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOc280ZW9rVG4wcnBKT3hRMGRkaW1SUzdzVU0zeHhyNFhEaVU4NHJQOHAyQWlxSVliNjd2OXdFY29kVVlUNGVkNkxocHFJVTRmb211bjM2ZFZKSGlPMjdDbEttTHVvNk8yam8wbUFudUk2OUk4U2hvNlhXNnBCWWl3eUdlYnFuWmRtTWl0N0dUV19USjVFZWxqMVlWWWpsczRLVnJxd2QzWXIxaHdOMGduU3lObHB6Y2RyZTFXRUhnVGJWQVc3RWVZMXZoY3ZZSllfRVHSAdcBQVVfeXFMT2x0NzB2SmJ5SG9lb1hBXzA5SHpPMjZkS2lNOVI5Qjk0dVc5YkhrNXQ5RmxPcVY4TzRVOHpnVkI0a09RYUJmeldZQklsYlRPNGxfck84OFJkRFRPUU9meWtPSUNnMUQyd2pnejNHcXB0R09kbVRvSG9teXk4MlROeUNwSktlT0dMWWpQb2E3VU5aM3JTZ2VEY1V0WXY1cHhfUVN5czFHX3lYa2Y1YS14ZjNidkRnUm5LbG5QeGxPLXVMNFpEZk9ld3EzWkpXOTNWWjhKUjJ1RzA?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "IIT Jodhpur Researcher Introduces Physics-Based Zero-Day Attack Monitor for Quantum Key Distribution",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-29T10:41:39Z",
-   "date": "2026-11-29T05:26:14Z"
-  },
-  "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX3JCMnpVSklfdHhqNzlHZzAwTi0zUDA4ZFFEXy01UzREVnJZQ2NrRUl1cnNGMW9INm9aaGlLZ0lfRmZ3VXpENGViUGxIRXVwRV9PTENCRlIxNDNVVWlncDlnLXBQUWZOdVE3M1I2TkYyRXFhNEVPc1V6R0hYZ2RWbEVjak9VWU1rMjRrSkgwLXdrbnpVdkNWbHg2X3g4OUU?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Braves capture another RedHawk Duals crown with 5-0 Day Two",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-29T18:54:44Z",
-   "date": "2026-11-29T12:15:32Z"
-  },
   "https://news.google.com/rss/articles/CBMiekFVX3lxTFByQTV1YlZpTEtwYTN4eXBYc05vLWJzN0xFMUdwWkxKcHZvbE0xZ2Z3QXdQc3Z2bGJ3S1RDTTRJeWF4Q0JRQ0ZVVnpVUHpmVUpwS0JfcG1EVUxBdkVSbzk5M0NrcWNtbkdPZmtwWjFLX19yaFRFVGUzTFln?oc=5": {
    "verdict": "rejected",
    "cves": [],
@@ -1997,18 +2200,6 @@
    "rv": 4,
    "analyzed_at": "2026-11-29T18:54:44Z",
    "date": "2026-11-29T17:43:36Z"
-  },
-  "https://news.google.com/rss/articles/CBMipwFBVV95cUxORkgwcmlrRkJRQ3VNOGIzOW45ODJkaGxGN0tpY0llcVBhLTJhSFdUX3ZzZG5qVEg2REtIVFZPUVMtWVl0SXBWOGRDaW5vQmdQWWhVbUVFaDlRR0RWNmdKQjR4QV91dF9mZHlYQXhUQ2tPbE4wRVNHTjcwNVk4Y21iQ1ljM2lFMm11ZG1EZ18tVWQzQXY2WHZiYWxpNTdTSVNSa2xKZWtIYw?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Braves capture another RedHawk Duals crown with 5-0 Day Two",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-29T18:54:44Z",
-   "date": "2026-11-29T12:09:07Z"
   },
   "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPd0VfNUdLSlo5MjhPdlJtUGw4dGl5TUZPODREMVBsaXAxUlZxNE84TlVYQVhBUGU4eXR0Z2swcFNvUG93eHRqN01hWEtKc05xY3pCWjFGTXJsaFN0OXc4NWNLOXZEMDBQWUc5Mks2NWp1TjYza0JOQ2pqeFZrNXNGZHZ5eDM3ZWFYYXBmdTAydk12T1k3N0hiTlNqMS1UWnZkQ044NVdDVXJyaHF0eGo0RlVIOTk1RlNTa2d2YVZkakRtOERkTUd4SE85RTl0dFV6X2Fr?oc=5": {
    "verdict": "rejected",
@@ -8284,6 +8475,174 @@
    "rv": 4,
    "analyzed_at": "2026-12-29T03:57:24Z",
    "date": "2026-12-28T20:03:28Z"
+  },
+  "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html": {
+   "verdict": "likely",
+   "cves": [
+    "CVE-2026-81735"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-29T12:17:33Z",
+   "date": "2026-12-29T07:50:25Z"
+  },
+  "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-29T12:17:33Z",
+   "date": "2026-12-29T04:18:04Z"
+  },
+  "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/": {
+   "verdict": "likely",
+   "cves": [
+    "CVE-2026-160777"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-29T12:17:33Z",
+   "date": "2026-12-29T10:25:43Z"
+  },
+  "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/": {
+   "verdict": "likely",
+   "cves": [
+    "CVE-2026-150054",
+    "CVE-2026-160616",
+    "CVE-2026-160617",
+    "CVE-2026-160618",
+    "CVE-2026-160619",
+    "CVE-2026-160620",
+    "CVE-2026-160621"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-29T12:17:33Z",
+   "date": "2026-12-29T08:42:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaHp3M3Fobi1MY3FzOC04ZTdDNTF3dmQ1UE0xQnpZLTZPTjNLYWVhTkp5cllwRjV3VThqakFnZHhnWjN4M2FZbGExWmJoWFhqOTdnT3U4eHRsOTBzekpjRXN1eDdTR1JheDY3YWpvZnRLMzRWQTFGbmlJMnlNU2pYZlNJU3JEZ2FaNWt6enpLeDd5dFFxalhJ0gGcAUFVX3lxTFBqci1FbE1Fc0FCSGJ0V0tqajMwbUdrQVpYYmw1S3Y4cEJYeFB0bFVMVmk4d2QzT3dneGRQMHBqaEFiY3ZVVGhjYl9ZcXpzUW91NlpTcTNELTU1MnI0WlN0ZjVJQ0pFeWRxY0VtMV9XM1p5UTFhX2loNHJqRWVRSWthT2NPWGdNSTlwcVlydVJWNVIxRDluY295SVM1UQ?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-29T12:17:33Z",
+   "date": "2026-12-29T10:25:43Z"
+  },
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeU5BR2Z4dTZFYUVpQ2JENFltM0YxYmFwcHRDTG54MU40dGFGWGdHUTN4OVYweHUyZkk5WVl0ZVc2SGt0WElSOTB2U0RpT1RQS0QzS21CTW9wdkJZdnZ5anpVUU1wX0RXUDNWYjNsQmQyMGQzX2lja2EtalFUbmpOZHNUVFZtYnQ4M3dxRA?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Lava warns on Ansible Galaxy breach after zero-day",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-29T12:17:33Z",
+   "date": "2026-12-29T08:30:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHbVVVNXVFLUFaU2t6MXRaUmVsZWhyeHVLRjh0YXp2WkFHVG9mcmE3X1pRcUN2VmRhSWY1STc2T3pQTXVCMERhTmNZbDhIQVpHMEV1Zlo5UHg1WjZGMFRRUUhGa2pRQdIBa0FVX3lxTFBWQmRfOFNBVW5oWnR0X2R1WWdXMUFubDJoaldDc2k2M09odzlhXzRaUl8wVWNNdmd0cktOcVd2T01Vc1RUUDEyMXJKQ2hzcHU3bkIxY0VMMGQwTmw5OFo4NjBzcTdJVDJ3czlF?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Halo Confirms Hackers Actively Exploiting Halo2Shell 0-Day Vulnerability",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-29T12:17:33Z",
+   "date": "2026-12-29T10:31:12Z"
+  },
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxQelJhOGIzSVNtVjhpeGI5bTdiTURlc3RfMHlLWW5ldjdadlg2Y0ZqcUdsQ1JRYXYxdjhJRlNBbVBhYm5EVmxDelp2czkxZW5oVHdfcEtsdTh5SFJvRE9ITHJnZGpKU0JhUG9sUDFpc3EwNW9oenYwNEhLaWprZVJQaldtTm01amfSAYwBQVVfeXFMTXJxNVRaV1I2aFppUzlZVE1fazU3bUNlNTJETGI2SjRDcWJSREZRWWJDN2FTb19hUzV2a2hHUnhIazRYOXBkYWk4MFVUYjg5T1h5cEl6aUVCZ3A1RXNtb0hqUl9YeWNONTNnOFRYYzBxS09OLWVMby1BanJLRXp6cTQ4ZTBqY1dHY0tiOEw?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-29T12:17:33Z",
+   "date": "2026-12-29T08:42:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMiekFVX3lxTE9yMFlKa2dZWjIyVzg3TGFCZENaZmVUS3A5cVZCNnlwQXRqV2xPTVNFYU05UHRoQkpqajlhbVpyS0s2WU1PS1gyTW85WU5qN0NDeXZGUjlnVi1MQVlVc0NyYV9FQWVaVFQwWG9DMWJZSHhLd1ctVmJfUGlB0gF_QVVfeXFMTTlySlJiN1pRYzFGcXRSRllfNV9sQVJ0Y0huQzR2RUREVkh0ZEhqaGo3RDRkRUFWcDdIQzJjWU5KZWFyRktIaW9PaG5uMkl5Ymp5bVlMODVlY1RFcV9QTHEydlpQeDcwV19Jb200M0tCdjdOaHBoREtCVHh2dE5kNA?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Hackers Exploit Ansible Galaxy Zero-Day to Target Cloud Keys and GitHub Access Tokens",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-29T12:17:33Z",
+   "date": "2026-12-29T06:35:59Z"
+  },
+  "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MRmF3dTkwbHI0ajkwbHJ2SHpVRXpVZmVIRG9DQWFBcERFV1dTMXp2QXB3MUZhYlpnbmNYQ09aeDJrV0ZTbVRzSm5hOEozOVM5VTlLc0Rn0gFWQVVfeXFMTkxGYXd1OTBscjRqOTBscnZIelVFelVmZUhEb0NBYUFwREVXV1MxenZBcHcxRmFiWmduY1hDT1p4MmtXRlNtVHNKbmE4SjM5UzlVOUtzRGc?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Halo2Shell Zero-Day Lets Hackers Execute Arbitrary Code on HaloPSA Servers",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-29T12:17:33Z",
+   "date": "2026-12-28T08:54:41Z"
+  },
+  "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWnVQTS1DYzZ0WEJ3MUVSOU15SlNrQldRU1gxeVFZOXNVdVpjQWtveUtEYjV6LVJuQVcyazBpRXhoWFlrREl2U05yX3ZySTE4cG5lNjNfM0FKX1JnYU5oQU40MXBveVFCRWZQZHdtd25iLUpDbVFvRThlMGJNWGRIZGgzSFh3eV9iVThEYnBpRmlBeEx4RUd0bEc4c0hfcDI2Ukl4dEtvd2ZPWEpmQmEtZnRNdkw5bHFWZnlCbkZB?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "PaperCut NG and MF Get Emergency Security Patches After AI-Assisted Zero-Day Attacks",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-29T12:17:33Z",
+   "date": "2026-12-29T04:10:40Z"
+  },
+  "https://news.google.com/rss/articles/CBMiREFVX3lxTE5PbTRueWtwNG5DMTNlV0cyTXVGU2YwODNaVG9xTHdCemNWTWRqTVVhMmdvblptWjYxM3picXZwcmh6NDQ4?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Lava reports zero-day breach of Ansible Galaxy",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-29T12:17:33Z",
+   "date": "2026-12-28T07:59:01Z"
+  },
+  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQmhKTTF4dmZWVFlJdnRSakZxZ2RBc3l5YXJ4SFdaRFVmVkl4VnRGcUI2RHphamwxeUxvZC1rZExfVjk3VUtoaEt5ZWRNQ2xMbXZiT2JtMlZiM0pWeDFqZUdGdllBY1ExelF2dG8tQzE3Y2dsVmhGbTBzcWNDNVEwNEUzY1lQcG5adzl0NktWRlh5R3ZRVTkwSzdYUmFZN3VZWkZKR18wdk4yaTh3c3pnLVFvRlhHR25NVDAzMHllWmE?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "India's cyber agency flags an actively exploited Apple flaw and tells users to update",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-29T12:17:33Z",
+   "date": "2026-12-29T08:08:21Z"
   }
  }
 }
