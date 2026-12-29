@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-29T12:17:33Z",
+ "generated_at": "2026-12-29T20:12:25Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 78,
-  "confirmed": 62,
+  "total": 81,
+  "confirmed": 66,
   "likely": 0,
-  "watch": 16
+  "watch": 15
  },
  "items": [
   {
@@ -271,6 +271,122 @@
    "last_update": "2026-12-29T07:50:25Z"
   },
   {
+   "id": "CVE-2026-161211",
+   "cves": [
+    "CVE-2026-161211"
+   ],
+   "title": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+   "vendor": "Validator",
+   "product": "Nu.Validator",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-29T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-29T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-29",
+    "due_date": "2027-01-01",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "",
+   "description": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
+   "last_update": "2026-12-29T00:00:00Z"
+  },
+  {
+   "id": "CVE-2026-52728",
+   "cves": [
+    "CVE-2026-52728"
+   ],
+   "title": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+   "vendor": "pluginsGLPI",
+   "product": "GenericObject",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-29T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-29T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-29",
+    "due_date": "2027-01-01",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "",
+   "description": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to achieve unauthenticated remote code execution.",
+   "last_update": "2026-12-29T00:00:00Z"
+  },
+  {
+   "id": "CVE-2020-15175",
+   "cves": [
+    "CVE-2020-15175"
+   ],
+   "title": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+   "vendor": "GLPI Project / Teclib",
+   "product": "GLPI",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-29T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-29T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-29",
+    "due_date": "2027-01-01",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "",
+   "description": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials.",
+   "last_update": "2026-12-29T00:00:00Z"
+  },
+  {
+   "id": "CVE-2026-149358",
+   "cves": [
+    "CVE-2026-149358"
+   ],
+   "title": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+   "vendor": "CAREL",
+   "product": "boss Supervisors",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-29T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-29T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-29",
+    "due_date": "2027-01-01",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "",
+   "description": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision.",
+   "last_update": "2026-12-29T00:00:00Z"
+  },
+  {
    "id": "ART-769f87ec4a",
    "cves": [],
    "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
@@ -313,28 +429,6 @@
    "kev": null,
    "analysis": "rules",
    "last_update": "2026-12-28T15:00:00Z"
-  },
-  {
-   "id": "ART-e8b4068bee",
-   "cves": [],
-   "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-28T07:27:09Z",
-   "sources": [
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
-     "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
-     "date": "2026-12-28T07:27:09Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-28T07:27:09Z"
   },
   {
    "id": "ART-25caa13fdc",
@@ -2189,18 +2283,6 @@
   }
  ],
  "analysis_cache": {
-  "https://news.google.com/rss/articles/CBMiekFVX3lxTFByQTV1YlZpTEtwYTN4eXBYc05vLWJzN0xFMUdwWkxKcHZvbE0xZ2Z3QXdQc3Z2bGJ3S1RDTTRJeWF4Q0JRQ0ZVVnpVUHpmVUpwS0JfcG1EVUxBdkVSbzk5M0NrcWNtbkdPZmtwWjFLX19yaFRFVGUzTFln?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Cacti zero-day lets hackers in with 4 requests",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-29T18:54:44Z",
-   "date": "2026-11-29T17:43:36Z"
-  },
   "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPd0VfNUdLSlo5MjhPdlJtUGw4dGl5TUZPODREMVBsaXAxUlZxNE84TlVYQVhBUGU4eXR0Z2swcFNvUG93eHRqN01hWEtKc05xY3pCWjFGTXJsaFN0OXc4NWNLOXZEMDBQWUc5Mks2NWp1TjYza0JOQ2pqeFZrNXNGZHZ5eDM3ZWFYYXBmdTAydk12T1k3N0hiTlNqMS1UWnZkQ044NVdDVXJyaHF0eGo0RlVIOTk1RlNTa2d2YVZkakRtOERkTUd4SE85RTl0dFV6X2Fr?oc=5": {
    "verdict": "rejected",
    "cves": [],
@@ -8643,6 +8725,18 @@
    "rv": 4,
    "analyzed_at": "2026-12-29T12:17:33Z",
    "date": "2026-12-29T08:08:21Z"
+  },
+  "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Red Hat Investigating Ansible Galaxy Hack",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-29T20:12:25Z",
+   "date": "2026-12-29T13:00:19Z"
   }
  }
 }
