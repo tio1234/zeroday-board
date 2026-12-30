@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-30T08:24:03Z",
+ "generated_at": "2026-12-30T16:26:28Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 79,
+  "total": 77,
   "confirmed": 64,
   "likely": 7,
-  "watch": 8
+  "watch": 6
  },
  "items": [
   {
@@ -463,50 +463,6 @@
    "analysis": "",
    "description": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision.",
    "last_update": "2026-12-29T00:00:00Z"
-  },
-  {
-   "id": "ART-769f87ec4a",
-   "cves": [],
-   "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-28T19:59:35Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
-     "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-     "date": "2026-12-28T19:59:35Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-28T19:59:35Z"
-  },
-  {
-   "id": "ART-f6967fca6e",
-   "cves": [],
-   "title": "PaperCut NG/MF suffers zero-day exploitation before the patch",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-28T15:00:00Z",
-   "sources": [
-    {
-     "name": "Observatorio Blockchain",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORFljUkFKM25GUjR6czZ4c1ZlMW9Zem15TFJxXzhpYTFjdHQwaXdCTzkwSDJ1ZFB4VjRvUWRpLWhYeEZkd2N5bXNLT2stV3RhUldRUU5FUy01YnhMRHcyeDRDUzBzdU5wRUktQUR0NXlJRjY2UWU2bkR6T2RhUXd0NE8yZ2JSZXhHOUU0cmRLMjBqU181VmhuV0JCZWFmdFZUc1ljUW1xRnRIbUJmU2c?oc=5",
-     "title": "PaperCut NG/MF suffers zero-day exploitation before the patch",
-     "date": "2026-12-28T15:00:00Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-28T15:00:00Z"
   },
   {
    "id": "CVE-2026-152654",
@@ -2281,54 +2237,6 @@
   }
  ],
  "analysis_cache": {
-  "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeWduek5yYldweVlQR3VsZjFDbmplTEMxUlgtZlktNWkwQU5xcTk3eUFoSjZiVFFxTjVpMFBfc0JMd2dOZ29ORjJaMkpzMmNJVkJGaWM4dXpUdUlZd3NtU3FxbFJYZjVTUEwzRS1KSzAzbnhNU1J3LTFqVXN6blpRZXljWW9rcTdQakVPaGtpQ2dxQUpDSFdVM2I2MFJiWk9ZUkE?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Zero-day vulnerability discovered in Cacti network monitoring platform",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-30T23:17:38Z",
-   "date": "2026-11-30T14:36:58Z"
-  },
-  "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBfd0VnN3RNYjFTSC11ckpKaF9hMThnYmpmN19lbFNfUER6c1R2NUNvZkVYbENOSEYycWtJ?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "BGP Hijacks, Zero-Days, and Supply Chain Breaches: Inside the Frontlines of Global Cyber Warfare + Video",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-30T23:17:38Z",
-   "date": "2026-11-30T13:10:30Z"
-  },
-  "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOQlF4eGN2OVJ6cjRkaFJBSE4tMlBmWnBEa2FrR016V3VoaFhCeFFLMGtuUFFfMEtoOFRjakw4RHZBX0N0bXFiTWE3ZU1xUEIyeV9OcXRuMWxRcTN5NDVPMGQyRk5EOWpSaE9hclp1LS1sNUFYYmpKSFIxV09UNzVfanB6cEhzTjhZamFFNHIyUGRUR213RHNSWUU2Z1dDcDU3WFNKQU1xWkNnbzFsSVhrV19DYmRjbkxlWXJVOGtxWFF2cTRvZFlVSk4tR1J6LVpyR0p0SlFtVlowWWx3ZUtablA5MkxsYkptS0t5OWVkeHctWmlhSzNFV0ZRcDRoX05felowNVR4ZHgtNnJ6X1lQSkNrZVBWOGk4VnhTdmI4cDFUejVpY1dIYkxqSFFDZE9RQnJIbTFyOEc5NGJ5YUdxN3hVekRqSllWcjExenh5eWN1bk9oV1VBWWx2WU1RS2VSLXM3ZA?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Day 533: Rate Hike + Trump 2.0 Day 678",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-30T23:17:38Z",
-   "date": "2026-11-30T15:29:16Z"
-  },
-  "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBrMG9nT1R0OW9RN25IRkliSTFnb01IN3BYWDJfaWx4Nldwc1BQRmNfajVlZ0xseC01aXdlRVdnLXhNd21ENVNqNTFKellNamR0UDhwa9IBWkFVX3lxTFBPY25pQjBYcDV3aS1JSGx5ZU9wd2p1eXdpUmhHcmRoREN5dlU3NVJ2ZHpFZm8wZkJSU21RRFRTVnpMS2cyVTVBSDdNb2kxck5CSDBXTlpMbWNKQQ?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Hackers Offer Bundles of Alleged WordPress Plugin Zero-Days on Underground Markets",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-30T23:17:38Z",
-   "date": "2026-11-30T12:58:41Z"
-  },
   "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iQkJfTjk3Ym1yU0p4VjhSaFFRSEhLWF9FRURfUkJDaE93NWZuOG1YaXdxWnRqTzZzclE4Q21TRGJjOHkyTl9ZbEhYelMwamw1cTFyekQ4RG94T2NGZjB0elNXVEZtcGNsTkpsaWRCRm1SenNNcEE?oc=5": {
    "verdict": "rejected",
    "cves": [],
@@ -8793,6 +8701,66 @@
    "rv": 4,
    "analyzed_at": "2026-12-30T08:24:03Z",
    "date": "2026-12-30T05:18:45Z"
+  },
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQS0zMWRaaFJkbDh5WkxtRV9feV82R2kzeHJ4bkx3aUUwZlNHUVJLQVJ1aWlEUmNMaVlWcjk2UlZ6QkhEUHA5UTYwMUxkRGpydTIzS25kSGhUaVRSYnlHSE1PUEdJUkxhc0JrNGN2MzBqQ3V6SXRXbGlFVWttc1NNSG9zQkRRWVI30gGOAUFVX3lxTE0tRU1TWHhZZHhtdHhKdlhkQm00OUVBU1RhOWpqQ3g3Yk1WdmhqZ3dicHhScVh4aHJNM2xDV3lVSHpfM2RqUmdYTU80VURlbk9UMHFyVmsyQllvX1N1dmUtTkotd01oUE1LV1dxSWQ1V0dHSVgzZHEzRTlTbzlMeVNSTFdFZjFVLVlDcHhHMHc?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Hackers Exploit Multiple PaperCut Zero-Day Vulnerabilities to Execute Code Remotely",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-30T16:26:28Z",
+   "date": "2026-12-30T11:37:30Z"
+  },
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0VUpsVVR0N2kteUg1UTV2Qm1EMTF4ZE9BSTg4TjhxM3NjX01ITFR0Z01rRmNRaGdhdnlDMkZTZG5kRFZGN0lkbVY2NmxVblhTR1pDMGczQl9UUE9NOFRMTnBpb2RGbzJBU2g00gFwQVVfeXFMTTVHb0QtUGtYcWJPVVZTc3ItajJYWjBBYkcyanhzNlV1RzVLa3Q5R3I3V0xVbEZXWHhKRVJSbUFpaU5ZVTdPdm1pVXFRWU1NUm9rWlZUZ3Y5UlRLTjdBaXhIYXpPc0VPOEVJcmN0NkNyMg?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Critical Cacti Zero-Day Could Give Hackers Full Admin Access Without a Password",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-30T16:26:28Z",
+   "date": "2026-12-30T10:31:56Z"
+  },
+  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaXNxZU9YSGRqNElSUXpfT2s3eW1mdW9OUkNLd3ZtTWNpdEd0S3V4ZnQxYkJJODBxNE5aVWU3RXpmZTE4bkh5UDdMejJTNzJ1d0d3MGZKd01uQUZ0U1RwU29hdmx1N3piMDc5Vk9fNi0wM1ZET3hvdVhjSjFzSDVydkZXV2tUdk1NR0tn?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Lava warns on Ansible Galaxy breach after zero-day",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-30T16:26:28Z",
+   "date": "2026-12-29T08:30:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wRHJjRzhOXzVqSFZvTU9OMndRMjhBR0EzZFp5MFJydERCdG9HV0FvNUo5M3ZDREFJUlpFUHpyUHI4RncyUDY4NFpUOHdBUTE3TVl2dUZpX2JSYUp4eGFUUkVwWWrSAWpBVV95cUxNUVZRYmFxMVpncGtCanpQWjRRWWRON29LVGNyeE85djlRTkJNUEFHV2pmX3lROXRabmx6QWlXbDZ2bjdsdHpMUnJpTHFIdVhnVi1wd0UtZEduTXFQUmYyMFVhRG9FN3JET2lB?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Hackers Exploit PaperCut Zero-Day Flaws to Take Over Business Print Servers",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-30T16:26:28Z",
+   "date": "2026-12-30T10:11:56Z"
+  },
+  "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTXJvdkJhTHdoMFI0ZVBHeDFFU0oyX2diTHZOby00V2hSZUd6MUhieG93Y2FaZlFCZUxORUwta1V4UHM4aGxEZW9BQTFXMk1fcnM4Z0JvMUxyVzczT2xVWFc2R3BGNU80NFlwalBvcDBiQnNFdnVJRjNoZE9kYXRVQThn?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-30T16:26:28Z",
+   "date": "2026-12-30T05:18:00Z"
   }
  }
 }
