@@ -1,15 +1,254 @@
 {
- "generated_at": "2026-12-29T20:12:25Z",
+ "generated_at": "2026-12-30T01:23:18Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 81,
-  "confirmed": 66,
-  "likely": 0,
-  "watch": 15
+  "total": 80,
+  "confirmed": 64,
+  "likely": 7,
+  "watch": 9
  },
  "items": [
+  {
+   "id": "CVE-2026-150054",
+   "cves": [
+    "CVE-2026-150054"
+   ],
+   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+   "vendor": "",
+   "product": "",
+   "verdict": "likely",
+   "reason": "CVE dilaporkan oleh 2 sumber berbeda.",
+   "first_seen": "2026-12-29T08:42:00Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+     "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+     "date": "2026-12-29T20:36:45Z",
+     "primary": false
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+     "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+     "date": "2026-12-29T08:42:00Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-29T20:36:45Z"
+  },
+  {
+   "id": "CVE-2026-160616",
+   "cves": [
+    "CVE-2026-160616"
+   ],
+   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+   "vendor": "",
+   "product": "",
+   "verdict": "likely",
+   "reason": "CVE dilaporkan oleh 2 sumber berbeda.",
+   "first_seen": "2026-12-29T08:42:00Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+     "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+     "date": "2026-12-29T20:36:45Z",
+     "primary": false
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+     "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+     "date": "2026-12-29T08:42:00Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-29T20:36:45Z"
+  },
+  {
+   "id": "CVE-2026-160617",
+   "cves": [
+    "CVE-2026-160617"
+   ],
+   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+   "vendor": "",
+   "product": "",
+   "verdict": "likely",
+   "reason": "CVE dilaporkan oleh 2 sumber berbeda.",
+   "first_seen": "2026-12-29T08:42:00Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+     "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+     "date": "2026-12-29T20:36:45Z",
+     "primary": false
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+     "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+     "date": "2026-12-29T08:42:00Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-29T20:36:45Z"
+  },
+  {
+   "id": "CVE-2026-160618",
+   "cves": [
+    "CVE-2026-160618"
+   ],
+   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+   "vendor": "",
+   "product": "",
+   "verdict": "likely",
+   "reason": "CVE dilaporkan oleh 2 sumber berbeda.",
+   "first_seen": "2026-12-29T08:42:00Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+     "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+     "date": "2026-12-29T20:36:45Z",
+     "primary": false
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+     "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+     "date": "2026-12-29T08:42:00Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-29T20:36:45Z"
+  },
+  {
+   "id": "CVE-2026-160619",
+   "cves": [
+    "CVE-2026-160619"
+   ],
+   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+   "vendor": "",
+   "product": "",
+   "verdict": "likely",
+   "reason": "CVE dilaporkan oleh 2 sumber berbeda.",
+   "first_seen": "2026-12-29T08:42:00Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+     "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+     "date": "2026-12-29T20:36:45Z",
+     "primary": false
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+     "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+     "date": "2026-12-29T08:42:00Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-29T20:36:45Z"
+  },
+  {
+   "id": "CVE-2026-160620",
+   "cves": [
+    "CVE-2026-160620"
+   ],
+   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+   "vendor": "",
+   "product": "",
+   "verdict": "likely",
+   "reason": "CVE dilaporkan oleh 2 sumber berbeda.",
+   "first_seen": "2026-12-29T08:42:00Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+     "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+     "date": "2026-12-29T20:36:45Z",
+     "primary": false
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+     "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+     "date": "2026-12-29T08:42:00Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-29T20:36:45Z"
+  },
+  {
+   "id": "CVE-2026-160621",
+   "cves": [
+    "CVE-2026-160621"
+   ],
+   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+   "vendor": "",
+   "product": "",
+   "verdict": "likely",
+   "reason": "CVE dilaporkan oleh 2 sumber berbeda.",
+   "first_seen": "2026-12-29T08:42:00Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+     "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+     "date": "2026-12-29T20:36:45Z",
+     "primary": false
+    },
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+     "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+     "date": "2026-12-29T08:42:00Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-29T20:36:45Z"
+  },
+  {
+   "id": "ART-93f65f3668",
+   "cves": [],
+   "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-29T20:36:45Z",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYWpfS2ZWQ0tqSHdydXpWQ2N0cm9XTUtzdmV6SDNvRWQwT2tPVS1oODQ5Z3dTRmxfZkRZaVBTRTJ3MXJBd3g3OUI1MXpZSWF6cmRiYjJ2QUlXbDl0Z0toQlJMVHlRRFo2ZGV2TDZPYmJzNExlVmo1aUhJQVY3UE5vTG9fa2plbXd2TlFFMDgzcUZwVmNQT3dFdkR4cm92ZFZPZlgxQVRKbkJlUQ?oc=5",
+     "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+     "date": "2026-12-29T20:36:45Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-29T20:36:45Z"
+  },
   {
    "id": "CVE-2026-160777",
    "cves": [
@@ -55,174 +294,6 @@
    "kev": null,
    "analysis": "rules",
    "last_update": "2026-12-29T10:25:43Z"
-  },
-  {
-   "id": "CVE-2026-150054",
-   "cves": [
-    "CVE-2026-150054"
-   ],
-   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: baru satu sumber. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-29T08:42:00Z",
-   "sources": [
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
-     "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-     "date": "2026-12-29T08:42:00Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-29T08:42:00Z"
-  },
-  {
-   "id": "CVE-2026-160616",
-   "cves": [
-    "CVE-2026-160616"
-   ],
-   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: baru satu sumber. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-29T08:42:00Z",
-   "sources": [
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
-     "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-     "date": "2026-12-29T08:42:00Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-29T08:42:00Z"
-  },
-  {
-   "id": "CVE-2026-160617",
-   "cves": [
-    "CVE-2026-160617"
-   ],
-   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: baru satu sumber. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-29T08:42:00Z",
-   "sources": [
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
-     "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-     "date": "2026-12-29T08:42:00Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-29T08:42:00Z"
-  },
-  {
-   "id": "CVE-2026-160618",
-   "cves": [
-    "CVE-2026-160618"
-   ],
-   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: baru satu sumber. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-29T08:42:00Z",
-   "sources": [
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
-     "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-     "date": "2026-12-29T08:42:00Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-29T08:42:00Z"
-  },
-  {
-   "id": "CVE-2026-160619",
-   "cves": [
-    "CVE-2026-160619"
-   ],
-   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: baru satu sumber. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-29T08:42:00Z",
-   "sources": [
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
-     "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-     "date": "2026-12-29T08:42:00Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-29T08:42:00Z"
-  },
-  {
-   "id": "CVE-2026-160620",
-   "cves": [
-    "CVE-2026-160620"
-   ],
-   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: baru satu sumber. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-29T08:42:00Z",
-   "sources": [
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
-     "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-     "date": "2026-12-29T08:42:00Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-29T08:42:00Z"
-  },
-  {
-   "id": "CVE-2026-160621",
-   "cves": [
-    "CVE-2026-160621"
-   ],
-   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: baru satu sumber. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-29T08:42:00Z",
-   "sources": [
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
-     "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-     "date": "2026-12-29T08:42:00Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-29T08:42:00Z"
   },
   {
    "id": "ART-4d7d6126c9",
@@ -2222,64 +2293,6 @@
    "analysis": "rules",
    "description": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
    "last_update": "2026-12-03T00:00:00Z"
-  },
-  {
-   "id": "CVE-2026-125160",
-   "cves": [
-    "CVE-2026-125160"
-   ],
-   "title": "TYPO3 CMS Information Disclosure Vulnerability",
-   "vendor": "TYPO3",
-   "product": "TYPO3 CMS",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-11-30T00:00:00Z",
-   "sources": [
-    {
-     "name": "CISA KEV",
-     "date": "2026-11-30T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-11-30",
-    "due_date": "2026-12-14",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "",
-   "description": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.",
-   "last_update": "2026-11-30T00:00:00Z"
-  },
-  {
-   "id": "CVE-2026-61500",
-   "cves": [
-    "CVE-2026-61500"
-   ],
-   "title": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
-   "vendor": "Rejetto",
-   "product": "HTTP File Server (HFS)",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-11-30T00:00:00Z",
-   "sources": [
-    {
-     "name": "CISA KEV",
-     "date": "2026-11-30T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-11-30",
-    "due_date": "2026-12-03",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "",
-   "description": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.",
-   "last_update": "2026-11-30T00:00:00Z"
   }
  ],
  "analysis_cache": {
@@ -8737,6 +8750,62 @@
    "rv": 4,
    "analyzed_at": "2026-12-29T20:12:25Z",
    "date": "2026-12-29T13:00:19Z"
+  },
+  "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/": {
+   "verdict": "likely",
+   "cves": [
+    "CVE-2026-150054",
+    "CVE-2026-160616",
+    "CVE-2026-160617",
+    "CVE-2026-160618",
+    "CVE-2026-160619",
+    "CVE-2026-160620",
+    "CVE-2026-160621"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-30T01:23:18Z",
+   "date": "2026-12-29T20:36:45Z"
+  },
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYWpfS2ZWQ0tqSHdydXpWQ2N0cm9XTUtzdmV6SDNvRWQwT2tPVS1oODQ5Z3dTRmxfZkRZaVBTRTJ3MXJBd3g3OUI1MXpZSWF6cmRiYjJ2QUlXbDl0Z0toQlJMVHlRRFo2ZGV2TDZPYmJzNExlVmo1aUhJQVY3UE5vTG9fa2plbXd2TlFFMDgzcUZwVmNQT3dFdkR4cm92ZFZPZlgxQVRKbkJlUQ?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-30T01:23:18Z",
+   "date": "2026-12-29T20:36:45Z"
+  },
+  "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5nUnY0QWk4a1B4VDZuTmVtRVlTRy01WGhrTC1NMTFEZ3g3aTh6SUFQclFncVBVelZGZjd3RmZpZzZFT3lwVWNzSWlGNDJDRzI1a1ItZ0JHeE1VU1FtRWZkTjhScTTSAWRBVV95cUxOZ1J2NEFpOGtQeFQ2bk5lbUVZU0ctNVhoa0wtTTExRGd4N2k4eklBUHJRZ3FQVXpWRmY3d0ZmaWc2RU95cFVjc0lpRjQyQ0cyNWtSLWdCR3hNVVNRbUVmZE44UnE0?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Hackers Actively Exploit Critical HaloPSA Zero-Day Vulnerability to Gain SYSTEM-Level Access",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-30T01:23:18Z",
+   "date": "2026-12-29T09:18:26Z"
+  },
+  "https://news.google.com/rss/articles/CBMiREFVX3lxTFAwTHRzLXdfaEtfMU1LaUdUU3M1UWxXS2dQbWJWOTBkVEFDekh3S2NZQzF0c1VoV3RQS0l2Y2hDQTlRRFZj?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "PaperCut patches seven NG/MF flaws after zero-day attacks, BleepingComputer reports",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-30T01:23:18Z",
+   "date": "2026-12-30T00:58:42Z"
   }
  }
 }
