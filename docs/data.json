@@ -1,15 +1,51 @@
 {
- "generated_at": "2026-12-30T01:23:18Z",
+ "generated_at": "2026-12-30T08:24:03Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 80,
+  "total": 79,
   "confirmed": 64,
   "likely": 7,
-  "watch": 9
+  "watch": 8
  },
  "items": [
+  {
+   "id": "CVE-2020-15175",
+   "cves": [
+    "CVE-2020-15175"
+   ],
+   "title": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+   "vendor": "GLPI Project / Teclib",
+   "product": "GLPI",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-29T00:00:00Z",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+     "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+     "date": "2026-12-30T05:18:45Z",
+     "primary": false
+    },
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-29T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-29",
+    "due_date": "2027-01-01",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "rules",
+   "description": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials.",
+   "last_update": "2026-12-30T05:18:45Z"
+  },
   {
    "id": "CVE-2026-150054",
    "cves": [
@@ -400,35 +436,6 @@
    "last_update": "2026-12-29T00:00:00Z"
   },
   {
-   "id": "CVE-2020-15175",
-   "cves": [
-    "CVE-2020-15175"
-   ],
-   "title": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
-   "vendor": "GLPI Project / Teclib",
-   "product": "GLPI",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-12-29T00:00:00Z",
-   "sources": [
-    {
-     "name": "CISA KEV",
-     "date": "2026-12-29T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-12-29",
-    "due_date": "2027-01-01",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "",
-   "description": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials.",
-   "last_update": "2026-12-29T00:00:00Z"
-  },
-  {
    "id": "CVE-2026-149358",
    "cves": [
     "CVE-2026-149358"
@@ -500,28 +507,6 @@
    "kev": null,
    "analysis": "rules",
    "last_update": "2026-12-28T15:00:00Z"
-  },
-  {
-   "id": "ART-25caa13fdc",
-   "cves": [],
-   "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-28T07:27:09Z",
-   "sources": [
-    {
-     "name": "SecurityWeek",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQXZrWHU0bmVSME81bVBuTC1MTnpKMHpKaFliSDJuUEJYM2NLam5WLVBRRklVV1F5NHE0RnlKNEMtQjJRTWM1cVY0OHF5bzN6MUxkdlE0eHp0MkhRUzk5VzFGZ0lBb0ZfRkN3cUlNYUVxM3pqOUsxUVNaemM5UUNNamJSWnFlSm9Gdk81VmU0OEnSAZYBQVVfeXFMTXVZQzVlaERIS3A2QVZQWVBud3g0SmZXaW5renR0a1o4U1BBSUNKR04ybWtWQlV0VXpCOTJSX21zb0tGQUZ6Z09zYnJhc1Q0U2RiRm96NFlBY0ZEa05PQzZoLXBFUC1NMjdKZnVMM3ZMX18tYlIxMG94V1dHNk1Nem9Ic28xS3BURThjTXBieUhIVGRfYUhR?oc=5",
-     "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
-     "date": "2026-12-28T07:27:09Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-28T07:27:09Z"
   },
   {
    "id": "CVE-2026-152654",
@@ -2296,18 +2281,6 @@
   }
  ],
  "analysis_cache": {
-  "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPd0VfNUdLSlo5MjhPdlJtUGw4dGl5TUZPODREMVBsaXAxUlZxNE84TlVYQVhBUGU4eXR0Z2swcFNvUG93eHRqN01hWEtKc05xY3pCWjFGTXJsaFN0OXc4NWNLOXZEMDBQWUc5Mks2NWp1TjYza0JOQ2pqeFZrNXNGZHZ5eDM3ZWFYYXBmdTAydk12T1k3N0hiTlNqMS1UWnZkQ044NVdDVXJyaHF0eGo0RlVIOTk1RlNTa2d2YVZkakRtOERkTUd4SE85RTl0dFV6X2Fr?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Chinese hackers leverage Cairn AI to exploit zero-day flaw against Asian universities",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-11-30T09:58:15Z",
-   "date": "2026-11-30T05:20:02Z"
-  },
   "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeWduek5yYldweVlQR3VsZjFDbmplTEMxUlgtZlktNWkwQU5xcTk3eUFoSjZiVFFxTjVpMFBfc0JMd2dOZ29ORjJaMkpzMmNJVkJGaWM4dXpUdUlZd3NtU3FxbFJYZjVTUEwzRS1KSzAzbnhNU1J3LTFqVXN6blpRZXljWW9rcTdQakVPaGtpQ2dxQUpDSFdVM2I2MFJiWk9ZUkE?oc=5": {
    "verdict": "rejected",
    "cves": [],
@@ -8806,6 +8779,20 @@
    "rv": 4,
    "analyzed_at": "2026-12-30T01:23:18Z",
    "date": "2026-12-30T00:58:42Z"
+  },
+  "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html": {
+   "verdict": "likely",
+   "cves": [
+    "CVE-2020-15175"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-30T08:24:03Z",
+   "date": "2026-12-30T05:18:45Z"
   }
  }
 }
