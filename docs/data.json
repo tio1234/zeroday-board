@@ -1,15 +1,37 @@
 {
- "generated_at": "2026-12-30T16:26:28Z",
+ "generated_at": "2026-12-30T22:21:11Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 77,
-  "confirmed": 64,
-  "likely": 7,
-  "watch": 6
+  "total": 82,
+  "confirmed": 72,
+  "likely": 0,
+  "watch": 10
  },
  "items": [
+  {
+   "id": "ART-67503d2492",
+   "cves": [],
+   "title": "CERT-In Apple Zero-Day Alert 2026: Actively Exploited Security Vulnerability in iPhones, iPads & Macs | Legal Implicatio",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-30T16:31:04Z",
+   "sources": [
+    {
+     "name": "Legal Maestros",
+     "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNdWJtRmdOVFN5U3EtQXpUc1dZU3NBSXNIeEdFR2hYWmhHVVhsOWRJaWJqWXNfakV3cU82LU0zZjFrOGdwYS1OUkhTdlZGUk13cEpTNUNGT3VoM0RIelNZSGNGRnJvVVdvN2RKSVZXTUF6Ykw2VnNOcWdId2hPSWRFV0xFMTRncHVSWFJROUJBUlBOY2lXS0xERkwwazByOF82NllKeDFpam9wR3p3U0lydlRKcmRUd3JNZ2wwWVFWc3hFMWNweXVZYm9RUFRzYldRLVduTkN6Ql9zS3ZaMjYxbXo2YUFrb1RMeXBpb2VwcEc2SVprYUFUYmlWM0ViTHM5RXZQSzg0S0ZuOWd6TEUzbUExMDMwUFVqN2M3RXdIaThrb2tT?oc=5",
+     "title": "CERT-In Apple Zero-Day Alert 2026: Actively Exploited Security Vulnerability in iPhones, iPads & Macs | Legal Implications Under IT Act",
+     "date": "2026-12-30T16:31:04Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-30T16:31:04Z"
+  },
   {
    "id": "CVE-2020-15175",
    "cves": [
@@ -47,6 +69,266 @@
    "last_update": "2026-12-30T05:18:45Z"
   },
   {
+   "id": "CVE-2026-107105",
+   "cves": [
+    "CVE-2026-107105"
+   ],
+   "title": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "vendor": "Trellix",
+   "product": "Trellix HX Console",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-30T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-30T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-30",
+    "due_date": "2027-01-02",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "",
+   "description": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-13403.",
+   "last_update": "2026-12-30T00:00:00Z"
+  },
+  {
+   "id": "CVE-2026-149566",
+   "cves": [
+    "CVE-2026-149566"
+   ],
+   "title": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+   "vendor": "Broadcom",
+   "product": "VMware vCenter",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-30T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-30T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-30",
+    "due_date": "2027-01-02",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "",
+   "description": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.",
+   "last_update": "2026-12-30T00:00:00Z"
+  },
+  {
+   "id": "CVE-2026-13403",
+   "cves": [
+    "CVE-2026-13403"
+   ],
+   "title": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+   "vendor": "Trellix",
+   "product": "Trellix HX Console",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-30T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-30T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-30",
+    "due_date": "2027-01-02",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "",
+   "description": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-107105.",
+   "last_update": "2026-12-30T00:00:00Z"
+  },
+  {
+   "id": "CVE-2026-107101",
+   "cves": [
+    "CVE-2026-107101"
+   ],
+   "title": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+   "vendor": "Trellix",
+   "product": "Trellix HX Console",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-23T06:47:22Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-30T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101",
+     "title": "CISA KEV + detail NVD"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+     "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+     "date": "2026-12-24T09:24:16Z",
+     "primary": false
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-30",
+    "due_date": "2027-01-02",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "rules",
+   "description": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information. This vulnerability can be chained with CVE-2026-107105 and CVE-2026-13403.",
+   "last_update": "2026-12-30T00:00:00Z"
+  },
+  {
+   "id": "CVE-2026-94182",
+   "cves": [
+    "CVE-2026-94182"
+   ],
+   "title": "PaperCut NG/MF Weak Authentication Vulnerability",
+   "vendor": "PaperCut",
+   "product": "PaperCut NG/MF",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-30T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-30T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-30",
+    "due_date": "2027-01-02",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "",
+   "description": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality.",
+   "last_update": "2026-12-30T00:00:00Z"
+  },
+  {
+   "id": "CVE-2026-160616",
+   "cves": [
+    "CVE-2026-160616"
+   ],
+   "title": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+   "vendor": "PaperCut",
+   "product": "PaperCut NG/MF",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-29T08:42:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-30T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616",
+     "title": "CISA KEV + detail NVD"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+     "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+     "date": "2026-12-29T20:36:45Z",
+     "primary": false
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-30",
+    "due_date": "2027-01-13",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "rules",
+   "description": "PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings.",
+   "last_update": "2026-12-30T00:00:00Z"
+  },
+  {
+   "id": "CVE-2026-160618",
+   "cves": [
+    "CVE-2026-160618"
+   ],
+   "title": "PaperCut MF External Control of File Name or Path Vulnerability",
+   "vendor": "PaperCut",
+   "product": "NG/MF",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-29T08:42:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-30T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160618",
+     "title": "CISA KEV + detail NVD"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+     "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+     "date": "2026-12-29T20:36:45Z",
+     "primary": false
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-30",
+    "due_date": "2027-01-13",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "rules",
+   "description": "PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account.",
+   "last_update": "2026-12-30T00:00:00Z"
+  },
+  {
+   "id": "CVE-2026-160619",
+   "cves": [
+    "CVE-2026-160619"
+   ],
+   "title": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
+   "vendor": "PaperCut",
+   "product": "MF",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-29T08:42:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-30T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619",
+     "title": "CISA KEV + detail NVD"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+     "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+     "date": "2026-12-29T20:36:45Z",
+     "primary": false
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-30",
+    "due_date": "2027-01-02",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "rules",
+   "description": "PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges.",
+   "last_update": "2026-12-30T00:00:00Z"
+  },
+  {
    "id": "CVE-2026-150054",
    "cves": [
     "CVE-2026-150054"
@@ -54,8 +336,8 @@
    "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
    "vendor": "",
    "product": "",
-   "verdict": "likely",
-   "reason": "CVE dilaporkan oleh 2 sumber berbeda.",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: baru satu sumber. Cek manual sebelum dipercaya.",
    "first_seen": "2026-12-29T08:42:00Z",
    "sources": [
     {
@@ -63,44 +345,6 @@
      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
      "date": "2026-12-29T20:36:45Z",
-     "primary": false
-    },
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
-     "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-     "date": "2026-12-29T08:42:00Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-29T20:36:45Z"
-  },
-  {
-   "id": "CVE-2026-160616",
-   "cves": [
-    "CVE-2026-160616"
-   ],
-   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-   "vendor": "",
-   "product": "",
-   "verdict": "likely",
-   "reason": "CVE dilaporkan oleh 2 sumber berbeda.",
-   "first_seen": "2026-12-29T08:42:00Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-     "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-     "date": "2026-12-29T20:36:45Z",
-     "primary": false
-    },
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
-     "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-     "date": "2026-12-29T08:42:00Z",
      "primary": false
     }
    ],
@@ -116,8 +360,8 @@
    "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
    "vendor": "",
    "product": "",
-   "verdict": "likely",
-   "reason": "CVE dilaporkan oleh 2 sumber berbeda.",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: baru satu sumber. Cek manual sebelum dipercaya.",
    "first_seen": "2026-12-29T08:42:00Z",
    "sources": [
     {
@@ -125,75 +369,6 @@
      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
      "date": "2026-12-29T20:36:45Z",
-     "primary": false
-    },
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
-     "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-     "date": "2026-12-29T08:42:00Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-29T20:36:45Z"
-  },
-  {
-   "id": "CVE-2026-160618",
-   "cves": [
-    "CVE-2026-160618"
-   ],
-   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-   "vendor": "",
-   "product": "",
-   "verdict": "likely",
-   "reason": "CVE dilaporkan oleh 2 sumber berbeda.",
-   "first_seen": "2026-12-29T08:42:00Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-     "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-     "date": "2026-12-29T20:36:45Z",
-     "primary": false
-    },
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
-     "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-     "date": "2026-12-29T08:42:00Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-29T20:36:45Z"
-  },
-  {
-   "id": "CVE-2026-160619",
-   "cves": [
-    "CVE-2026-160619"
-   ],
-   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-   "vendor": "",
-   "product": "",
-   "verdict": "likely",
-   "reason": "CVE dilaporkan oleh 2 sumber berbeda.",
-   "first_seen": "2026-12-29T08:42:00Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-     "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-     "date": "2026-12-29T20:36:45Z",
-     "primary": false
-    },
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
-     "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-     "date": "2026-12-29T08:42:00Z",
      "primary": false
     }
    ],
@@ -209,8 +384,8 @@
    "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
    "vendor": "",
    "product": "",
-   "verdict": "likely",
-   "reason": "CVE dilaporkan oleh 2 sumber berbeda.",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: baru satu sumber. Cek manual sebelum dipercaya.",
    "first_seen": "2026-12-29T08:42:00Z",
    "sources": [
     {
@@ -218,13 +393,6 @@
      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
      "date": "2026-12-29T20:36:45Z",
-     "primary": false
-    },
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
-     "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-     "date": "2026-12-29T08:42:00Z",
      "primary": false
     }
    ],
@@ -240,8 +408,8 @@
    "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
    "vendor": "",
    "product": "",
-   "verdict": "likely",
-   "reason": "CVE dilaporkan oleh 2 sumber berbeda.",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: baru satu sumber. Cek manual sebelum dipercaya.",
    "first_seen": "2026-12-29T08:42:00Z",
    "sources": [
     {
@@ -249,13 +417,6 @@
      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
      "date": "2026-12-29T20:36:45Z",
-     "primary": false
-    },
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
-     "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-     "date": "2026-12-29T08:42:00Z",
      "primary": false
     }
    ],
@@ -550,30 +711,6 @@
    "analysis": "",
    "description": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.",
    "last_update": "2026-12-28T00:00:00Z"
-  },
-  {
-   "id": "CVE-2026-107101",
-   "cves": [
-    "CVE-2026-107101"
-   ],
-   "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: baru satu sumber. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-23T06:47:22Z",
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-     "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-     "date": "2026-12-24T09:24:16Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-24T09:24:16Z"
   },
   {
    "id": "CVE-2026-156441",
@@ -8761,6 +8898,54 @@
    "rv": 4,
    "analyzed_at": "2026-12-30T16:26:28Z",
    "date": "2026-12-30T05:18:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcXN4LTAzalJFa3gwRUNHVmp1ckFDWmNkRU5reWg2WElLWHo2SjVyUW8zNjc1TUZlNnRBLXBGNXU3ZlhMUWRmX2ptWnp1QnhBbHc4VGhia2hqbGR5UGxHMFBEaUJOV2owY3YxNngtbm9tQUg0Nk5LeW5mVjlRYjNNX2c2cFhoeHR2Rk5nekhBZ0x4OHhqbVB5RkVweHFLdWhZOUNR?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Hackers exploit HaloPSA zero-day that gives attackers full system control",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-30T22:21:11Z",
+   "date": "2026-12-30T12:36:39Z"
+  },
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZVdlYU5QejFmWXZ4WmF5d1RpM19rTGdpekpfSlh6WG12VG5VUVNjNmlsLVlPT3d4TUpKZThBT2NsZjM3WDdVOEMxNDd5NkIxY2hMWmI3eHlWODktd2syZTJWUXlVTmowTFVOYWR4MmxpRnZOWTlKYm9jdG9qU0RXTXNTTU11LVlGdmJXTjhNTGNWRFdfUkRPM0Q5ZzdMd09mYWpyTFVn?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Critical vulnerability in ByteDance AI tool UI-TARS exploited in the wild",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-30T22:21:11Z",
+   "date": "2026-12-30T16:33:17Z"
+  },
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZXFfQ0laSllvNmdGRU1PdHdHM1pRNVJEaXdCa3Y1VGJaMXJ6RElWNG11UmZJb2JuczFHZ3VhdkQ4eDdPNU9xckx3b3pvaHB6ZzhFVm9LYzdjbXNYN3JwVzhnR2FTTG0xT0otMEMtYkdQT2JWbzk4RmQ0Zmo3SDZrSVM0NE4xaGUzTnVyTjFjOWtmVWd3NGNweWRkWXNOTjVTVjFZ?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "PaperCut patches seven flaws in print software after hackers chained zero-days for remote code execution",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-30T22:21:11Z",
+   "date": "2026-12-30T16:35:06Z"
+  },
+  "https://news.google.com/rss/articles/CBMipAJBVV95cUxNdWJtRmdOVFN5U3EtQXpUc1dZU3NBSXNIeEdFR2hYWmhHVVhsOWRJaWJqWXNfakV3cU82LU0zZjFrOGdwYS1OUkhTdlZGUk13cEpTNUNGT3VoM0RIelNZSGNGRnJvVVdvN2RKSVZXTUF6Ykw2VnNOcWdId2hPSWRFV0xFMTRncHVSWFJROUJBUlBOY2lXS0xERkwwazByOF82NllKeDFpam9wR3p3U0lydlRKcmRUd3JNZ2wwWVFWc3hFMWNweXVZYm9RUFRzYldRLVduTkN6Ql9zS3ZaMjYxbXo2YUFrb1RMeXBpb2VwcEc2SVprYUFUYmlWM0ViTHM5RXZQSzg0S0ZuOWd6TEUzbUExMDMwUFVqN2M3RXdIaThrb2tT?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "CERT-In Apple Zero-Day Alert 2026: Actively Exploited Security Vulnerability in iPhones, iPads & Macs | Legal Implicatio",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-30T22:21:11Z",
+   "date": "2026-12-30T16:31:04Z"
   }
  }
 }
