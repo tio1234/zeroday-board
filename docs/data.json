@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-31T10:29:41Z",
+ "generated_at": "2026-12-31T18:04:42Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 80,
-  "confirmed": 72,
+  "total": 81,
+  "confirmed": 73,
   "likely": 0,
   "watch": 8
  },
@@ -67,6 +67,35 @@
    "kev": null,
    "analysis": "rules",
    "last_update": "2026-12-31T01:58:19Z"
+  },
+  {
+   "id": "CVE-2026-160777",
+   "cves": [
+    "CVE-2026-160777"
+   ],
+   "title": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "vendor": "Halo Service Solutions",
+   "product": "HaloPSA",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-31T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-31T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-31",
+    "due_date": "2027-01-03",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "",
+   "description": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be used to create an Administrator API application, reset administrator passwords, and delete tickets.",
+   "last_update": "2026-12-31T00:00:00Z"
   },
   {
    "id": "ART-67503d2492",
@@ -2345,20 +2374,6 @@
    "analyzed_at": "2026-12-03T12:57:17Z",
    "date": "2026-12-02T22:00:00Z"
   },
-  "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU0pLbGxpdzFycjZJbm9vZXpHcXNZeXEtdlpEbzZvdy1ldF9xOGZEWnNGLUpseFdCMFIwakhWSFFadVBxcFBxY2JrSkY2MmRCSE9uOVpvWjlfVFFzN3huMy1qdW5JWnUtNHZNajJyeXo3OGRxZmprX190VXZmTGszdGFRbHB3Yi1IbmFJWW5RZ0Vya2NseW9jYkt6MVhWSWxVbTg5ckFzZw?oc=5": {
-   "verdict": "likely",
-   "cves": [
-    "CVE-2026-125615"
-   ],
-   "vendor": "",
-   "product": "",
-   "title": "CVE-2026-125615: Critical Movable Type RCE Vulnerability Exploited in the Wild",
-   "reason": "Artikel menyebut CVE dan indikasi eksploitasi aktif (analisis kata kunci).",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-12-03T12:57:17Z",
-   "date": "2026-12-01T13:05:36Z"
-  },
   "https://news.google.com/rss/articles/CBMikgFBVV95cUxONUhjWVRWeWYwRHhBSlVWdGswUzFOeWk2U1BuNnFGR29aMDNyd0MwX3RHZFNvTTRBSWZkTE94dFhCRXFYc0lOU3RPSUk1bVV0QjUxNWFpTENrQ2dVcWRCM0M4VThyVzR5SHVXNkxZdjhEdllDcHY1N1h5ZHdHWVFTcVVmM1RDY3pUSmUxdGd2RVlEdw?oc=5": {
    "verdict": "rejected",
    "cves": [],
@@ -2370,18 +2385,6 @@
    "rv": 4,
    "analyzed_at": "2026-12-03T12:57:17Z",
    "date": "2026-12-02T18:15:04Z"
-  },
-  "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5xdUFvWU1Td2hFdTh5eDVxNHhIMG9Td3NSeEZLazZOR0I0Mkl0WU1mUVRaV3ZoUDhfN0xzNVBXNjZtZw?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Phantom Blade Zero Day 3 – Pushing Further on Hellwalker!",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-12-03T12:57:17Z",
-   "date": "2026-12-01T17:41:51Z"
   },
   "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/": {
    "verdict": "likely",
@@ -8919,6 +8922,68 @@
    "rv": 4,
    "analyzed_at": "2026-12-31T10:29:41Z",
    "date": "2026-12-31T08:48:35Z"
+  },
+  "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-31T18:04:42Z",
+   "date": "2026-12-31T15:17:26Z"
+  },
+  "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/": {
+   "verdict": "rejected",
+   "cves": [
+    "CVE-2026-159651"
+   ],
+   "vendor": "",
+   "product": "",
+   "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-31T18:04:42Z",
+   "date": "2026-12-31T10:47:21Z"
+  },
+  "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yMWVvZ1BYODBhWHNOMFRsSUNkbTlGYk80RFBMNEw0WjgtNDAybHNXNWFiem1pbHFPLUNzaEZEendnX0tTbTkzWDNFaHVhLTJJSk1NRXNZNGNWVWw0UlR0ZU9vTllMSmVHN1AyeEZsMVdfR3Z3M2pMdi04bXFxckU?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-31T18:04:42Z",
+   "date": "2026-12-31T15:17:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMib0FVX3lxTE12bHBOZXFlX0FQOWR6SDNqSndNREdzNEVlaHhldWpJRjI3SldsRXFpSkplNDNzUlVEX3oyU2JzSXR3Qk52RU50NjM0TkRvbnJnN3dzeDkzUUpwM0NJWXhaZDF3WE1kc0lqRWZIR0gwWQ?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "ZeroTier discloses breach linked to suspected zero-day vulnerability",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-31T18:04:42Z",
+   "date": "2026-12-31T15:59:43Z"
+  },
+  "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMmpBdUxfYUpRYjdLeG5kdWk1cFBOd1I1QmEwNzg1ZkJ5bE9TVDlTR2NUdHJqT1l0NG1HbnNxaTFZdUJYOWE2SmU3NHRJMVhPV0xLaW9yOEJ2MUd4QVB0TDVTdURnZW8tb3VRZ2dKajdSVVI4YWxsTDNyM0VjX3A0TUVB?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-31T18:04:42Z",
+   "date": "2026-12-31T08:48:00Z"
   }
  }
 }
