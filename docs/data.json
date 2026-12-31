@@ -1,15 +1,37 @@
 {
- "generated_at": "2026-12-30T22:21:11Z",
+ "generated_at": "2026-12-31T02:56:50Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 82,
+  "total": 83,
   "confirmed": 72,
   "likely": 0,
-  "watch": 10
+  "watch": 11
  },
  "items": [
+  {
+   "id": "ART-b32bc04252",
+   "cves": [],
+   "title": "2026 Infrastructure Meltdown: Overlapping Retirements, Zero-Day Exploitation, and Migration Shockwaves + Video",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2026-12-31T01:58:19Z",
+   "sources": [
+    {
+     "name": "Howl.Link",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1pZS1BNUJQYjBjaEJiamJneWRXbTN2VWRpelk0TnhFbkpJclNxRVZNR2QxNHFsR3hjUjdR?oc=5",
+     "title": "2026 Infrastructure Meltdown: Overlapping Retirements, Zero-Day Exploitation, and Migration Shockwaves + Video",
+     "date": "2026-12-31T01:58:19Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2026-12-31T01:58:19Z"
+  },
   {
    "id": "ART-67503d2492",
    "cves": [],
@@ -24,13 +46,13 @@
      "name": "Legal Maestros",
      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNdWJtRmdOVFN5U3EtQXpUc1dZU3NBSXNIeEdFR2hYWmhHVVhsOWRJaWJqWXNfakV3cU82LU0zZjFrOGdwYS1OUkhTdlZGUk13cEpTNUNGT3VoM0RIelNZSGNGRnJvVVdvN2RKSVZXTUF6Ykw2VnNOcWdId2hPSWRFV0xFMTRncHVSWFJROUJBUlBOY2lXS0xERkwwazByOF82NllKeDFpam9wR3p3U0lydlRKcmRUd3JNZ2wwWVFWc3hFMWNweXVZYm9RUFRzYldRLVduTkN6Ql9zS3ZaMjYxbXo2YUFrb1RMeXBpb2VwcEc2SVprYUFUYmlWM0ViTHM5RXZQSzg0S0ZuOWd6TEUzbUExMDMwUFVqN2M3RXdIaThrb2tT?oc=5",
      "title": "CERT-In Apple Zero-Day Alert 2026: Actively Exploited Security Vulnerability in iPhones, iPads & Macs | Legal Implications Under IT Act",
-     "date": "2026-12-30T16:31:04Z",
+     "date": "2026-12-30T16:50:38Z",
      "primary": false
     }
    ],
    "kev": null,
    "analysis": "rules",
-   "last_update": "2026-12-30T16:31:04Z"
+   "last_update": "2026-12-30T16:50:38Z"
   },
   {
    "id": "CVE-2020-15175",
@@ -713,42 +735,6 @@
    "last_update": "2026-12-28T00:00:00Z"
   },
   {
-   "id": "CVE-2026-156441",
-   "cves": [
-    "CVE-2026-156441"
-   ],
-   "title": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
-   "vendor": "Quantum",
-   "product": "CatDV",
-   "verdict": "confirmed",
-   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
-   "first_seen": "2026-12-23T00:00:00Z",
-   "sources": [
-    {
-     "name": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-     "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-     "date": "2026-12-24T05:48:28Z",
-     "primary": false
-    },
-    {
-     "name": "CISA KEV",
-     "date": "2026-12-23T00:00:00Z",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
-     "title": "CISA KEV + detail NVD"
-    }
-   ],
-   "kev": {
-    "date_added": "2026-12-23",
-    "due_date": "2026-12-26",
-    "ransomware": "Unknown",
-    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
-   },
-   "analysis": "rules",
-   "description": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
-   "last_update": "2026-12-24T05:48:28Z"
-  },
-  {
    "id": "CVE-2026-156442",
    "cves": [
     "CVE-2026-156442"
@@ -775,6 +761,35 @@
    },
    "analysis": "rules",
    "description": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
+   "last_update": "2026-12-23T00:00:00Z"
+  },
+  {
+   "id": "CVE-2026-156441",
+   "cves": [
+    "CVE-2026-156441"
+   ],
+   "title": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+   "vendor": "Quantum",
+   "product": "CatDV",
+   "verdict": "confirmed",
+   "reason": "Masuk katalog CISA Known Exploited Vulnerabilities (eksploitasi aktif terkonfirmasi).",
+   "first_seen": "2026-12-23T00:00:00Z",
+   "sources": [
+    {
+     "name": "CISA KEV",
+     "date": "2026-12-23T00:00:00Z",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+     "title": "CISA KEV + detail NVD"
+    }
+   ],
+   "kev": {
+    "date_added": "2026-12-23",
+    "due_date": "2026-12-26",
+    "ransomware": "Unknown",
+    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines."
+   },
+   "analysis": "rules",
+   "description": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
    "last_update": "2026-12-23T00:00:00Z"
   },
   {
@@ -2374,18 +2389,6 @@
   }
  ],
  "analysis_cache": {
-  "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iQkJfTjk3Ym1yU0p4VjhSaFFRSEhLWF9FRURfUkJDaE93NWZuOG1YaXdxWnRqTzZzclE4Q21TRGJjOHkyTl9ZbEhYelMwamw1cTFyekQ4RG94T2NGZjB0elNXVEZtcGNsTkpsaWRCRm1SenNNcEE?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Physics Model Helps Monitor For Zero-day Quantum Key Attacks",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-12-01T11:57:01Z",
-   "date": "2026-12-01T00:49:08Z"
-  },
   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU0g5M2EwcFByNmJFTHBBSFFGN2xsUUMzOVFtMnZ4SkhockF0S0dac3F1VGFwc2dwYTRxMGNnT29NbVZTeHd6VFRrRjhFNWp1MVlSbFVmY0ZCdG5OZHVFcU5lOGZJZGVaRUlpVHdHOTg2a3pTa2xFNzk0M2ctSEZhcVVmTWhzcVVIaGRwcXZpczBLNE52X19XNXpPM3FNOHVHVURobUtick5IWDA?oc=5": {
    "verdict": "rejected",
    "cves": [],
@@ -8946,6 +8949,30 @@
    "rv": 4,
    "analyzed_at": "2026-12-30T22:21:11Z",
    "date": "2026-12-30T16:31:04Z"
+  },
+  "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbG1FeXJMcVpzR2V4ME9ZeG9lTGNwczduSUtRUHUtZUVtQWVDLU5ocGkxZDV3NWhuczI2eUgzZnZtcWUzdEFWbXhVTzEzWURjNmVNX3dNX0RweEdMQ3ZDdXQwSjlCVHFiQWpWbXlrV3laSWNrdWhSMUNkVHJuanhXUzhGMzIzSFJGYVQtOWluWHhqS2lDeFZwb3JmSk1tdnA0S0hLeXh3WjJSODNGNW14YzdWTC1sdXZ4R3p6SGRDdFp4X3NpTElIZXZn?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "KMAland Boys Wrestling (12/30): 2-0 day for Syracuse",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-31T02:56:50Z",
+   "date": "2026-12-31T01:42:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1pZS1BNUJQYjBjaEJiamJneWRXbTN2VWRpelk0TnhFbkpJclNxRVZNR2QxNHFsR3hjUjdR?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "2026 Infrastructure Meltdown: Overlapping Retirements, Zero-Day Exploitation, and Migration Shockwaves + Video",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-31T02:56:50Z",
+   "date": "2026-12-31T01:58:19Z"
   }
  }
 }
