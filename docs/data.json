@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-31T18:04:42Z",
+ "generated_at": "2026-12-31T23:29:40Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 81,
+  "total": 80,
   "confirmed": 73,
   "likely": 0,
-  "watch": 8
+  "watch": 7
  },
  "items": [
   {
@@ -466,28 +466,6 @@
     {
      "name": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-     "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-     "date": "2026-12-29T20:36:45Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-29T20:36:45Z"
-  },
-  {
-   "id": "ART-93f65f3668",
-   "cves": [],
-   "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-29T20:36:45Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYWpfS2ZWQ0tqSHdydXpWQ2N0cm9XTUtzdmV6SDNvRWQwT2tPVS1oODQ5Z3dTRmxfZkRZaVBTRTJ3MXJBd3g3OUI1MXpZSWF6cmRiYjJ2QUlXbDl0Z0toQlJMVHlRRFo2ZGV2TDZPYmJzNExlVmo1aUhJQVY3UE5vTG9fa2plbXd2TlFFMDgzcUZwVmNQT3dFdkR4cm92ZFZPZlgxQVRKbkJlUQ?oc=5",
      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
      "date": "2026-12-29T20:36:45Z",
      "primary": false
@@ -8984,6 +8962,18 @@
    "rv": 4,
    "analyzed_at": "2026-12-31T18:04:42Z",
    "date": "2026-12-31T08:48:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWlFBcm95Z1d6UDBiaWYzRjhWMzVLSEIyTXlqdUZyLWxFUG51ZVNJcmZfejJWTWJpN05ldUVtWW10YkhDY2RINjZvNjV3VHRMMzQ1aVNXVGdFeWRBYmpIY1hFWmo4VnV3QU5zczhTdGV5WWJGYnpSWXJoZGZTN0twazkwZU1Kcl9ZdDNhZjF2bjA2bWZFNDRRRnUyUUNHLXctNG84?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "CISA flags actively exploited VMware vCenter and Trellix flaws, sets January patch deadline",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2026-12-31T23:29:40Z",
+   "date": "2026-12-31T18:30:12Z"
   }
  }
 }
