@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T12:35:11Z",
+ "generated_at": "2027-01-01T20:29:23Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
@@ -10,6 +10,28 @@
   "watch": 6
  },
  "items": [
+  {
+   "id": "ART-986d241a12",
+   "cves": [],
+   "title": "Halo2Shell Zero-Day Under Fire: CISA Sets January 3 Deadline as HaloPSA Exploitation Spreads + Video",
+   "vendor": "",
+   "product": "",
+   "verdict": "watch",
+   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
+   "first_seen": "2027-01-01T18:55:44Z",
+   "sources": [
+    {
+     "name": "Howl.Link",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1iLUFqcEVPdnI1Y3dYRHYyaWF3Z3kyVWozRW1zS2tjeThXaDFzX3pDajlkVDBnb3lqQllB?oc=5",
+     "title": "Halo2Shell Zero-Day Under Fire: CISA Sets January 3 Deadline as HaloPSA Exploitation Spreads + Video",
+     "date": "2027-01-01T18:55:44Z",
+     "primary": false
+    }
+   ],
+   "kev": null,
+   "analysis": "rules",
+   "last_update": "2027-01-01T18:55:44Z"
+  },
   {
    "id": "CVE-2026-107101",
    "cves": [
@@ -74,28 +96,6 @@
    "analysis": "",
    "description": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be used to create an Administrator API application, reset administrator passwords, and delete tickets.",
    "last_update": "2026-12-31T00:00:00Z"
-  },
-  {
-   "id": "ART-67503d2492",
-   "cves": [],
-   "title": "CERT-In Apple Zero-Day Alert 2026: Actively Exploited Security Vulnerability in iPhones, iPads & Macs | Legal Implicatio",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-30T16:31:04Z",
-   "sources": [
-    {
-     "name": "Legal Maestros",
-     "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNdWJtRmdOVFN5U3EtQXpUc1dZU3NBSXNIeEdFR2hYWmhHVVhsOWRJaWJqWXNfakV3cU82LU0zZjFrOGdwYS1OUkhTdlZGUk13cEpTNUNGT3VoM0RIelNZSGNGRnJvVVdvN2RKSVZXTUF6Ykw2VnNOcWdId2hPSWRFV0xFMTRncHVSWFJROUJBUlBOY2lXS0xERkwwazByOF82NllKeDFpam9wR3p3U0lydlRKcmRUd3JNZ2wwWVFWc3hFMWNweXVZYm9RUFRzYldRLVduTkN6Ql9zS3ZaMjYxbXo2YUFrb1RMeXBpb2VwcEc2SVprYUFUYmlWM0ViTHM5RXZQSzg0S0ZuOWd6TEUzbUExMDMwUFVqN2M3RXdIaThrb2tT?oc=5",
-     "title": "CERT-In Apple Zero-Day Alert 2026: Actively Exploited Security Vulnerability in iPhones, iPads & Macs | Legal Implications Under IT Act",
-     "date": "2026-12-30T16:50:38Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-30T16:50:38Z"
   },
   {
    "id": "CVE-2020-15175",
@@ -2329,18 +2329,6 @@
    "rv": 4,
    "analyzed_at": "2026-12-03T12:57:17Z",
    "date": "2026-12-02T22:00:00Z"
-  },
-  "https://news.google.com/rss/articles/CBMikgFBVV95cUxONUhjWVRWeWYwRHhBSlVWdGswUzFOeWk2U1BuNnFGR29aMDNyd0MwX3RHZFNvTTRBSWZkTE94dFhCRXFYc0lOU3RPSUk1bVV0QjUxNWFpTENrQ2dVcWRCM0M4VThyVzR5SHVXNkxZdjhEdllDcHY1N1h5ZHdHWVFTcVVmM1RDY3pUSmUxdGd2RVlEdw?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Anthropic's Claude Code finds 0-day logic bugs in macOS and Caliptra",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-12-03T12:57:17Z",
-   "date": "2026-12-02T18:15:04Z"
   },
   "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/": {
    "verdict": "likely",
@@ -8988,6 +8976,30 @@
    "rv": 4,
    "analyzed_at": "2027-01-01T12:35:11Z",
    "date": "2027-01-01T09:45:29Z"
+  },
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc0ZWZ3p1a1BfRXJGeVRPMVBzTHpzLXhzZjFlMTJNSGg0a1VqdVNBbElFRlpfR240bUhDOUxpTk1Mc2NGVjVwLWx2OHFtV3lGNE5tOW1SYTc0TmMzMjJUSUdYV0NsVWI0TElxdmNMcFpralc2aXVXejRMNHhPOVUzMWs5bVE1R1BRRmdlSkctbEQ?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "CISA sets Jan. 3 emergency deadline for HaloPSA Halo2Shell zero-day",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2027-01-01T20:29:23Z",
+   "date": "2027-01-01T13:25:58Z"
+  },
+  "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1iLUFqcEVPdnI1Y3dYRHYyaWF3Z3kyVWozRW1zS2tjeThXaDFzX3pDajlkVDBnb3lqQllB?oc=5": {
+   "verdict": "likely",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Halo2Shell Zero-Day Under Fire: CISA Sets January 3 Deadline as HaloPSA Exploitation Spreads + Video",
+   "reason": "Judul menyebut zero-day dan isi menunjukkan eksploitasi/belum ada patch. Belum ada ID CVE, verifikasi manual.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2027-01-01T20:29:23Z",
+   "date": "2027-01-01T18:55:44Z"
   }
  }
 }
