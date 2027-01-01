@@ -1,13 +1,13 @@
 {
- "generated_at": "2027-01-01T03:58:37Z",
+ "generated_at": "2027-01-01T12:35:11Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 80,
+  "total": 79,
   "confirmed": 73,
   "likely": 0,
-  "watch": 7
+  "watch": 6
  },
  "items": [
   {
@@ -45,28 +45,6 @@
    "analysis": "rules",
    "description": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information. This vulnerability can be chained with CVE-2026-107105 and CVE-2026-13403.",
    "last_update": "2026-12-31T08:48:35Z"
-  },
-  {
-   "id": "ART-b32bc04252",
-   "cves": [],
-   "title": "2026 Infrastructure Meltdown: Overlapping Retirements, Zero-Day Exploitation, and Migration Shockwaves + Video",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: tidak ada ID CVE. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-31T01:58:19Z",
-   "sources": [
-    {
-     "name": "Howl.Link",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1pZS1BNUJQYjBjaEJiamJneWRXbTN2VWRpelk0TnhFbkpJclNxRVZNR2QxNHFsR3hjUjdR?oc=5",
-     "title": "2026 Infrastructure Meltdown: Overlapping Retirements, Zero-Day Exploitation, and Migration Shockwaves + Video",
-     "date": "2026-12-31T01:58:19Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-31T01:58:19Z"
   },
   {
    "id": "CVE-2026-160777",
@@ -8974,6 +8952,42 @@
    "rv": 4,
    "analyzed_at": "2026-12-31T23:29:40Z",
    "date": "2026-12-31T18:30:12Z"
+  },
+  "https://news.google.com/rss/articles/CBMiREFVX3lxTE4wZjltZno5X3d1QkpmcTE2RXpPeE9SUkx2dWJTWjh4SWMxY3A5UjJWeWt1eldTRGFJbWQxeF9MTGstVzRw?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Google unveils Gemini Titanium, says testers found over 100 zero-days in 48 hours",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2027-01-01T12:35:11Z",
+   "date": "2026-12-31T18:36:51Z"
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTE5zYUtjVnJLd2tieHhVb21lSFRxWkVXR3hvcFRIeW85RkZfTkJOUGZSRWF2VEVpb294TXZzdEM5TmU4WVI0bnE1TGxlbEhoVkc4ZUh6WWZ1bjMxWXRaLXpFXy1ieVF0eDdJQkI0RFpKSHNIdkF6Y0E?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "iPhone Zero-Day: NCERT Urges Pakistanis to Install iOS 27.3.1",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2027-01-01T12:35:11Z",
+   "date": "2027-01-01T11:11:19Z"
+  },
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV00tb0p0UElQV0hJM2M2MjRJZkMtQU1NcFdlb21SUi10WUZaY25PSkFyME1iVkc4MmlfZ2ZaRVljTjR3bVdkOHR3dDRZcVRIZFN4QlhkQUdENHRJb3lQMmtSMlJ0b095TGp5bGoxcnN4ZnpOWUE2RW83REV5Tnk4R1duVXg1QWJw?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Pakistan NCERT Issues Urgent iPhone Zero-Day Update Alert",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2027-01-01T12:35:11Z",
+   "date": "2027-01-01T09:45:29Z"
   }
  }
 }
