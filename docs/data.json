@@ -1,13 +1,13 @@
 {
- "generated_at": "2027-01-02T08:29:07Z",
+ "generated_at": "2027-01-02T15:44:35Z",
  "window_days": 30,
  "analysis_mode": "rules",
  "kev_status": "ok",
  "counts": {
-  "total": 78,
+  "total": 74,
   "confirmed": 72,
   "likely": 0,
-  "watch": 6
+  "watch": 2
  },
  "items": [
   {
@@ -266,13 +266,6 @@
      "date": "2026-12-30T00:00:00Z",
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616",
      "title": "CISA KEV + detail NVD"
-    },
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-     "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-     "date": "2026-12-29T20:36:45Z",
-     "primary": false
     }
    ],
    "kev": {
@@ -302,13 +295,6 @@
      "date": "2026-12-30T00:00:00Z",
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160618",
      "title": "CISA KEV + detail NVD"
-    },
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-     "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-     "date": "2026-12-29T20:36:45Z",
-     "primary": false
     }
    ],
    "kev": {
@@ -338,13 +324,6 @@
      "date": "2026-12-30T00:00:00Z",
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619",
      "title": "CISA KEV + detail NVD"
-    },
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-     "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-     "date": "2026-12-29T20:36:45Z",
-     "primary": false
     }
    ],
    "kev": {
@@ -356,102 +335,6 @@
    "analysis": "rules",
    "description": "PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges.",
    "last_update": "2026-12-30T00:00:00Z"
-  },
-  {
-   "id": "CVE-2026-150054",
-   "cves": [
-    "CVE-2026-150054"
-   ],
-   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: baru satu sumber. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-29T08:42:00Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-     "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-     "date": "2026-12-29T20:36:45Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-29T20:36:45Z"
-  },
-  {
-   "id": "CVE-2026-160617",
-   "cves": [
-    "CVE-2026-160617"
-   ],
-   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: baru satu sumber. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-29T08:42:00Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-     "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-     "date": "2026-12-29T20:36:45Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-29T20:36:45Z"
-  },
-  {
-   "id": "CVE-2026-160620",
-   "cves": [
-    "CVE-2026-160620"
-   ],
-   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: baru satu sumber. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-29T08:42:00Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-     "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-     "date": "2026-12-29T20:36:45Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-29T20:36:45Z"
-  },
-  {
-   "id": "CVE-2026-160621",
-   "cves": [
-    "CVE-2026-160621"
-   ],
-   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-   "vendor": "",
-   "product": "",
-   "verdict": "watch",
-   "reason": "Belum terverifikasi: baru satu sumber. Cek manual sebelum dipercaya.",
-   "first_seen": "2026-12-29T08:42:00Z",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-     "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-     "date": "2026-12-29T20:36:45Z",
-     "primary": false
-    }
-   ],
-   "kev": null,
-   "analysis": "rules",
-   "last_update": "2026-12-29T20:36:45Z"
   },
   {
    "id": "CVE-2026-81735",
@@ -2306,18 +2189,6 @@
    "rv": 4,
    "analyzed_at": "2026-12-04T08:16:16Z",
    "date": "2026-12-04T08:02:45Z"
-  },
-  "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTThFTkxLem1iSGl6UER6aDB6cEpjZFVvbUV0RjZKSVkxQXY2NlpZT0tHVnNNN0JCa2RLT3JOMGt3OE5XME5fVFJwNktyYmhkQ1pBT0E5bkkxYmdNaHBtQjB5bWp1NXJlNzBHWkNiY2lURVZ4OGh5ejhRZDdpNXhGbjFOMk1iaHBfN1lWaDFyUVFfbHFlcDBHOWNwX1FJeE5WUFU0bl9ZcmVXV2xOWmYyRy10MUF3a2hCNkdJck5BWk5FcnhneUg5UkQ5RWM1Zw?oc=5": {
-   "verdict": "rejected",
-   "cves": [],
-   "vendor": "",
-   "product": "",
-   "title": "Hackers Sell Suspected WordPress Plugin Zero-Day Exploits",
-   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
-   "method": "rules",
-   "rv": 4,
-   "analyzed_at": "2026-12-04T08:16:16Z",
-   "date": "2026-12-03T13:00:00Z"
   },
   "https://news.google.com/rss/articles/CBMitgFBVV95cUxOalhxSHJwVkZfUHR5UXRVTjhjMGczd1VTZkg3NjJXWVMwX3hQZUZSNlk3ejllTjhZMWVzNDBGaTF5WllrLWhGT29BaFlzbDR4QnBoQmZzUUtWNmN1dE1weW5LVFB4WFRlV0o4aXRuU0c1dEFtQnM3d084Mjl4WHRVOU52SFA3N2lzbHE5SzJkcm5xeEowSlBNcVhnaDRMUVRPYTk1TjFyZzhPM1BkTE1aYzEydGdNUdIBuwFBVV95cUxOUmZhdmozQ081YnZ0ZUlWMjQ2VnRNMC1wcWVKUjFKUmtON1ppZk9qTi15ZmF4OVdjTlVCV1BxNjBicWRmYTAtbXRXZzdvT1VYSmFyUE9ZZzZvTDlHSHNINTNiVExEb0hKUlVuVHIxUGpVSTA0QmtIZjBKRGRNbEVoU1RNT0JITlRlYWVDOUdSaG9fRGZYT2pyRkRKcTVHM1l0cmFzeVRlZndSQ3lWcS0wWnhkTjZ3cGFPNFZN?oc=5": {
    "verdict": "rejected",
@@ -8947,6 +8818,66 @@
    "rv": 4,
    "analyzed_at": "2027-01-01T20:29:23Z",
    "date": "2027-01-01T18:55:44Z"
+  },
+  "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2027-01-02T15:44:35Z",
+   "date": "2027-01-02T12:00:38Z"
+  },
+  "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ1RGVFRUZ3dtd3BocHc1UllYeWFoMmdZWThMNTZobHV4X1Job09ZeUNrVTd6WTVlQlhjb2o3Y00tZkN3YVh5THJMLTRIeEIxMFFBbGdreXN1cEV6WFdLTXFLVnpGMGxhNjRJOUtMN0NCRC1veTE3TGtjeWN4WDBwRw?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2027-01-02T15:44:35Z",
+   "date": "2027-01-02T12:00:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMihAJBVV95cUxQWWJxdmZHUnptLVVPaEkyeWJXTWFjR2pUNXdGVzFXOXRwYjJnMmtwTEpOS1llUE1fNE5icU11VVJBeEtRMzFvRTdaMmVXaVY2dmVNMEZPVlpaYUV6OGRla0NGYU1DUzV5dmgzRktSOVZXTDRzXzhPQkZmMEhvUTRZb0xhZ0RRcC1GVmp2QnAwNkNJNWFnWXNIa0RFNnF4bjNkU2lfU24tVW40MHAtVXZFY2dzaGRLTU1ja0hIYWNBMGluQmZaRXpTbDRzcHVkMzNLbDhXLXFZemsxMXBpeDd1cndOcXJSVGg4VGN4cW9EY1R1ejdoS1p5anNLY0U4QnZWbUh0OQ?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "TrendAI™ Zero Day Initiative Leads Industry Remediation at Pwn2Own Berlin",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2027-01-02T15:44:35Z",
+   "date": "2027-01-01T23:25:00Z"
+  },
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZUJuQVpFSTdYWUJJeUUtSzNRdUU4djBnQkJiclhHdEt2bGJGMVRnMU5NUzZIRlZINWZMT1lZejFLTHI2RGtJNTNBWm9NR2gzV2h5MU5JR2lKR2NtLUxHMnFldEJSNmVWMG9qa1JWdGxlUDVDVzdzcTc4VjNyeVpQWV9NY1UzNHQ0ZXVDWE5Maw?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "AlmaLinux resets account passwords after MantisBT zero-day breach",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2027-01-02T15:44:35Z",
+   "date": "2027-01-02T14:03:45Z"
+  },
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU09PVGZsTFNYTV90eHhGN3ZTWGpUYi10ZkVFZTNoTGU1Ny1uTXBYcXk5djhDZExnZFV5SjdhUnZuQ09HeG0tWkhPOVBweVlfTjR5QTBsNFBVTzFJUFNuc3Bib0RIV3hUNEw5U1JieFRyVFd1RV84SGFhaC1tQWR3VU83MzFrVzBJbVRUYlIzLVp1aWl2RE45aENNVXVUbkhjM3Qxb3pxa282WHROb3h6elJ3?oc=5": {
+   "verdict": "rejected",
+   "cves": [],
+   "vendor": "",
+   "product": "",
+   "title": "AlmaLinux Resets All Bug Tracker Passwords After Suspected MantisBT Zero-Day Breach",
+   "reason": "Tidak ada bukti eksploitasi aktif di teks.",
+   "method": "rules",
+   "rv": 4,
+   "analyzed_at": "2027-01-02T15:44:35Z",
+   "date": "2027-01-02T14:01:00Z"
   }
  }
 }
